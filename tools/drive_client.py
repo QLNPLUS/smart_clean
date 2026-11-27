@@ -52,7 +52,9 @@ class Client:
         self.base = f"http://[{host}]:{port}"
 
     def _get(self, path):
-        return urllib.request.urlopen(self.base + path, timeout=12).read()
+        # 本地回环不要走环境里的 HTTP 代理，否则会被代理吞成 502
+        opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+        return opener.open(self.base + path, timeout=12).read()
 
     def status(self):
         return json.loads(self._get("/status").decode("utf-8", "ignore"))
