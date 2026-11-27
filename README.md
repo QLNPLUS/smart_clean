@@ -42,14 +42,14 @@ Fabric 版没有 ForgeConfigSpec，配置由内置的极简 TOML 读写器处理
 
 八个版本均已在当前机器构建通过，产物位于各自 `build/libs/`：
 
-- `smartclean-1.20.1-forge-1.0.4.jar`（Forge 1.20.1-47.3.0，JDK 17）
-- `smartclean-1.19.2-forge-1.0.5.jar`（Forge 1.19.2-43.4.0，JDK 17）
-- `smartclean-1.21.1-neoforge-1.0.4.jar`（NeoForge 21.1.209，JDK 21）
-- `smartclean-1.21.1-fabric-1.0.5.jar`（Fabric 0.16.14 + Fabric API 0.116.18+1.21.1，JDK 21）
-- `smartclean-1.20.1-fabric-1.0.5.jar`（Fabric 0.16.14 + Fabric API 0.92.12+1.20.1，JDK 17）
-- `smartclean-26.1.2-neoforge-1.0.4.jar`（NeoForge 26.1.2.114，JDK 25）
-- `smartclean-26.2-neoforge-1.0.4.jar`（NeoForge 26.2.0.95，JDK 25）
-- `smartclean-26.3-neoforge-1.0.5.jar`（NeoForge 26.3.0.118，JDK 25）
+- `smartclean-1.20.1-forge-1.0.6.jar`（Forge 1.20.1-47.3.0，JDK 17）
+- `smartclean-1.19.2-forge-1.0.6.jar`（Forge 1.19.2-43.4.0，JDK 17）
+- `smartclean-1.21.1-neoforge-1.0.6.jar`（NeoForge 21.1.209，JDK 21）
+- `smartclean-1.21.1-fabric-1.0.6.jar`（Fabric 0.16.14 + Fabric API 0.116.18+1.21.1，JDK 21）
+- `smartclean-1.20.1-fabric-1.0.6.jar`（Fabric 0.16.14 + Fabric API 0.92.12+1.20.1，JDK 17）
+- `smartclean-26.1.2-neoforge-1.0.6.jar`（NeoForge 26.1.2.114，JDK 25）
+- `smartclean-26.2-neoforge-1.0.6.jar`（NeoForge 26.2.0.95，JDK 25）
+- `smartclean-26.3-neoforge-1.0.6.jar`（NeoForge 26.3.0.118，JDK 25）
 
 注意：当前网络下 `maven.neoforged.net` 不可达，NeoForge 版本依赖本机 Gradle 缓存，需要带 `--offline`；Forge 与 Fabric 从各自官方 maven 拉取（首次构建需联网，走代理）。JDK 由 Gradle toolchain 指定：17 / 21 走系统安装，25 走 `~/.gradle/jdks` 下的 Zulu 25。1.19.2 的 ForgeGradle 5 只支持 Gradle 7.x，因此该 worktree 自带 Gradle 7.6 wrapper，且必须用 JDK 17 启动 Gradle。
 
