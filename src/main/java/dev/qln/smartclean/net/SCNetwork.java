@@ -17,6 +17,7 @@ import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
 import net.neoforged.neoforge.network.handling.IPayloadContext;
 import net.neoforged.neoforge.network.registration.PayloadRegistrar;
 import net.neoforged.neoforge.server.ServerLifecycleHooks;
+import net.minecraft.world.item.ItemStack;
 
 /**
  * 分页回收站的网络层（NeoForge 1.21.1 payload 体系）。
@@ -37,8 +38,18 @@ public final class SCNetwork {
         long now = SmartClean.SERVICE.gameTime(server);
         TrashStore store = SmartClean.SERVICE.getStore();
         int[] remaining = store.remainingSeconds(menu.getPage(), now);
+
+        ItemStack[] contents = new ItemStack[TrashStore.SLOTS_PER_PAGE];
+
+        for (int slot = 0; slot < contents.length; slot++) {
+
+            ItemStack stack = store.getItem(menu.getPage(), slot);
+
+            contents[slot] = stack.isEmpty() ? ItemStack.EMPTY : stack.copy();
+
+        }
         PacketDistributor.sendToPlayer(player,
-                new TrashSync(menu.getPage(), store.pageCount(), store.totalItems(), remaining));
+                new TrashSync(menu.getPage(), store.pageCount(), store.totalItems(), remaining, contents));
     }
 
     @SubscribeEvent
@@ -78,7 +89,7 @@ public final class SCNetwork {
         }
     }
 
-    public record TrashSync(int page, int pageCount, int totalItems, int[] remaining) implements CustomPacketPayload {
+    public record TrashSync(int page, int pageCount, int totalItems, int[] remaining, ItemStack[] contents) implements CustomPacketPayload {
 
         public static final CustomPacketPayload.Type<TrashSync> TYPE =
                 new CustomPacketPayload.Type<>(Identifier.fromNamespaceAndPath(SmartClean.MODID, "trash_sync"));
@@ -99,6 +110,10 @@ public final class SCNetwork {
                 int value = (msg.remaining != null && i < msg.remaining.length) ? msg.remaining[i] : -1;
                 buf.writeVarInt(value < 0 ? 0 : value + 1);
             }
+            for (int i = 0; i < TrashStore.SLOTS_PER_PAGE; i++) {
+                ItemStack stack = (msg.contents != null && i < msg.contents.length) ? msg.contents[i] : ItemStack.EMPTY;
+                ItemStack.OPTIONAL_STREAM_CODEC.encode(buf, stack == null ? ItemStack.EMPTY : stack);
+            }
         }
 
         private static TrashSync decode(RegistryFriendlyByteBuf buf) {
@@ -110,7 +125,11 @@ public final class SCNetwork {
                 int value = buf.readVarInt();
                 remaining[i] = value <= 0 ? -1 : value - 1;
             }
-            return new TrashSync(page, pageCount, totalItems, remaining);
+            ItemStack[] contents = new ItemStack[TrashStore.SLOTS_PER_PAGE];
+            for (int i = 0; i < TrashStore.SLOTS_PER_PAGE; i++) {
+                contents[i] = ItemStack.OPTIONAL_STREAM_CODEC.decode(buf);
+            }
+            return new TrashSync(page, pageCount, totalItems, remaining, contents);
         }
 
         public static void handle(TrashSync payload, IPayloadContext context) {
