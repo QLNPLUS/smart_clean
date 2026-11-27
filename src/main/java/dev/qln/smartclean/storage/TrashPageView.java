@@ -19,6 +19,11 @@ public class TrashPageView implements Container {
      * 表现为"点一下就消失"。因此客户端视图只读，一律由服务端权威修改。
      */
     private final boolean canMutateStore;
+    /**
+     * 服务端通过 TrashSync 下发的当前页内容。客户端与服务端不共享回收站存储实例，
+     * 客户端只读视图显示的必须是服务端权威数据，否则取出物品后界面还显示原物品。
+     */
+    private ItemStack[] remoteContents;
 
     public TrashPageView(TrashStore store, int page) {
         this(store, page, true);
@@ -37,11 +42,18 @@ public class TrashPageView implements Container {
     public void setPage(int page) {
         int max = Math.max(0, store.pageCount() - 1);
         this.page = Math.max(0, Math.min(page, max));
+        // 换页后旧页的同步内容作废，等下一次 TrashSync 覆盖。
+        this.remoteContents = null;
         store.markChanged();
     }
 
     public TrashStore getStore() {
         return store;
+    }
+
+    /** 记录服务端同步来的当前页内容（客户端专用）。 */
+    public void setRemoteContents(ItemStack[] contents) {
+        this.remoteContents = contents == null ? null : contents.clone();
     }
 
     @Override
@@ -56,6 +68,11 @@ public class TrashPageView implements Container {
 
     @Override
     public ItemStack getItem(int slot) {
+        if (remoteContents != null && slot >= 0 && slot < remoteContents.length) {
+            ItemStack remote = remoteContents[slot];
+            if (remote == null) return ItemStack.EMPTY;
+            return canMutateStore ? remote : remote.copy();
+        }
         ItemStack current = store.getItem(page, slot);
         // 只读视图（客户端）一律返回副本：单人游戏里这份 store 与服务端共享，
         // 客户端任何 shrink/merge 都会改到服务端看到的那份对象。
