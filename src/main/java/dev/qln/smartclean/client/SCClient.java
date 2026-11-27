@@ -6,6 +6,7 @@ import dev.qln.smartclean.storage.TrashStore;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
 import net.minecraft.client.gui.screens.MenuScreens;
+import net.minecraft.world.item.ItemStack;
 
 public final class SCClient implements ClientModInitializer {
 
@@ -22,7 +23,11 @@ public final class SCClient implements ClientModInitializer {
                 int value = buf.readVarInt();
                 remaining[i] = value <= 0 ? -1 : value - 1;
             }
-            client.execute(() -> ClientSyncHandler.apply(page, pageCount, totalItems, remaining));
+            ItemStack[] contents = new ItemStack[TrashStore.SLOTS_PER_PAGE];
+            for (int i = 0; i < contents.length; i++) {
+                contents[i] = buf.readItem();
+            }
+            client.execute(() -> ClientSyncHandler.apply(page, pageCount, totalItems, remaining, contents));
         });
     }
 }

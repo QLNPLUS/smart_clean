@@ -9,6 +9,7 @@ import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.item.ItemStack;
 
 /**
  * 分页回收站的网络层（Fabric 1.20.1 的旧版 channel 体系：Identifier + FriendlyByteBuf）。
@@ -47,6 +48,12 @@ public final class SCNetwork {
         for (int i = 0; i < TrashStore.SLOTS_PER_PAGE; i++) {
             int value = (remaining != null && i < remaining.length) ? remaining[i] : -1;
             buf.writeVarInt(value < 0 ? 0 : value + 1);
+        }
+        // 客户端与服务端不共享回收站存储，物品内容必须随包下发，
+        // 否则取走物品后客户端界面仍显示原物品。
+        for (int i = 0; i < TrashStore.SLOTS_PER_PAGE; i++) {
+            ItemStack stack = store.getItem(menu.getPage(), i);
+            buf.writeItem(stack.isEmpty() ? ItemStack.EMPTY : stack.copy());
         }
         ServerPlayNetworking.send(player, TRASH_SYNC, buf);
     }

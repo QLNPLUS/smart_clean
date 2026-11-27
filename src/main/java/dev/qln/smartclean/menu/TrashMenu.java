@@ -83,7 +83,7 @@ public class TrashMenu extends AbstractContainerMenu {
     }
 
     /** 服务端权威数据同步到菜单（客户端界面读取）。 */
-    public void acceptSync(int page, int pageCount, int totalItems, int[] remaining) {
+    public void acceptSync(int page, int pageCount, int totalItems, int[] remaining, ItemStack[] contents) {
         this.page = page;
         this.pageCount = Math.max(1, pageCount);
         this.totalItems = totalItems;
@@ -92,6 +92,9 @@ public class TrashMenu extends AbstractContainerMenu {
         this.view.setPage(this.page);
         if (remaining != null && remaining.length == TRASH_SLOTS) {
             this.remaining = remaining.clone();
+        }
+        if (contents != null && contents.length == TRASH_SLOTS) {
+            this.view.setRemoteContents(contents);
         }
     }
 
