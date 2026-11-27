@@ -11,7 +11,7 @@ public final class ClientSyncHandler {
         Minecraft mc = Minecraft.getInstance();
         if (mc.player == null) return;
         if (mc.player.containerMenu instanceof TrashMenu menu) {
-            menu.acceptSync(msg.page(), msg.pageCount(), msg.totalItems(), msg.remaining());
+            menu.acceptSync(msg.page(), msg.pageCount(), msg.totalItems(), msg.remaining(), msg.contents());
         }
     }
 

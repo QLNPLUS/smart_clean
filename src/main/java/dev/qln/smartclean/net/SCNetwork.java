@@ -18,6 +18,7 @@ import net.minecraftforge.server.ServerLifecycleHooks;
 
 import java.util.Optional;
 import java.util.function.Supplier;
+import net.minecraft.world.item.ItemStack;
 
 /**
  * 分页回收站的网络层：
@@ -49,8 +50,13 @@ public final class SCNetwork {
         long now = SmartClean.SERVICE.gameTime(server);
         TrashStore store = SmartClean.SERVICE.getStore();
         int[] remaining = store.remainingSeconds(menu.getPage(), now);
+        ItemStack[] contents = new ItemStack[TrashStore.SLOTS_PER_PAGE];
+        for (int slot = 0; slot < contents.length; slot++) {
+            ItemStack stack = store.getItem(menu.getPage(), slot);
+            contents[slot] = stack.isEmpty() ? ItemStack.EMPTY : stack.copy();
+        }
         CHANNEL.send(PacketDistributor.PLAYER.with(() -> player),
-                new TrashSync(menu.getPage(), store.pageCount(), store.totalItems(), remaining));
+                new TrashSync(menu.getPage(), store.pageCount(), store.totalItems(), remaining, contents));
     }
 
     public static void onServerTick(TickEvent.ServerTickEvent event) {
@@ -91,7 +97,7 @@ public final class SCNetwork {
     }
 
     /** 服务端 -> 客户端：当前页同步数据。 */
-    public record TrashSync(int page, int pageCount, int totalItems, int[] remaining) {
+    public record TrashSync(int page, int pageCount, int totalItems, int[] remaining, ItemStack[] contents) {
 
         public static void encode(TrashSync msg, FriendlyByteBuf buf) {
             buf.writeVarInt(msg.page);
@@ -101,6 +107,10 @@ public final class SCNetwork {
             for (int i = 0; i < TrashStore.SLOTS_PER_PAGE; i++) {
                 int value = i < len ? msg.remaining[i] : -1;
                 buf.writeVarInt(value < 0 ? 0 : value + 1);
+            }
+            for (int i = 0; i < TrashStore.SLOTS_PER_PAGE; i++) {
+                ItemStack stack = (msg.contents != null && i < msg.contents.length) ? msg.contents[i] : ItemStack.EMPTY;
+                buf.writeItem(stack == null ? ItemStack.EMPTY : stack);
             }
         }
 
@@ -113,7 +123,11 @@ public final class SCNetwork {
                 int value = buf.readVarInt();
                 remaining[i] = value <= 0 ? -1 : value - 1;
             }
-            return new TrashSync(page, pageCount, totalItems, remaining);
+            ItemStack[] contents = new ItemStack[TrashStore.SLOTS_PER_PAGE];
+            for (int i = 0; i < TrashStore.SLOTS_PER_PAGE; i++) {
+                contents[i] = buf.readItem();
+            }
+            return new TrashSync(page, pageCount, totalItems, remaining, contents);
         }
 
         public static void handle(TrashSync msg, Supplier<NetworkEvent.Context> supplier) {
