@@ -1,0 +1,17 @@
+{
+  "startedUtc": "2026-11-27T16:47:12.349099+00:00",
+  "sha256": "5db14893d91c5a51e69d74ef0a190a9ac4ef31a0ccfc57b5e61002c21a58f21d",
+  "metadata": {
+    "changelog": "SmartClean 1.0.6 — fixes the trash GUI showing stale contents after pickup.\n\n- Fixed: after taking items out of the trash GUI the slots kept showing what had already been picked up. TrashSync only carried page / pageCount / totalItems / per-item countdowns, so the client rendered its own storage copy. TrashSync now carries the 54 item stacks of the current page and the client uses that authoritative content.\n- Verified on NeoForge 26.3: opened the GUI, paged forward and back (1/8 -> 3/8), and picked items up into the player inventory.\n- All eight builds rebuilt at 1.0.6.\n\n---\nSmartClean 1.0.6：修复从回收站取出物品后界面仍显示原物品的问题。\n\n- 修复：TrashSync 只同步页码/总数/倒计时，不带物品内容，客户端用自己那份存储副本渲染，于是取走物品后槽位仍显示原物品。现在 TrashSync 携带当前页 54 个物品栈，客户端以服务端下发内容为准。\n- 26.3 实测：打开界面、前后翻页（1/8 → 3/8）、把物品取进玩家背包，全部通过。\n- 八套构建统一重建为 1.0.6。",
+    "changelogType": "markdown",
+    "displayName": "smartclean-26.1.2-neoforge-1.0.6",
+    "releaseType": "release",
+    "gameVersions": [
+      16082,
+      10150,
+      14454,
+      9638,
+      9639
+    ]
+  }
+}
