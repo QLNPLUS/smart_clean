@@ -108,6 +108,54 @@ glfwGetPrimaryMonitor failed.
 | 26.2 | — | — | — | 同 early display 阻塞 |
 | 26.1.2 | — | — | — | 无 run 目录与 agenthelper 工程 |
 
+## 不依赖显示器的验收：服务端 + RCON
+
+客户端因 early display 起不来时，用专用服务器 + RCON 验证服务端逻辑（回收、分页、物品计数、
+保留期都在服务端，不经过 GUI）。
+
+`run/server.properties` 打开：
+
+```text
+enable-rcon=true
+rcon.port=25575
+rcon.password=smartclean
+server-port=25566
+```
+
+RCON 命令序列（注意 RCON 里命令**不带**前导 `/`）：
+
+```text
+smartclean status                                    # 基线
+forceload add 0 0                                    # 无玩家时区块不加载，不 forceload 回收扫不到物品
+loot spawn 8 100 8 loot minecraft:chests/simple_dungeon
+smartclean collect
+smartclean status                                    # 对比槽数 / 物品数 / 页数 / 保留期
+```
+
+三个原被 early display 阻塞的平台就是靠这条链路验完的：
+
+| 平台 | 回收实体 | 回收站 | 页数 | 保留期 |
+|---|---|---|---|---|
+| 1.21.1-neoforge | 10 | 8/432 槽，28 物品 | 8 | 119s |
+| 26.2 | 15 | 9/432 槽，34 物品 | 8 | 120s |
+| 26.1.2 | 7 | 6/432 槽，13 物品 | 8 | 120s |
+
+端口分配（多平台同时跑服务端时必须错开）：
+
+| 平台 | server-port | rcon.port |
+|---|---|---|
+| 26.2 | 25566 | 25575 |
+| 26.1.2 | 25567 | 25576 |
+| 1.21.1-neoforge | 25568 | 25577 |
+
+两个连带踩出来的坑：
+
+- **run/mods 里的 agenthelper jar 必须匹配目标 MC 版本**：从 26.3 复制到 26.2 时只改了
+  `neo_version`，`neoforge.mods.toml` 里还写着 `requires minecraft 26.3`，FML 会在启动时
+  直接拒绝（`Mod agenthelper requires minecraft 26.3`）。服务端验收不需要它，移到 `run/_ref/` 即可。
+- **端口冲突表现为 `Failed to initialize server`**，崩在 `MinecraftServer.runServer` 第 726 行，
+  没有更细的原因，第一次遇到很容易以为是世界或 mod 的问题。
+
 ## 1.19.2 的两个额外步骤
 
 1. **服务端世界类型**：`run/server.properties` 的 `level-type` 必须是 `minecraft\:normal`，
