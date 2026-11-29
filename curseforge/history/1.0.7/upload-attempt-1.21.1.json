@@ -1,0 +1,17 @@
+{
+  "startedUtc": "2026-11-28T08:07:21.420343+00:00",
+  "sha256": "ee7b1a91e9c76bb4b219cdf72ed8145c01170d9288ebfee56ed556b676038a58",
+  "metadata": {
+    "changelog": "SmartClean 1.0.7 — clears a deprecated mod metadata field on the two 26.x NeoForge builds.\n\n- Fixed: the 26.2 and 26.1.2 builds still declared `logoFile` in neoforge.mods.toml. NeoForge 26.x deprecates it and 26.3 treats it as an error that leaves the client stuck on the loading-error screen; the fix that went into 26.3 in 1.0.6 was never carried over to these two. Both now use `iconFile`.\n- The other six builds are unchanged apart from the shared version number.\n- Verified on a real client this round: 26.3, 26.2, 26.1.2, 1.21.1 NeoForge, 1.21.1 Fabric, 1.20.1 Fabric and 1.19.2 all open the trash GUI, render correctly (chest, title, page counter, item icons, per-slot countdowns, disabled arrows) and take items out of the trash slots.\n\n---\nSmartClean 1.0.7：清掉两个 26.x NeoForge 构建上的弃用元数据字段。\n\n- 修复：26.2 与 26.1.2 的 neoforge.mods.toml 还在用 `logoFile`。NeoForge 26.x 已弃用它，26.3 把它当错误处理会让客户端卡在加载错误界面；1.0.6 里对 26.3 的修复没有同步到这两个版本。现在两版都改用 `iconFile`。\n- 其余六个构建除了统一的版本号外没有变化。\n- 本轮在真实客户端上实测：26.3、26.2、26.1.2、1.21.1 NeoForge、1.21.1 Fabric、1.20.1 Fabric、1.19.2 都能打开回收站界面，贴图正常（箱子、标题、页码、物品图标、每格倒计时、禁用态箭头），并能把物品从回收站槽位取出来。",
+    "changelogType": "markdown",
+    "displayName": "smartclean-1.21.1-neoforge-1.0.7",
+    "releaseType": "release",
+    "gameVersions": [
+      11779,
+      10150,
+      11135,
+      9638,
+      9639
+    ]
+  }
+}
