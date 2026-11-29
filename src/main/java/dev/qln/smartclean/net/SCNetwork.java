@@ -63,10 +63,14 @@ public final class SCNetwork {
         if (event.phase != TickEvent.Phase.END) return;
         MinecraftServer server = ServerLifecycleHooks.getCurrentServer();
         if (server == null) return;
-        if (server.getTickCount() % 20 != 0) return;
+        // 每 tick 检查是否有待同步的改动（取物后 1 tick 内就推送），
+        // 倒计时这类周期性内容仍然按 20 tick 刷新一次。
+        boolean periodic = server.getTickCount() % 20 == 0;
         for (ServerPlayer player : server.getPlayerList().getPlayers()) {
             if (player.containerMenu instanceof TrashMenu menu) {
-                sendSync(player, menu);
+                if (periodic || menu.consumeDirty()) {
+                    sendSync(player, menu);
+                }
             }
         }
     }
