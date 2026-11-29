@@ -6,6 +6,9 @@ import dev.qln.smartclean.storage.TrashStore;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.AbstractContainerMenu;
+import dev.qln.smartclean.net.SCNetwork;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.inventory.ContainerInput;
 import net.minecraft.world.inventory.Slot;
 import net.minecraft.world.item.ItemStack;
 
@@ -35,7 +38,7 @@ public class TrashMenu extends AbstractContainerMenu {
 
         for (int row = 0; row < 6; row++) {
             for (int col = 0; col < 9; col++) {
-                this.addSlot(new TrashSlot(this.view, col + row * 9, 30 + col * 18, 18 + row * 18));
+                this.addSlot(new TrashSlot(this.view, col + row * 9, 30 + col * 18, 18 + row * 18, this));
             }
         }
         for (int row = 0; row < 3; row++) {
@@ -98,6 +101,20 @@ public class TrashMenu extends AbstractContainerMenu {
         }
     }
 
+    /** 内容已变化、需要在下一次服务端 tick 推送给客户端。 */
+    private boolean dirty;
+
+    public void markDirty() {
+        this.dirty = true;
+    }
+
+    /** 取脏标记：由服务端 tick 消费，做到"下一 tick 就同步"，而不是等 20 tick 的周期。 */
+    public boolean consumeDirty() {
+        boolean value = this.dirty;
+        this.dirty = false;
+        return value;
+    }
+
     @Override
     public boolean stillValid(Player player) {
         return true;
@@ -126,6 +143,7 @@ public class TrashMenu extends AbstractContainerMenu {
         }
         if (stack.getCount() == copy.getCount()) return ItemStack.EMPTY;
         slot.onTake(player, stack);
+        markDirty();
         return copy;
     }
 
