@@ -187,7 +187,17 @@ def main():
     # Shift 点击走 quickMoveStack，服务端直接把物品放进背包，不用手持光标再摆一次
     click_result = client.js("/slot-click", {"index": target["index"], "shift": 1})
     report["slot_click"] = click_result
-    time.sleep(2.5)
+    # 事件驱动的同步应该在下一次渲染/tick 就反映出来，这里按 0.1s 粒度采样，
+    # 量出"点击 -> 槽位数量变化"的实际耗时。
+    start = time.time()
+    first_change_ms = None
+    for _ in range(40):
+        if len(client.trash_items()) < before:
+            first_change_ms = int((time.time() - start) * 1000)
+            break
+        time.sleep(0.1)
+    report["sync_latency_ms"] = first_change_ms
+    time.sleep(1.0)
     after = client.trash_items()
     report["steps"]["trash_before"] = before
     report["steps"]["trash_after"] = len(after)
