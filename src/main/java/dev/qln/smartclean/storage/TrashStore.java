@@ -25,6 +25,8 @@ public class TrashStore {
     private final List<long[]> expires = new ArrayList<>();
     private int maxPages = DEFAULT_MAX_PAGES;
     private int revision;
+    /** 同类物品堆叠进已有槽位时，是否把该槽的倒计时重置为「当前时间 + 保留时长」。 */
+    private boolean resetTimerOnStack;
 
     public void setMaxPages(int pages) {
         this.maxPages = Math.max(1, pages);
@@ -38,6 +40,14 @@ public class TrashStore {
 
     public int getMaxPages() {
         return maxPages;
+    }
+
+    public void setResetTimerOnStack(boolean reset) {
+        this.resetTimerOnStack = reset;
+    }
+
+    public boolean isResetTimerOnStack() {
+        return resetTimerOnStack;
     }
 
     private void ensurePage(int page) {
@@ -148,6 +158,10 @@ public class TrashStore {
                 int canMove = Math.min(current.getMaxStackSize() - current.getCount(), remainder.getCount());
                 if (canMove > 0) {
                     current.grow(canMove);
+                    if (resetTimerOnStack) {
+                        // 堆叠即续命：整格物品一起重新计时，避免老物品先到期被清空。
+                        expires.get(p)[i] = keepTicks <= 0 ? NEVER : now + keepTicks;
+                    }
                     remainder.shrink(canMove);
                     revision++;
                 }
