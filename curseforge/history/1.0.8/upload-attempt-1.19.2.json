@@ -1,0 +1,17 @@
+{
+  "startedUtc": "2026-11-29T16:15:08.351127+00:00",
+  "sha256": "7866eb020b5509e7b60babfec3001fadb844de1349ca3c464dc5c03fa9c2b3f5",
+  "metadata": {
+    "changelog": "SmartClean 1.0.8 — items you take out of the trash now show up immediately instead of up to a second later.\n\n- Fixed: the trash GUI refreshed on a 20-tick (1 s) periodic sync, so on a real server taking an item out left the slot looking unchanged for up to a second plus network round-trip. A dirty flag is now set when a trash slot actually gives up an item (`TrashSlot.onTake`) and the server tick pushes the new page content on the next tick, so the delay drops from 20 ticks to 1. The 20-tick periodic sync is kept, but only for countdown values.\n- All eight builds rebuilt at 1.0.8; the other code paths are unchanged from 1.0.7.\n\n---\nSmartClean 1.0.8：从回收站取出物品后界面立刻更新，不再有最多一秒的延迟。\n\n- 修复：回收站界面原先靠 20 tick（1 秒）的周期同步刷新，真实服务器上取出物品后槽位最多要一秒加一个网络往返才变化。现在回收站槽位真正交出物品时会置脏标记（`TrashSlot.onTake`），服务端 tick 在下一 tick 就把当前页内容推给客户端，延迟从 20 tick 降到 1。20 tick 的周期同步保留，但只用于倒计时数值。\n- 八套构建统一重建为 1.0.8，其余代码路径与 1.0.7 相同。",
+    "changelogType": "markdown",
+    "displayName": "smartclean-1.19.2-forge-1.0.8",
+    "releaseType": "release",
+    "gameVersions": [
+      9366,
+      7498,
+      8326,
+      9638,
+      9639
+    ]
+  }
+}
