@@ -20,6 +20,7 @@ public final class SCConfig {
     public static final ModConfigSpec.IntValue MAX_PAGES;
     public static final ModConfigSpec.BooleanValue PLAYER_INSERT;
     public static final ModConfigSpec.BooleanValue SHOW_SLOT_TIMERS;
+    public static final ModConfigSpec.BooleanValue RESET_TIMER_ON_STACK;
 
     public static final ModConfigSpec.ConfigValue<List<? extends String>> ITEM_BLACKLIST;
     public static final ModConfigSpec.ConfigValue<List<? extends String>> SWEEP_LIFETIMES;
@@ -68,6 +69,11 @@ public final class SCConfig {
 
         SHOW_SLOT_TIMERS = b.comment("是否在回收站槽位左上角显示该物品的剩余保留时间。默认 false：只看物品，不被文字压住。")
                 .define("showSlotTimers", false);
+        RESET_TIMER_ON_STACK = b.comment("""
+                同类物品堆叠进回收站已有槽位时，是否把该槽位的保留倒计时重置为「当前时间 + 该物品的保留时长」。
+                true：又回收进来一批同类物品时，整格物品一起重新计时（老物品续命）。
+                false：槽位保留最初的到期时间，堆叠不延长保留期。""")
+                .define("resetTimerOnStack", true);
         b.pop();
 
         b.push("blacklist");
