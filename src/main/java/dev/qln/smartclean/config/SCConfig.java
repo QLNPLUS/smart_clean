@@ -30,6 +30,7 @@ public final class SCConfig {
     public static int MAX_PAGES = 8;
     public static boolean PLAYER_INSERT = false;
     public static boolean SHOW_SLOT_TIMERS = false;
+    public static boolean RESET_TIMER_ON_STACK = true;
 
     public static List<String> ITEM_BLACKLIST = Arrays.asList("minecraft:nether_star", "minecraft:totem_of_undying");
     public static List<String> SWEEP_LIFETIMES = List.of();
@@ -82,6 +83,7 @@ public final class SCConfig {
         MAX_PAGES = clamp(intVal(map, "trash.maxPages", MAX_PAGES), 1, 64);
         PLAYER_INSERT = bool(map, "trash.playerInsert", PLAYER_INSERT);
         SHOW_SLOT_TIMERS = bool(map, "trash.showSlotTimers", SHOW_SLOT_TIMERS);
+        RESET_TIMER_ON_STACK = bool(map, "trash.resetTimerOnStack", RESET_TIMER_ON_STACK);
 
         ITEM_BLACKLIST = stringList(map, "blacklist.items", ITEM_BLACKLIST);
         SWEEP_LIFETIMES = stringList(map, "sweep_per_item.itemLifetimes", SWEEP_LIFETIMES);
@@ -153,7 +155,9 @@ public final class SCConfig {
         b.append("# 是否允许玩家把物品主动放进回收站槽位。\n");
         b.append("playerInsert = ").append(PLAYER_INSERT).append('\n');
         b.append("# 是否在回收站槽位左上角显示该物品的剩余保留时间。\n");
-        b.append("showSlotTimers = ").append(SHOW_SLOT_TIMERS).append("\n\n");
+        b.append("showSlotTimers = ").append(SHOW_SLOT_TIMERS).append("\n");
+        b.append("# 同类物品堆叠进已有槽位时，是否把该槽位的保留倒计时重置为「当前时间 + 保留时长」。\n");
+        b.append("resetTimerOnStack = ").append(RESET_TIMER_ON_STACK).append("\n\n");
 
         b.append("[blacklist]\n");
         b.append("# 物品黑名单（形如 minecraft:nether_star）。\n");
