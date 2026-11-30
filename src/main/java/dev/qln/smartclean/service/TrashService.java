@@ -116,6 +116,7 @@ public class TrashService {
         }
 
         store.setMaxPages(maxPages);
+        store.setResetTimerOnStack(SCConfig.RESET_TIMER_ON_STACK.get());
 
         int oldInterval = this.intervalTicks;
         int effective = Math.max(20, intervalTicks);
