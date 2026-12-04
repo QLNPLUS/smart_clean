@@ -73,7 +73,17 @@ public class TrashScreen extends AbstractContainerScreen<TrashMenu> {
             int row = slot / 9;
             int x = this.leftPos + SIDEBAR + 8 + col * 18 + 1;
             int y = this.topPos + 18 + row * 18 + 1;
-            graphics.drawString(this.font, formatSeconds(seconds), x, y, 0xFFFFFFFF, true);
+            String timer = formatTimer(seconds);
+            double timerScale = timerScale();
+            if (timerScale >= 0.999) {
+                graphics.drawString(this.font, timer, x, y, 0xFFFFFFFF, true);
+            } else {
+                graphics.pose().pushPose();
+                graphics.pose().translate((float) x, (float) y, 0.0F);
+                graphics.pose().scale((float) timerScale, (float) timerScale, 1.0F);
+                graphics.drawString(this.font, timer, 0, 0, 0xFFFFFFFF, true);
+                graphics.pose().popPose();
+            }
         }
         graphics.flush();
         graphics.pose().popPose();
@@ -83,6 +93,25 @@ public class TrashScreen extends AbstractContainerScreen<TrashMenu> {
         if (seconds >= 3600) return (seconds / 3600) + "h";
         if (seconds >= 120) return (seconds / 60) + "m";
         return seconds + "s";
+    }
+
+    /** 配置里的显示格式决定用哪种写法；mm:ss 之外沿用旧的量级缩写。 */
+    private static String formatTimer(int seconds) {
+        if (!isClockFormat()) return formatSeconds(seconds);
+        if (seconds >= 3600) return (seconds / 3600) + "h";
+        return String.format("%02d:%02d", seconds / 60, seconds % 60);
+    }
+
+    private static boolean isClockFormat() {
+        String format = SCConfig.TIMER_FORMAT.get();
+        return format != null && (format.equalsIgnoreCase("mm:ss") || format.equalsIgnoreCase("mmss"));
+    }
+
+    /** mm:ss 五个字符按原字号宽约 26 像素，塞不进 18 像素宽的槽位，默认再缩到 0.6；配置值作为额外倍率。 */
+    private static double timerScale() {
+        double base = SCConfig.TIMER_SCALE.get();
+        if (isClockFormat()) base *= 0.6;
+        return Math.max(0.35, Math.min(2.0, base));
     }
 
 
