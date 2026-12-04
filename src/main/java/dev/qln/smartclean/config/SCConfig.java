@@ -31,6 +31,8 @@ public final class SCConfig {
     public static boolean PLAYER_INSERT = false;
     public static boolean SHOW_SLOT_TIMERS = false;
     public static boolean RESET_TIMER_ON_STACK = true;
+    public static String TIMER_FORMAT = "compact";
+    public static double TIMER_SCALE = 1.0;
 
     public static List<String> ITEM_BLACKLIST = Arrays.asList("minecraft:nether_star", "minecraft:totem_of_undying");
     public static List<String> SWEEP_LIFETIMES = List.of();
@@ -84,6 +86,8 @@ public final class SCConfig {
         PLAYER_INSERT = bool(map, "trash.playerInsert", PLAYER_INSERT);
         SHOW_SLOT_TIMERS = bool(map, "trash.showSlotTimers", SHOW_SLOT_TIMERS);
         RESET_TIMER_ON_STACK = bool(map, "trash.resetTimerOnStack", RESET_TIMER_ON_STACK);
+        TIMER_FORMAT = string(map, "trash.timerFormat", TIMER_FORMAT);
+        TIMER_SCALE = clamp(doubleVal(map, "trash.timerScale", TIMER_SCALE), 0.5, 1.5);
 
         ITEM_BLACKLIST = stringList(map, "blacklist.items", ITEM_BLACKLIST);
         SWEEP_LIFETIMES = stringList(map, "sweep_per_item.itemLifetimes", SWEEP_LIFETIMES);
@@ -157,7 +161,11 @@ public final class SCConfig {
         b.append("# 是否在回收站槽位左上角显示该物品的剩余保留时间。\n");
         b.append("showSlotTimers = ").append(SHOW_SLOT_TIMERS).append("\n");
         b.append("# 同类物品堆叠进已有槽位时，是否把该槽位的保留倒计时重置为「当前时间 + 保留时长」。\n");
-        b.append("resetTimerOnStack = ").append(RESET_TIMER_ON_STACK).append("\n\n");
+        b.append("resetTimerOnStack = ").append(RESET_TIMER_ON_STACK).append("\n");
+        b.append("# 槽位倒计时格式：compact（119s / 2m / 1h）或 mm:ss（02:34）。\n");
+        b.append("timerFormat = \"").append(TIMER_FORMAT).append("\"\n");
+        b.append("# 倒计时字号倍率；mm:ss 会再乘 0.7。\n");
+        b.append("timerScale = ").append(TIMER_SCALE).append("\n\n");
 
         b.append("[blacklist]\n");
         b.append("# 物品黑名单（形如 minecraft:nether_star）。\n");
@@ -243,6 +251,20 @@ public final class SCConfig {
     }
 
     private static int clamp(int value, int min, int max) {
+        return Math.max(min, Math.min(max, value));
+    }
+
+    private static double doubleVal(Map<String, String> map, String key, double def) {
+        String v = map.get(key);
+        if (v == null) return def;
+        try {
+            return Double.parseDouble(v.strip());
+        } catch (NumberFormatException e) {
+            return def;
+        }
+    }
+
+    private static double clamp(double value, double min, double max) {
         return Math.max(min, Math.min(max, value));
     }
 
