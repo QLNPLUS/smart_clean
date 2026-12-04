@@ -4,6 +4,7 @@ import dev.qln.smartclean.config.SCConfig;
 import dev.qln.smartclean.menu.TrashMenu;
 import dev.qln.smartclean.net.SCNetwork;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
+import org.joml.Matrix3x2fStack;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.client.renderer.RenderPipelines;
@@ -88,17 +89,17 @@ public class TrashScreen extends AbstractContainerScreen<TrashMenu> {
 
     @Override
     protected void extractLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
-        graphics.text(this.font, this.title, this.titleLabelX, this.titleLabelY, 0x404040, false);
-        graphics.text(this.font, this.playerInventoryTitle, this.inventoryLabelX, this.inventoryLabelY, 0x404040, false);
+        graphics.text(this.font, this.title, this.titleLabelX, this.titleLabelY, 0xFF404040, false);
+        graphics.text(this.font, this.playerInventoryTitle, this.inventoryLabelX, this.inventoryLabelY, 0xFF404040, false);
 
         int right = SIDEBAR + VANILLA_W - 8;
         String pageText = (this.menu.getPage() + 1) + " / " + this.menu.getPageCount();
         int width = this.font.width(pageText);
-        graphics.text(this.font, pageText, right - width, this.titleLabelY, 0x606060, false);
+        graphics.text(this.font, pageText, right - width, this.titleLabelY, 0xFF606060, false);
 
         String items = "物品 " + this.menu.getTotalItems();
         int itemsWidth = this.font.width(items);
-        graphics.text(this.font, items, right - itemsWidth, this.inventoryLabelY, 0x606060, false);
+        graphics.text(this.font, items, right - itemsWidth, this.inventoryLabelY, 0xFF606060, false);
 
         // 另起一个渲染层：26.x 的先后由 stratum 顺序决定，这样倒计时才会压在物品图标之上
         graphics.nextStratum();
@@ -115,7 +116,18 @@ public class TrashScreen extends AbstractContainerScreen<TrashMenu> {
             int row = slot / 9;
             int x = SIDEBAR + 8 + col * 18 + 1;
             int y = 18 + row * 18 + 1;
-            graphics.text(this.font, formatSeconds(seconds), x, y, 0xFFFFFFFF, true);
+            String timer = formatTimer(seconds);
+            double timerScale = timerScale();
+            if (timerScale >= 0.999) {
+                graphics.text(this.font, timer, x, y, 0xFFFFFFFF, true);
+            } else {
+                Matrix3x2fStack pose = graphics.pose();
+                pose.pushMatrix();
+                pose.translate((float) x, (float) y);
+                pose.scale((float) timerScale, (float) timerScale);
+                graphics.text(this.font, timer, 0, 0, 0xFFFFFFFF, true);
+                pose.popMatrix();
+            }
         }
     }
 
@@ -123,6 +135,25 @@ public class TrashScreen extends AbstractContainerScreen<TrashMenu> {
         if (seconds >= 3600) return (seconds / 3600) + "h";
         if (seconds >= 120) return (seconds / 60) + "m";
         return seconds + "s";
+    }
+
+    /** 配置里的显示格式决定用哪种写法；mm:ss 之外沿用旧的量级缩写。 */
+    private static String formatTimer(int seconds) {
+        if (!isClockFormat()) return formatSeconds(seconds);
+        if (seconds >= 3600) return (seconds / 3600) + "h";
+        return String.format("%02d:%02d", seconds / 60, seconds % 60);
+    }
+
+    private static boolean isClockFormat() {
+        String format = SCConfig.TIMER_FORMAT.get();
+        return format != null && (format.equalsIgnoreCase("mm:ss") || format.equalsIgnoreCase("mmss"));
+    }
+
+    /** mm:ss 五个字符按原字号宽约 26 像素，塞不进 18 像素宽的槽位，默认再缩到 0.6；配置值作为额外倍率。 */
+    private static double timerScale() {
+        double base = SCConfig.TIMER_SCALE.get();
+        if (isClockFormat()) base *= 0.6;
+        return Math.max(0.35, Math.min(2.0, base));
     }
 
 
