@@ -21,6 +21,8 @@ public final class SCConfig {
     public static final ForgeConfigSpec.BooleanValue PLAYER_INSERT;
     public static final ForgeConfigSpec.BooleanValue SHOW_SLOT_TIMERS;
     public static final ForgeConfigSpec.BooleanValue RESET_TIMER_ON_STACK;
+    public static final ForgeConfigSpec.ConfigValue<String> TIMER_FORMAT;
+    public static final ForgeConfigSpec.DoubleValue TIMER_SCALE;
 
     public static final ForgeConfigSpec.ConfigValue<List<? extends String>> ITEM_BLACKLIST;
     public static final ForgeConfigSpec.ConfigValue<List<? extends String>> SWEEP_LIFETIMES;
@@ -74,6 +76,17 @@ public final class SCConfig {
                 true：又回收进来一批同类物品时，整格物品一起重新计时（老物品续命）。
                 false：槽位保留最初的到期时间，堆叠不延长保留期。""")
                 .define("resetTimerOnStack", true);
+        TIMER_FORMAT = b.comment("""
+                槽位倒计时的显示格式。
+                compact：按量级缩写（119s / 2m / 1h），为默认值。
+                mm:ss：分:秒（02:34）；一小时以上仍显示为 1h，避免超出槽位宽度。""")
+                .define("timerFormat", "compact",
+                        o -> o instanceof String s && (s.equalsIgnoreCase("compact")
+                                || s.equalsIgnoreCase("mm:ss") || s.equalsIgnoreCase("mmss")));
+        TIMER_SCALE = b.comment("""
+                倒计时字号倍率（1.0 = 原版字号）。
+                mm:ss 格式会在该值上再乘 0.6，好让五个字符塞进 18 像素的槽位；想调整可以改到 0.8 或 1.0。""")
+                .defineInRange("timerScale", 1.0, 0.5, 1.5);
         b.pop();
 
         b.push("blacklist");
