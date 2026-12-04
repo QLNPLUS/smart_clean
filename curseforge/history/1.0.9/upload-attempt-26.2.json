@@ -1,0 +1,17 @@
+{
+  "startedUtc": "2026-11-30T15:53:09.046652+00:00",
+  "sha256": "b9e7a7dc2eb98065ce74628adec65c5ae54c97b61fcc3edaea4ee3d6cb5c2531",
+  "metadata": {
+    "changelog": "SmartClean 1.0.9 — a newly collected item now restarts the countdown of the slot it stacks into.\n\n- New config `trash.resetTimerOnStack` (default `true`): when the same item (same ID and components) is collected again and stacks into an existing trash slot, that slot's retention countdown restarts from the item's full retention time, so a stack no longer expires piece by piece from the bottom. Set it to `false` to keep the original behaviour, where the slot keeps the expiry time from when it was first filled and stacking does not extend it.\n- All eight builds rebuilt at 1.0.9; every other code path is unchanged from 1.0.8.\n\n---\nSmartClean 1.0.9：同类物品再堆进回收站已有的格子时，那一格的倒计时会重新开始。\n\n- 新增配置 `trash.resetTimerOnStack`（默认 `true`）：同一个物品（同 ID、同组件）再次被回收并堆进已有槽位时，该槽位的保留倒计时按该物品的完整保留时长重新计时，避免一摞物品从底下开始逐个到期。设为 `false` 则保持原行为：槽位沿用第一次放入时确定的到期时间，堆叠不延长保留期。\n- 八套构建统一重建为 1.0.9，其余代码路径与 1.0.8 相同。",
+    "changelogType": "markdown",
+    "displayName": "smartclean-26.2-neoforge-1.0.9",
+    "releaseType": "release",
+    "gameVersions": [
+      16498,
+      10150,
+      14454,
+      9638,
+      9639
+    ]
+  }
+}
