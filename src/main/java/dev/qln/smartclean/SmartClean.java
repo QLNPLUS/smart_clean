@@ -29,12 +29,14 @@ public class SmartClean {
 
         SCMenus.MENUS.register(modBus);
         SCNetwork.register();
+        modBus.addListener(dev.qln.smartclean.item.SCItems::onRegister);
 
         MinecraftForge.EVENT_BUS.register(SCCommands.class);
         MinecraftForge.EVENT_BUS.addListener(SERVICE::onServerTick);
         MinecraftForge.EVENT_BUS.addListener(SERVICE::onEntityJoin);
         MinecraftForge.EVENT_BUS.addListener(SERVICE::onEntityLeave);
         MinecraftForge.EVENT_BUS.addListener(SCNetwork::onServerTick);
+        MinecraftForge.EVENT_BUS.register(dev.qln.smartclean.item.SCItems.class);
 
         // 配置在 ModConfigEvent.Loading 里应用（SCConfig::onLoad），构造阶段读会抛
         // IllegalStateException: Cannot get config value before config is loaded。
