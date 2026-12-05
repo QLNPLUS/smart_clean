@@ -26,6 +26,7 @@ public class SmartClean {
         modBus.addListener(SCConfig::onReload);
 
         SCMenus.MENUS.register(modBus);
+        modBus.addListener(dev.qln.smartclean.item.SCItems::onRegister);
         modBus.addListener(SCNetwork::register);
         modBus.addListener(dev.qln.smartclean.client.SCClient::registerScreens);
 
@@ -34,6 +35,7 @@ public class SmartClean {
         NeoForge.EVENT_BUS.addListener(SERVICE::onEntityJoin);
         NeoForge.EVENT_BUS.addListener(SERVICE::onEntityLeave);
         NeoForge.EVENT_BUS.addListener(SCNetwork::onServerTick);
+        NeoForge.EVENT_BUS.register(dev.qln.smartclean.item.SCItems.class);
 
         // 配置在 ModConfigEvent.Loading 里应用（SCConfig::onLoad）；构造阶段读会抛
         // IllegalStateException: Cannot get config value before config is loaded。
