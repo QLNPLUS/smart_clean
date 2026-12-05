@@ -17,6 +17,7 @@ public final class SCConfig {
     public static final ForgeConfigSpec.IntValue TICKS_PER_COLLECT;
     public static final ForgeConfigSpec.IntValue TICKS_KEEP_AFTER_COLLECT;
     public static final ForgeConfigSpec.BooleanValue ANNOUNCE_MESSAGES;
+    public static final ForgeConfigSpec.BooleanValue ENABLE_TRASH_BAG;
     public static final ForgeConfigSpec.IntValue MAX_PAGES;
     public static final ForgeConfigSpec.BooleanValue PLAYER_INSERT;
     public static final ForgeConfigSpec.BooleanValue SHOW_SLOT_TIMERS;
@@ -61,6 +62,11 @@ public final class SCConfig {
                 .defineInRange("ticksKeepAfterCollect", 20 * 60 * 2, 0, 20 * 60 * 60);
         ANNOUNCE_MESSAGES = b.comment("是否向在线玩家广播提示消息（预警、已回收、已清空等）。")
                 .define("announceMessages", true);
+        ENABLE_TRASH_BAG = b.comment("""
+                是否注册「收纳袋」物品（smartclean:trash_bag）。
+                开启时可以用 8 个兔子皮加 1 根线合成；关闭时物品完全不注册，注册表里查不到。
+                右键打开回收站，手持左键点方块触发回收，潜行左键清空回收站。""")
+                .define("enableTrashBag", true);
         b.pop();
 
         b.push("trash");

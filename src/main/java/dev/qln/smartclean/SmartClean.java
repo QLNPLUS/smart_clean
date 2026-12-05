@@ -29,12 +29,14 @@ public class SmartClean {
 
         SCMenus.MENUS.register(modBus);
         SCNetwork.register();
+        modBus.addListener(dev.qln.smartclean.item.SCItems::onRegister);
 
         MinecraftForge.EVENT_BUS.register(SCCommands.class);
         MinecraftForge.EVENT_BUS.addListener(SERVICE::onServerTick);
         MinecraftForge.EVENT_BUS.addListener(SERVICE::onEntityJoin);
         MinecraftForge.EVENT_BUS.addListener(SERVICE::onEntityLeave);
         MinecraftForge.EVENT_BUS.addListener(SCNetwork::onServerTick);
+        MinecraftForge.EVENT_BUS.register(dev.qln.smartclean.item.SCItems.class);
 
         // 配置改为 COMMON 后，构造阶段配置尚未加载（读取会抛 IllegalStateException），
         // 改为完全依赖 SCConfig.onLoad / onReload 事件来应用配置。
