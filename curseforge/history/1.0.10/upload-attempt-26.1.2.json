@@ -1,0 +1,17 @@
+{
+  "startedUtc": "2026-12-04T10:57:14.621062+00:00",
+  "sha256": "1abc41ea6f4493894ea15b5178eaadc9faeccd60ecb17987d31e7609f85db260",
+  "metadata": {
+    "changelog": "SmartClean 1.0.10 — the countdown can be shown as mm:ss, and the NeoForge 26.x GUI labels are visible again.\n\n- New `trash.timerFormat`: `compact` (default, `119s` / `2m` / `1h`) or `mm:ss` (`02:34`). With `mm:ss`, one hour and above still shows as `1h`, since six characters cannot fit an 18-pixel slot.\n- New `trash.timerScale`: countdown font multiplier, 0.5-1.5, default 1.0. The `mm:ss` format additionally scales to 0.6 on its own, because five characters at the normal font are about 26 GUI pixels wide and would spill into the neighbouring slot.\n- Fixed: on NeoForge 26.x the title, page indicator and item count were invisible. `GuiGraphicsExtractor.text` skips calls whose colour has no alpha bits, and those labels passed `0x404040` / `0x606060`. They are now `0xFF`-prefixed. Affects 26.1.2, 26.2 and 26.3.\n- All eight builds rebuilt at 1.0.10; the trash and stacking logic is unchanged from 1.0.9.\n\n---\nSmartClean 1.0.10：倒计时可以显示成 mm:ss，并修好 NeoForge 26.x 上看不见的界面文字。\n\n- 新增 `trash.timerFormat`：`compact`（默认，`119s` / `2m` / `1h`）或 `mm:ss`（`02:34`）。用 `mm:ss` 时一小时以上仍显示为 `1h`，因为六个字符塞不进 18 像素的槽位。\n- 新增 `trash.timerScale`：倒计时字号倍率，0.5-1.5，默认 1.0。`mm:ss` 会再自动乘 0.6——五个字符按原字号约 26 个 GUI 像素宽，会压到相邻格子。\n- 修复：NeoForge 26.x 上标题、页码和物品数量完全不显示。26.x 的 `GuiGraphicsExtractor.text` 会跳过没有 alpha 位的颜色，而这几个标签传的是 `0x404040` / `0x606060`，现已改为带 `0xFF` 前缀。涉及 26.1.2、26.2、26.3。\n- 八套构建统一重建为 1.0.10，回收与堆叠逻辑与 1.0.9 相同。",
+    "changelogType": "markdown",
+    "displayName": "smartclean-26.1.2-neoforge-1.0.10",
+    "releaseType": "release",
+    "gameVersions": [
+      16082,
+      10150,
+      14454,
+      9638,
+      9639
+    ]
+  }
+}

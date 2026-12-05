@@ -1,0 +1,40 @@
+{
+  "files": [
+    {
+      "minecraft": "1.21.1-fabric",
+      "artifact": "versions/1.21.1-fabric/build/libs/smartclean-1.21.1-fabric-1.0.11.jar",
+      "sha256": "4403447137cc198653fa20677c598444f0c90ead85e4785987eb90148050c6c2",
+      "metadata": {
+        "changelog": "SmartClean 1.0.11 — new Trash Bag item: right-click opens the bin, left-click collects, crouching left-click empties it.\n\n- New item `smartclean:trash_bag` (does not stack). Right-click opens the paged trash GUI; holding it, left-clicking a block collects world drops and cancels that block-breaking action; crouch + left-click empties the bin and announces it to everyone online.\n- Crafting: 8 rabbit hide in a ring with 1 string in the centre.\n- The icon is the vanilla bundle sprite shipped inside the mod, so it looks the same on 1.19.2 / 1.20.1 where no bundle item exists.\n- New config `general.enableTrashBag` (default true). Turning it off means the item is not registered at all: `/give` and `/summon` cannot produce it and the recipe cannot resolve.\n- All eight builds rebuilt at 1.0.11.\n\n---\nSmartClean 1.0.11：新增收纳袋物品——右键开回收站，左键回收，潜行左键清空。\n\n- 新物品 `smartclean:trash_bag`（不可堆叠）。右键打开分页回收站；手持它左键点方块会回收世界掉落物，并取消这一下挖掘；潜行左键清空回收站并广播给所有人。\n- 合成：8 个兔子皮围成一圈，中心 1 根线。\n- 图标用的是打包在 mod 里的原版收纳袋材质，1.19.2 / 1.20.1 这些没有收纳袋物品的版本看起来也一致。\n- 新配置 `general.enableTrashBag`（默认开启）。关闭后物品完全不注册：`/give`、`/summon` 都拿不到，合成表也无法匹配。\n- 八套构建统一重建为 1.0.11。",
+        "changelogType": "markdown",
+        "displayName": "smartclean-1.21.1-fabric-1.0.11",
+        "releaseType": "release",
+        "gameVersions": [
+          "1.21.1",
+          "Fabric",
+          "Java 21",
+          "Client",
+          "Server"
+        ]
+      }
+    },
+    {
+      "minecraft": "1.20.1-fabric",
+      "artifact": "versions/1.20.1-fabric/build/libs/smartclean-1.20.1-fabric-1.0.11.jar",
+      "sha256": "cabc7b216d564605792b78a9cbc29baffe1607fea177bed7986d50aa36e3d617",
+      "metadata": {
+        "changelog": "SmartClean 1.0.11 — new Trash Bag item: right-click opens the bin, left-click collects, crouching left-click empties it.\n\n- New item `smartclean:trash_bag` (does not stack). Right-click opens the paged trash GUI; holding it, left-clicking a block collects world drops and cancels that block-breaking action; crouch + left-click empties the bin and announces it to everyone online.\n- Crafting: 8 rabbit hide in a ring with 1 string in the centre.\n- The icon is the vanilla bundle sprite shipped inside the mod, so it looks the same on 1.19.2 / 1.20.1 where no bundle item exists.\n- New config `general.enableTrashBag` (default true). Turning it off means the item is not registered at all: `/give` and `/summon` cannot produce it and the recipe cannot resolve.\n- All eight builds rebuilt at 1.0.11.\n\n---\nSmartClean 1.0.11：新增收纳袋物品——右键开回收站，左键回收，潜行左键清空。\n\n- 新物品 `smartclean:trash_bag`（不可堆叠）。右键打开分页回收站；手持它左键点方块会回收世界掉落物，并取消这一下挖掘；潜行左键清空回收站并广播给所有人。\n- 合成：8 个兔子皮围成一圈，中心 1 根线。\n- 图标用的是打包在 mod 里的原版收纳袋材质，1.19.2 / 1.20.1 这些没有收纳袋物品的版本看起来也一致。\n- 新配置 `general.enableTrashBag`（默认开启）。关闭后物品完全不注册：`/give`、`/summon` 都拿不到，合成表也无法匹配。\n- 八套构建统一重建为 1.0.11。",
+        "changelogType": "markdown",
+        "displayName": "smartclean-1.20.1-fabric-1.0.11",
+        "releaseType": "release",
+        "gameVersions": [
+          "1.20.1",
+          "Fabric",
+          "Java 17",
+          "Client",
+          "Server"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "files": [
+    {
+      "minecraft": "1.20.1",
+      "artifact": "versions/1.20.1-forge/build/libs/smartclean-1.20.1-forge-1.0.11.jar",
+      "sha256": "805e21e5bff78936539966ba90b8e69dac779180174bb23cfddee03511af235b",
+      "metadata": {
+        "changelog": "SmartClean 1.0.11 — new Trash Bag item: right-click opens the bin, left-click collects, crouching left-click empties it.\n\n- New item `smartclean:trash_bag` (does not stack). Right-click opens the paged trash GUI; holding it, left-clicking a block collects world drops and cancels that block-breaking action; crouch + left-click empties the bin and announces it to everyone online.\n- Crafting: 8 rabbit hide in a ring with 1 string in the centre.\n- The icon is the vanilla bundle sprite shipped inside the mod, so it looks the same on 1.19.2 / 1.20.1 where no bundle item exists.\n- New config `general.enableTrashBag` (default true). Turning it off means the item is not registered at all: `/give` and `/summon` cannot produce it and the recipe cannot resolve.\n- All eight builds rebuilt at 1.0.11.\n\n---\nSmartClean 1.0.11：新增收纳袋物品——右键开回收站，左键回收，潜行左键清空。\n\n- 新物品 `smartclean:trash_bag`（不可堆叠）。右键打开分页回收站；手持它左键点方块会回收世界掉落物，并取消这一下挖掘；潜行左键清空回收站并广播给所有人。\n- 合成：8 个兔子皮围成一圈，中心 1 根线。\n- 图标用的是打包在 mod 里的原版收纳袋材质，1.19.2 / 1.20.1 这些没有收纳袋物品的版本看起来也一致。\n- 新配置 `general.enableTrashBag`（默认开启）。关闭后物品完全不注册：`/give`、`/summon` 都拿不到，合成表也无法匹配。\n- 八套构建统一重建为 1.0.11。",
+        "changelogType": "markdown",
+        "displayName": "smartclean-1.20.1-forge-1.0.11",
+        "releaseType": "release",
+        "gameVersions": [
+          "1.20.1",
+          "Forge",
+          "Java 17",
+          "Client",
+          "Server"
+        ]
+      }
+    },
+    {
+      "minecraft": "1.19.2",
+      "artifact": "versions/1.19.2-forge/build/libs/smartclean-1.19.2-forge-1.0.11.jar",
+      "sha256": "d48e3532c9e9ad82773f396961f9ddbc1343288fbb6d9411afe199be6799548e",
+      "metadata": {
+        "changelog": "SmartClean 1.0.11 — new Trash Bag item: right-click opens the bin, left-click collects, crouching left-click empties it.\n\n- New item `smartclean:trash_bag` (does not stack). Right-click opens the paged trash GUI; holding it, left-clicking a block collects world drops and cancels that block-breaking action; crouch + left-click empties the bin and announces it to everyone online.\n- Crafting: 8 rabbit hide in a ring with 1 string in the centre.\n- The icon is the vanilla bundle sprite shipped inside the mod, so it looks the same on 1.19.2 / 1.20.1 where no bundle item exists.\n- New config `general.enableTrashBag` (default true). Turning it off means the item is not registered at all: `/give` and `/summon` cannot produce it and the recipe cannot resolve.\n- All eight builds rebuilt at 1.0.11.\n\n---\nSmartClean 1.0.11：新增收纳袋物品——右键开回收站，左键回收，潜行左键清空。\n\n- 新物品 `smartclean:trash_bag`（不可堆叠）。右键打开分页回收站；手持它左键点方块会回收世界掉落物，并取消这一下挖掘；潜行左键清空回收站并广播给所有人。\n- 合成：8 个兔子皮围成一圈，中心 1 根线。\n- 图标用的是打包在 mod 里的原版收纳袋材质，1.19.2 / 1.20.1 这些没有收纳袋物品的版本看起来也一致。\n- 新配置 `general.enableTrashBag`（默认开启）。关闭后物品完全不注册：`/give`、`/summon` 都拿不到，合成表也无法匹配。\n- 八套构建统一重建为 1.0.11。",
+        "changelogType": "markdown",
+        "displayName": "smartclean-1.19.2-forge-1.0.11",
+        "releaseType": "release",
+        "gameVersions": [
+          "1.19.2",
+          "Forge",
+          "Java 17",
+          "Client",
+          "Server"
+        ]
+      }
+    },
+    {
+      "minecraft": "1.21.1",
+      "artifact": "versions/1.21.1-neoforge/build/libs/smartclean-1.21.1-neoforge-1.0.11.jar",
+      "sha256": "a2ba8a094989fe700fd034020ff4f2df9be16cc4659e87b7fc34d7c6c6b37032",
+      "metadata": {
+        "changelog": "SmartClean 1.0.11 — new Trash Bag item: right-click opens the bin, left-click collects, crouching left-click empties it.\n\n- New item `smartclean:trash_bag` (does not stack). Right-click opens the paged trash GUI; holding it, left-clicking a block collects world drops and cancels that block-breaking action; crouch + left-click empties the bin and announces it to everyone online.\n- Crafting: 8 rabbit hide in a ring with 1 string in the centre.\n- The icon is the vanilla bundle sprite shipped inside the mod, so it looks the same on 1.19.2 / 1.20.1 where no bundle item exists.\n- New config `general.enableTrashBag` (default true). Turning it off means the item is not registered at all: `/give` and `/summon` cannot produce it and the recipe cannot resolve.\n- All eight builds rebuilt at 1.0.11.\n\n---\nSmartClean 1.0.11：新增收纳袋物品——右键开回收站，左键回收，潜行左键清空。\n\n- 新物品 `smartclean:trash_bag`（不可堆叠）。右键打开分页回收站；手持它左键点方块会回收世界掉落物，并取消这一下挖掘；潜行左键清空回收站并广播给所有人。\n- 合成：8 个兔子皮围成一圈，中心 1 根线。\n- 图标用的是打包在 mod 里的原版收纳袋材质，1.19.2 / 1.20.1 这些没有收纳袋物品的版本看起来也一致。\n- 新配置 `general.enableTrashBag`（默认开启）。关闭后物品完全不注册：`/give`、`/summon` 都拿不到，合成表也无法匹配。\n- 八套构建统一重建为 1.0.11。",
+        "changelogType": "markdown",
+        "displayName": "smartclean-1.21.1-neoforge-1.0.11",
+        "releaseType": "release",
+        "gameVersions": [
+          "1.21.1",
+          "NeoForge",
+          "Java 21",
+          "Client",
+          "Server"
+        ]
+      }
+    },
+    {
+      "minecraft": "26.1.2",
+      "artifact": "versions/26.1.2-neoforge/build/libs/smartclean-26.1.2-neoforge-1.0.11.jar",
+      "sha256": "53c7618c53bda480a4a99340ed9d13d4aed4588ab0dffa6f4f4755ea91be54eb",
+      "metadata": {
+        "changelog": "SmartClean 1.0.11 — new Trash Bag item: right-click opens the bin, left-click collects, crouching left-click empties it.\n\n- New item `smartclean:trash_bag` (does not stack). Right-click opens the paged trash GUI; holding it, left-clicking a block collects world drops and cancels that block-breaking action; crouch + left-click empties the bin and announces it to everyone online.\n- Crafting: 8 rabbit hide in a ring with 1 string in the centre.\n- The icon is the vanilla bundle sprite shipped inside the mod, so it looks the same on 1.19.2 / 1.20.1 where no bundle item exists.\n- New config `general.enableTrashBag` (default true). Turning it off means the item is not registered at all: `/give` and `/summon` cannot produce it and the recipe cannot resolve.\n- All eight builds rebuilt at 1.0.11.\n\n---\nSmartClean 1.0.11：新增收纳袋物品——右键开回收站，左键回收，潜行左键清空。\n\n- 新物品 `smartclean:trash_bag`（不可堆叠）。右键打开分页回收站；手持它左键点方块会回收世界掉落物，并取消这一下挖掘；潜行左键清空回收站并广播给所有人。\n- 合成：8 个兔子皮围成一圈，中心 1 根线。\n- 图标用的是打包在 mod 里的原版收纳袋材质，1.19.2 / 1.20.1 这些没有收纳袋物品的版本看起来也一致。\n- 新配置 `general.enableTrashBag`（默认开启）。关闭后物品完全不注册：`/give`、`/summon` 都拿不到，合成表也无法匹配。\n- 八套构建统一重建为 1.0.11。",
+        "changelogType": "markdown",
+        "displayName": "smartclean-26.1.2-neoforge-1.0.11",
+        "releaseType": "release",
+        "gameVersions": [
+          "26.1.2",
+          "NeoForge",
+          "Java 25",
+          "Client",
+          "Server"
+        ]
+      }
+    },
+    {
+      "minecraft": "26.2",
+      "artifact": "versions/26.2-neoforge/build/libs/smartclean-26.2-neoforge-1.0.11.jar",
+      "sha256": "b357244b6c134425b0d4c357b09acf8b2dbc178ad910b81e850d0b5b70dcb214",
+      "metadata": {
+        "changelog": "SmartClean 1.0.11 — new Trash Bag item: right-click opens the bin, left-click collects, crouching left-click empties it.\n\n- New item `smartclean:trash_bag` (does not stack). Right-click opens the paged trash GUI; holding it, left-clicking a block collects world drops and cancels that block-breaking action; crouch + left-click empties the bin and announces it to everyone online.\n- Crafting: 8 rabbit hide in a ring with 1 string in the centre.\n- The icon is the vanilla bundle sprite shipped inside the mod, so it looks the same on 1.19.2 / 1.20.1 where no bundle item exists.\n- New config `general.enableTrashBag` (default true). Turning it off means the item is not registered at all: `/give` and `/summon` cannot produce it and the recipe cannot resolve.\n- All eight builds rebuilt at 1.0.11.\n\n---\nSmartClean 1.0.11：新增收纳袋物品——右键开回收站，左键回收，潜行左键清空。\n\n- 新物品 `smartclean:trash_bag`（不可堆叠）。右键打开分页回收站；手持它左键点方块会回收世界掉落物，并取消这一下挖掘；潜行左键清空回收站并广播给所有人。\n- 合成：8 个兔子皮围成一圈，中心 1 根线。\n- 图标用的是打包在 mod 里的原版收纳袋材质，1.19.2 / 1.20.1 这些没有收纳袋物品的版本看起来也一致。\n- 新配置 `general.enableTrashBag`（默认开启）。关闭后物品完全不注册：`/give`、`/summon` 都拿不到，合成表也无法匹配。\n- 八套构建统一重建为 1.0.11。",
+        "changelogType": "markdown",
+        "displayName": "smartclean-26.2-neoforge-1.0.11",
+        "releaseType": "release",
+        "gameVersions": [
+          "26.2",
+          "NeoForge",
+          "Java 25",
+          "Client",
+          "Server"
+        ]
+      }
+    },
+    {
+      "minecraft": "26.3",
+      "artifact": "versions/26.3-neoforge/build/libs/smartclean-26.3-neoforge-1.0.11.jar",
+      "sha256": "b7d1f8781f094e229c66fc8c54851d65776148e21c4edc2015956785961b8fb0",
+      "metadata": {
+        "changelog": "SmartClean 1.0.11 — new Trash Bag item: right-click opens the bin, left-click collects, crouching left-click empties it.\n\n- New item `smartclean:trash_bag` (does not stack). Right-click opens the paged trash GUI; holding it, left-clicking a block collects world drops and cancels that block-breaking action; crouch + left-click empties the bin and announces it to everyone online.\n- Crafting: 8 rabbit hide in a ring with 1 string in the centre.\n- The icon is the vanilla bundle sprite shipped inside the mod, so it looks the same on 1.19.2 / 1.20.1 where no bundle item exists.\n- New config `general.enableTrashBag` (default true). Turning it off means the item is not registered at all: `/give` and `/summon` cannot produce it and the recipe cannot resolve.\n- All eight builds rebuilt at 1.0.11.\n\n---\nSmartClean 1.0.11：新增收纳袋物品——右键开回收站，左键回收，潜行左键清空。\n\n- 新物品 `smartclean:trash_bag`（不可堆叠）。右键打开分页回收站；手持它左键点方块会回收世界掉落物，并取消这一下挖掘；潜行左键清空回收站并广播给所有人。\n- 合成：8 个兔子皮围成一圈，中心 1 根线。\n- 图标用的是打包在 mod 里的原版收纳袋材质，1.19.2 / 1.20.1 这些没有收纳袋物品的版本看起来也一致。\n- 新配置 `general.enableTrashBag`（默认开启）。关闭后物品完全不注册：`/give`、`/summon` 都拿不到，合成表也无法匹配。\n- 八套构建统一重建为 1.0.11。",
+        "changelogType": "markdown",
+        "displayName": "smartclean-26.3-neoforge-1.0.11",
+        "releaseType": "release",
+        "gameVersions": [
+          "26.3",
+          "NeoForge",
+          "Java 25",
+          "Client",
+          "Server"
+        ]
+      }
+    }
+  ]
+}
