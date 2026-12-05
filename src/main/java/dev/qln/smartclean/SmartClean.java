@@ -26,6 +26,7 @@ public class SmartClean {
         modBus.addListener(SCConfig::onReload);
 
         SCMenus.MENUS.register(modBus);
+        modBus.addListener(dev.qln.smartclean.item.SCItems::onRegister);
         modBus.addListener(SCNetwork::register);
         modBus.addListener(dev.qln.smartclean.client.SCClient::registerScreens);
 
@@ -34,6 +35,7 @@ public class SmartClean {
         NeoForge.EVENT_BUS.addListener(SERVICE::onEntityJoin);
         NeoForge.EVENT_BUS.addListener(SERVICE::onEntityLeave);
         NeoForge.EVENT_BUS.addListener(SCNetwork::onServerTick);
+        NeoForge.EVENT_BUS.register(dev.qln.smartclean.item.SCItems.class);
 
         // 配置改为 COMMON 后，构造阶段配置尚未加载（读取会抛 IllegalStateException），
         // 改为完全依赖 SCConfig.onLoad / onReload 事件来应用配置。
