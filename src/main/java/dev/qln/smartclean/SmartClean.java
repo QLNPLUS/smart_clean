@@ -2,6 +2,7 @@ package dev.qln.smartclean;
 
 import dev.qln.smartclean.command.SCCommands;
 import dev.qln.smartclean.config.SCConfig;
+import dev.qln.smartclean.item.SCItems;
 import dev.qln.smartclean.menu.SCMenus;
 import dev.qln.smartclean.net.SCNetwork;
 import dev.qln.smartclean.service.TrashService;
@@ -21,6 +22,7 @@ public class SmartClean implements ModInitializer {
         SCConfig.load();
 
         SCMenus.register();
+        SCItems.register();
         SCNetwork.registerCommon();
         SCCommands.register();
         SCEvents.register();
