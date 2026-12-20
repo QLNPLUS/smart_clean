@@ -1,0 +1,40 @@
+{
+ "files": [
+  {
+   "minecraft": "1.21.1-fabric",
+   "artifact": "versions/1.21.1-fabric/build/libs/smartclean-1.21.1-fabric-1.0.12.jar",
+   "sha256": "30de066d2c5aac9781a26734c68fdb19d7f4a1d8b53abf15911f0d51d3570a95",
+   "metadata": {
+    "changelog": "SmartClean 1.0.12 sends its notices to the action bar when you want them out of chat, makes `/smartclean reload` a real hot reload, and adds NeoForge 26.4.\n\n## New\n- **`general.useActionBar`** (default `false`). Turning it on puts pre-collect warnings, \"collected\" notices, purge notices and Trash Bag feedback into the action bar above the hotbar instead of the chat box. Command output (`/smartclean status`, `help`, …) always stays in chat.\n- **NeoForge 26.4 support** (Minecraft 26.4.1). A new `smartclean-26.4.1-neoforge` file joins the lineup.\n\n## Fixed\n- **`/smartclean reload` now really re-reads the config file** on Forge and NeoForge. It used to refresh the spec but never write the parsed values back, so the new values only took effect after a restart. Every documented key is now applied immediately.\n- **The page arrows in the trash GUI did nothing on 26.3 and 26.4.** Mouse buttons became 1-based in 26.3, so the \"is this a left click\" check never matched. It now compares against `InputConstants.MOUSE_BUTTON_LEFT`, which is correct on every supported version.\n- **Worlds failed to load on 26.4** with `UnsupportedOperationException: Unsupported predicate` — the command permissions used lambdas, which 26.4 rejects. They now use `Commands.hasPermission(...)`.\n- The 26.4 startup log no longer claims to be \"1.21.1\".\n\n---\n\nSmartClean 1.0.12 让提示可以走 action bar 而不是聊天框，把 `/smartclean reload` 做成真正的热重载，并新增 NeoForge 26.4 支持。\n\n## 新增\n- **`general.useActionBar`**（默认 `false`）。开启后，回收预警、「已回收」、「已清空」以及收纳袋的反馈都会显示在物品栏上方的动作栏，而不是聊天框。命令输出（`/smartclean status`、`help` 等）仍然走聊天框。\n- **支持 NeoForge 26.4**（Minecraft 26.4.1）。新增 `smartclean-26.4.1-neoforge` 文件。\n\n## 修复\n- **`/smartclean reload` 在 Forge / NeoForge 上现在真的会重读配置文件**。以前只是刷新了 spec，解析出来的值没有写回去，改完必须重启才生效。现在所有文档化键值都会立即生效。\n- **26.3 与 26.4 上回收界面翻页按钮点了没反应**。26.3 起鼠标按键编号改成 1-based，判断「是否左键」的条件永远不成立。现在改为比较 `InputConstants.MOUSE_BUTTON_LEFT`，各版本都正确。\n- **26.4 上世界无法加载**，报 `UnsupportedOperationException: Unsupported predicate` —— 命令权限用了 lambda，26.4 不接受。现已改用 `Commands.hasPermission(...)`。\n- 26.4 启动日志不再自称「1.21.1」。",
+    "changelogType": "markdown",
+    "displayName": "smartclean-1.21.1-fabric-1.0.12",
+    "releaseType": "release",
+    "gameVersions": [
+     "1.21.1",
+     "Fabric",
+     "Java 21",
+     "Client",
+     "Server"
+    ]
+   }
+  },
+  {
+   "minecraft": "1.20.1-fabric",
+   "artifact": "versions/1.20.1-fabric/build/libs/smartclean-1.20.1-fabric-1.0.12.jar",
+   "sha256": "b5f0156ca87530f7d86383ff7e278e69c0c7ea5933409caa572b67ac88170615",
+   "metadata": {
+    "changelog": "SmartClean 1.0.12 sends its notices to the action bar when you want them out of chat, makes `/smartclean reload` a real hot reload, and adds NeoForge 26.4.\n\n## New\n- **`general.useActionBar`** (default `false`). Turning it on puts pre-collect warnings, \"collected\" notices, purge notices and Trash Bag feedback into the action bar above the hotbar instead of the chat box. Command output (`/smartclean status`, `help`, …) always stays in chat.\n- **NeoForge 26.4 support** (Minecraft 26.4.1). A new `smartclean-26.4.1-neoforge` file joins the lineup.\n\n## Fixed\n- **`/smartclean reload` now really re-reads the config file** on Forge and NeoForge. It used to refresh the spec but never write the parsed values back, so the new values only took effect after a restart. Every documented key is now applied immediately.\n- **The page arrows in the trash GUI did nothing on 26.3 and 26.4.** Mouse buttons became 1-based in 26.3, so the \"is this a left click\" check never matched. It now compares against `InputConstants.MOUSE_BUTTON_LEFT`, which is correct on every supported version.\n- **Worlds failed to load on 26.4** with `UnsupportedOperationException: Unsupported predicate` — the command permissions used lambdas, which 26.4 rejects. They now use `Commands.hasPermission(...)`.\n- The 26.4 startup log no longer claims to be \"1.21.1\".\n\n---\n\nSmartClean 1.0.12 让提示可以走 action bar 而不是聊天框，把 `/smartclean reload` 做成真正的热重载，并新增 NeoForge 26.4 支持。\n\n## 新增\n- **`general.useActionBar`**（默认 `false`）。开启后，回收预警、「已回收」、「已清空」以及收纳袋的反馈都会显示在物品栏上方的动作栏，而不是聊天框。命令输出（`/smartclean status`、`help` 等）仍然走聊天框。\n- **支持 NeoForge 26.4**（Minecraft 26.4.1）。新增 `smartclean-26.4.1-neoforge` 文件。\n\n## 修复\n- **`/smartclean reload` 在 Forge / NeoForge 上现在真的会重读配置文件**。以前只是刷新了 spec，解析出来的值没有写回去，改完必须重启才生效。现在所有文档化键值都会立即生效。\n- **26.3 与 26.4 上回收界面翻页按钮点了没反应**。26.3 起鼠标按键编号改成 1-based，判断「是否左键」的条件永远不成立。现在改为比较 `InputConstants.MOUSE_BUTTON_LEFT`，各版本都正确。\n- **26.4 上世界无法加载**，报 `UnsupportedOperationException: Unsupported predicate` —— 命令权限用了 lambda，26.4 不接受。现已改用 `Commands.hasPermission(...)`。\n- 26.4 启动日志不再自称「1.21.1」。",
+    "changelogType": "markdown",
+    "displayName": "smartclean-1.20.1-fabric-1.0.12",
+    "releaseType": "release",
+    "gameVersions": [
+     "1.20.1",
+     "Fabric",
+     "Java 17",
+     "Client",
+     "Server"
+    ]
+   }
+  }
+ ]
+}
