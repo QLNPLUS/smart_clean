@@ -1,6 +1,7 @@
 package dev.qln.smartclean.command;
 
 import dev.qln.smartclean.SmartClean;
+import dev.qln.smartclean.config.SCConfig;
 import dev.qln.smartclean.menu.TrashMenu;
 import dev.qln.smartclean.net.SCNetwork;
 import net.minecraft.commands.CommandSourceStack;
@@ -77,8 +78,8 @@ public final class SCCommands {
     }
 
     private static int reload(CommandSourceStack src) {
-        SmartClean.SERVICE.applyConfig();
-        src.sendSuccess(() -> Component.literal("已从配置文件应用参数。"), true);
+        SCConfig.reloadFromDisk();
+        src.sendSuccess(() -> Component.literal("已从配置文件重新读取参数。"), true);
         return 1;
     }
 

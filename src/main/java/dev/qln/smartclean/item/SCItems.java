@@ -66,7 +66,7 @@ public final class SCItems {
             }
         } else {
             int moved = SmartClean.SERVICE.collectNow();
-            player.sendSystemMessage(Component.literal("已回收掉落物（" + moved + " 个实体）"));
+            player.sendSystemMessage(Component.literal("已回收掉落物（" + moved + " 个实体）"), SCConfig.USE_ACTION_BAR.get());
         }
     }
 
