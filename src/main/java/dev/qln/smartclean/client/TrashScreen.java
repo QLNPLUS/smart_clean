@@ -159,7 +159,9 @@ public class TrashScreen extends AbstractContainerScreen<TrashMenu> {
 
     @Override
     public boolean mouseClicked(MouseButtonEvent event, boolean doubleClick) {
-        if (event.button() == 0) {
+        // 26.3 起 MouseButtonInfo 改用 1-based（左键=1），26.1/26.2 仍是 0，
+        // 用 InputConstants 常量比较，跨版本都对。
+        if (event.button() == com.mojang.blaze3d.platform.InputConstants.MOUSE_BUTTON_LEFT) {
             int buttonY = buttonTop();
             if (this.menu.getPage() > 0 && isInside(event.x(), event.y(), buttonLeftX(), buttonY, BTN_W, BTN_H)) {
                 requestPage(-1);

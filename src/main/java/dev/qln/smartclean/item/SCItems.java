@@ -68,11 +68,11 @@ public final class SCItems {
             Component message = Component.literal("已清除回收站物品（" + cleared + " 格）");
             MinecraftServer server = ServerLifecycleHooks.getCurrentServer();
             if (server != null) {
-                server.getPlayerList().getPlayers().forEach(p -> p.sendSystemMessage(message));
+                server.getPlayerList().getPlayers().forEach(p -> p.sendSystemMessage(message, SCConfig.USE_ACTION_BAR.get()));
             }
         } else {
             int moved = SmartClean.SERVICE.collectNow();
-            player.sendSystemMessage(Component.literal("已回收掉落物（" + moved + " 个实体）"));
+            player.sendSystemMessage(Component.literal("已回收掉落物（" + moved + " 个实体）"), SCConfig.USE_ACTION_BAR.get());
         }
     }
 
