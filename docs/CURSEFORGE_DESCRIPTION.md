@@ -15,8 +15,9 @@ Dropped items are swept into a shared trash bin instead of being deleted. Player
 - **Scheduled cleanup with warnings.** Configure the interval, and broadcast warnings at 60/30/10/5… seconds before each sweep.
 - **Blacklist.** Items on the blacklist are never swept and never purged.
 - **Void protection.** Items that fall below the world floor are lifted back to a safe position instead of vanishing.
+- **Notices in the action bar.** `general.useActionBar = true` moves pre-collect warnings, collect/purge notices and Trash Bag feedback to the action bar above the hotbar instead of the chat box. Command replies (`/smartclean status`, `help`, …) always stay in chat.
 - **Gradient chat messages.** Message templates support `<gradient:#RRGGBB:#RRGGBB>text</gradient>`, colour-less placeholders such as `{time}`, `{entities}`, `{slots}` and `{keep}`, and hot reload.
-- **Config hot reload.** Edit and save `config/smartclean-common.toml`, or run `/smartclean reload`.
+- **Config hot reload.** Run `/smartclean reload` to re-read the config from disk — every key applies immediately, no restart needed (Fabric reloads the file on its own). The file is `config/smartclean-common.toml` on most builds and `config/smartclean-local.toml` on 26.3 / 26.4.
 
 ## Commands
 
@@ -66,7 +67,7 @@ The page arrows and the countdown labels are rendered by the client, so **player
 
 ## Notes
 
-- Separate builds are published for each supported Minecraft / mod-loader combination — Forge 1.19.2, Forge 1.20.1, NeoForge 1.21.1, Fabric 1.20.1, Fabric 1.21.1, NeoForge 26.1.2, NeoForge 26.2 and NeoForge 26.3; pick the file matching your server and loader. Fabric builds need Fabric Loader 0.16+ and Fabric API.
+- Separate builds are published for each supported Minecraft / mod-loader combination — Forge 1.19.2, Forge 1.20.1, NeoForge 1.21.1, Fabric 1.20.1, Fabric 1.21.1, NeoForge 26.1.2, NeoForge 26.2, NeoForge 26.3 and NeoForge 26.4 (Minecraft 26.4.1); pick the file matching your server and loader. Fabric builds need Fabric Loader 0.16+ and Fabric API.
 - The bin is shared and global: every player sees the same pages. Take items early, they expire on their own timers.
 - Compression rules only look at item IDs, not NBT/components. Use them deliberately — a rule that runs away (target amount ≥ source amount for the same item) is rejected at load time.
 - Only one cleaner mod should manage drops on a server; running several cleaners at the same time leads to double sweeping.
@@ -96,8 +97,9 @@ SmartClean 是一个面向 Minecraft 服务端的掉落物清理与回收站模�
 - **定时清理与预警。** 可配置清理间隔，并在清理前 60/30/10/5… 秒逐档广播预警。
 - **黑名单。** 黑名单物品不会被扫走，也不会被清空。
 - **虚空保护。** 掉进虚空的物品会被拉回到安全位置，而不是直接消失。
+- **动作栏提示。** `general.useActionBar = true` 把回收预警、回收/清空提示与收纳袋反馈移到物品栏上方的动作栏，不再占用聊天框。命令回复（`/smartclean status`、`help` 等）仍然走聊天框。
 - **渐变消息。** 消息模板支持 `<gradient:#RRGGBB:#RRGGBB>文本</gradient>`、`{time}`／`{entities}`／`{slots}`／`{keep}` 等占位符，并支持热重载。
-- **配置热重载。** 编辑并保存 `config/smartclean-common.toml` 即生效，也可以执行 `/smartclean reload`。
+- **配置热重载。** 执行 `/smartclean reload` 会重新读取磁盘上的配置文件，所有键值当场生效，不用重启（Fabric 自己就会重读文件）。文件名在多数版本是 `config/smartclean-common.toml`，26.3 / 26.4 上是 `config/smartclean-local.toml`。
 
 ## 命令
 
