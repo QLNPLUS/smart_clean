@@ -26,6 +26,7 @@ public final class SCConfig {
     public static int TICKS_PER_COLLECT = 20 * 60 * 5;
     public static int TICKS_KEEP_AFTER_COLLECT = 20 * 60 * 2;
     public static boolean ANNOUNCE_MESSAGES = true;
+    public static boolean USE_ACTION_BAR = false;
     public static boolean ENABLE_TRASH_BAG = true;
 
     public static int MAX_PAGES = 8;
@@ -82,6 +83,7 @@ public final class SCConfig {
         TICKS_PER_COLLECT = clamp(intVal(map, "general.ticksPerCollect", TICKS_PER_COLLECT), 20, 20 * 60 * 60);
         TICKS_KEEP_AFTER_COLLECT = clamp(intVal(map, "general.ticksKeepAfterCollect", TICKS_KEEP_AFTER_COLLECT), 0, 20 * 60 * 60);
         ANNOUNCE_MESSAGES = bool(map, "general.announceMessages", ANNOUNCE_MESSAGES);
+        USE_ACTION_BAR = bool(map, "messages.useActionBar", USE_ACTION_BAR);
         ENABLE_TRASH_BAG = bool(map, "general.enableTrashBag", ENABLE_TRASH_BAG);
 
         MAX_PAGES = clamp(intVal(map, "trash.maxPages", MAX_PAGES), 1, 64);
@@ -154,6 +156,8 @@ public final class SCConfig {
         b.append("ticksKeepAfterCollect = ").append(TICKS_KEEP_AFTER_COLLECT).append('\n');
         b.append("# 是否向在线玩家广播提示消息。\n");
         b.append("announceMessages = ").append(ANNOUNCE_MESSAGES).append("\n\n");
+        b.append("# 提示信息是否显示在 action bar（物品栏上方）而不是聊天框。\n");
+        b.append("useActionBar = ").append(USE_ACTION_BAR).append("\n\n");
         b.append("# 是否注册收纳袋物品（smartclean:trash_bag）：开启可用 8 兔子皮 + 1 线合成。\n");
         b.append("enableTrashBag = ").append(ENABLE_TRASH_BAG).append("\n\n");
 
