@@ -39,6 +39,6 @@ public class SmartClean {
 
         // 配置在 ModConfigEvent.Loading 里应用（SCConfig::onLoad）；构造阶段读会抛
         // IllegalStateException: Cannot get config value before config is loaded。
-        LOGGER.info("[SmartClean] initialized (NeoForge 1.21.1).");
+        LOGGER.info("[SmartClean] initialized (NeoForge 26.4.1).");
     }
 }

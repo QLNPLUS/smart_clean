@@ -1,11 +1,11 @@
 package dev.qln.smartclean.command;
-import net.minecraft.server.permissions.Permissions;
 
 import dev.qln.smartclean.SmartClean;
 import dev.qln.smartclean.config.SCConfig;
 import dev.qln.smartclean.menu.TrashMenu;
 import dev.qln.smartclean.net.SCNetwork;
 import net.minecraft.commands.CommandSourceStack;
+import net.minecraft.commands.CommandPermissionLevels;
 import net.minecraft.commands.Commands;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
@@ -22,15 +22,15 @@ public final class SCCommands {
                 Commands.literal("smartclean")
                         .then(Commands.literal("help").executes(ctx -> help(ctx.getSource())))
                         .then(Commands.literal("collect")
-                                .requires(src -> src.permissions().hasPermission(Permissions.COMMANDS_MODERATOR))
+                                .requires(Commands.hasPermission(CommandPermissionLevels.LEVEL_MODERATORS))
                                 .executes(ctx -> collect(ctx.getSource())))
                         .then(Commands.literal("gui").executes(ctx -> openGui(ctx.getSource())))
                         .then(Commands.literal("purge")
-                                .requires(src -> src.permissions().hasPermission(Permissions.COMMANDS_MODERATOR))
+                                .requires(Commands.hasPermission(CommandPermissionLevels.LEVEL_MODERATORS))
                                 .executes(ctx -> purge(ctx.getSource())))
                         .then(Commands.literal("status").executes(ctx -> status(ctx.getSource())))
                         .then(Commands.literal("reload")
-                                .requires(src -> src.permissions().hasPermission(Permissions.COMMANDS_MODERATOR))
+                                .requires(Commands.hasPermission(CommandPermissionLevels.LEVEL_MODERATORS))
                                 .executes(ctx -> reload(ctx.getSource())))
         );
     }
