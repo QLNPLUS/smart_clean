@@ -32,6 +32,7 @@ public class TrashService {
     private int keepTicks = 20 * 60 * 2;
     private boolean autoCollect = true;
     private boolean announce = true;
+    private boolean useActionBar = false;
     private int maxPages = TrashStore.DEFAULT_MAX_PAGES;
 
     private String prefixRaw = "[SmartClean]";
@@ -80,6 +81,7 @@ public class TrashService {
         this.keepTicks = SCConfig.TICKS_KEEP_AFTER_COLLECT;
         this.autoCollect = SCConfig.ENABLE_AUTO_COLLECT;
         this.announce = SCConfig.ANNOUNCE_MESSAGES;
+        this.useActionBar = SCConfig.USE_ACTION_BAR;
         this.maxPages = SCConfig.MAX_PAGES;
         this.prefixRaw = SCConfig.PREFIX;
 
@@ -430,7 +432,11 @@ public class TrashService {
         Component prefix = MessageUtil.render(prefixRaw);
         Component content = MessageUtil.render(template, ph);
         Component message = MessageUtil.withPrefix(prefix, content);
-        server.getPlayerList().getPlayers().forEach(p -> p.sendSystemMessage(message));
+        if (useActionBar) {
+            server.getPlayerList().getPlayers().forEach(p -> p.displayClientMessage(message, true));
+        } else {
+            server.getPlayerList().getPlayers().forEach(p -> p.sendSystemMessage(message));
+        }
     }
 
     /** 供外部（命令/网络）判断某掉落物是否受独立倒计时管理。 */
