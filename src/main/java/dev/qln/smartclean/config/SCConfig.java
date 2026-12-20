@@ -6,8 +6,17 @@ import net.minecraftforge.fml.ModLoadingContext;
 import net.minecraftforge.fml.config.ModConfig;
 import net.minecraftforge.fml.event.config.ModConfigEvent;
 
+import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Map;
+import java.io.IOException;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
+
+import net.minecraftforge.fml.loading.FMLPaths;
 
 public final class SCConfig {
 
@@ -17,6 +26,7 @@ public final class SCConfig {
     public static final ForgeConfigSpec.IntValue TICKS_PER_COLLECT;
     public static final ForgeConfigSpec.IntValue TICKS_KEEP_AFTER_COLLECT;
     public static final ForgeConfigSpec.BooleanValue ANNOUNCE_MESSAGES;
+    public static final ForgeConfigSpec.BooleanValue USE_ACTION_BAR;
     public static final ForgeConfigSpec.BooleanValue ENABLE_TRASH_BAG;
     public static final ForgeConfigSpec.IntValue MAX_PAGES;
     public static final ForgeConfigSpec.BooleanValue PLAYER_INSERT;
@@ -62,6 +72,10 @@ public final class SCConfig {
                 .defineInRange("ticksKeepAfterCollect", 20 * 60 * 2, 0, 20 * 60 * 60);
         ANNOUNCE_MESSAGES = b.comment("是否向在线玩家广播提示消息（预警、已回收、已清空等）。")
                 .define("announceMessages", true);
+        USE_ACTION_BAR = b.comment("""
+                提示信息是否显示在物品栏上方的动作栏（action bar），而不是聊天框。
+                只影响预警、回收、清空这类提示；/smartclean status 之类的命令输出仍走聊天框。""")
+                .define("useActionBar", false);
         ENABLE_TRASH_BAG = b.comment("""
                 是否注册「收纳袋」物品（smartclean:trash_bag）。
                 开启时可以用 8 个兔子皮加 1 根线合成；关闭时物品完全不注册，注册表里查不到。
@@ -166,6 +180,162 @@ public final class SCConfig {
     }
 
     private SCConfig() {}
+
+    /** 配置文件名（与 SCConfig.register 注册的类型对应）。 */
+    private static final String CONFIG_FILE = "smartclean-common.toml";
+
+    /**
+     * 从磁盘重新读取配置文件并写回 spec，再应用到服务。
+     * FileWatcher 关闭时也能靠 /smartclean reload 热更新；spec 里没有的键保持原值。
+     */
+    public static void reloadFromDisk() {
+        Path file = net.minecraftforge.fml.loading.FMLPaths.CONFIGDIR.get().resolve(CONFIG_FILE);
+        if (!Files.exists(file)) {
+            SmartClean.LOGGER.warn("[SmartClean] 配置文件不存在：{}", file);
+            return;
+        }
+        Map<String, String> values;
+        try {
+            values = parseToml(file);
+        } catch (IOException e) {
+            SmartClean.LOGGER.warn("[SmartClean] 读取配置失败：{}", e.toString());
+            return;
+        }
+        applyAll(values);
+        SmartClean.SERVICE.applyConfig();
+    }
+
+    /** 按已知键名把文件里的值写回 spec——不依赖 spec 内部的键遍历结构。 */
+    private static void applyAll(Map<String, String> m) {
+        ENABLE_AUTO_COLLECT.set(bool(m, "general.enableAutoCollect", ENABLE_AUTO_COLLECT.get()));
+        ANNOUNCE_MESSAGES.set(bool(m, "general.announceMessages", ANNOUNCE_MESSAGES.get()));
+        USE_ACTION_BAR.set(bool(m, "general.useActionBar", USE_ACTION_BAR.get()));
+        ENABLE_TRASH_BAG.set(bool(m, "general.enableTrashBag", ENABLE_TRASH_BAG.get()));
+        PLAYER_INSERT.set(bool(m, "trash.playerInsert", PLAYER_INSERT.get()));
+        SHOW_SLOT_TIMERS.set(bool(m, "trash.showSlotTimers", SHOW_SLOT_TIMERS.get()));
+        RESET_TIMER_ON_STACK.set(bool(m, "trash.resetTimerOnStack", RESET_TIMER_ON_STACK.get()));
+        ENABLE_VOID_PROTECT.set(bool(m, "void_protection.enableVoidProtect", ENABLE_VOID_PROTECT.get()));
+        VOID_RESET_VELOCITY.set(bool(m, "void_protection.resetVelocity", VOID_RESET_VELOCITY.get()));
+
+        TICKS_PER_COLLECT.set(intVal(m, "general.ticksPerCollect", TICKS_PER_COLLECT.get()));
+        TICKS_KEEP_AFTER_COLLECT.set(intVal(m, "general.ticksKeepAfterCollect", TICKS_KEEP_AFTER_COLLECT.get()));
+        MAX_PAGES.set(intVal(m, "trash.maxPages", MAX_PAGES.get()));
+        VOID_RAISE_MAX_STEPS.set(intVal(m, "void_protection.raiseMaxSteps", VOID_RAISE_MAX_STEPS.get()));
+
+        TIMER_FORMAT.set(string(m, "trash.timerFormat", TIMER_FORMAT.get()));
+        PREFIX.set(string(m, "messages.prefix", PREFIX.get()));
+        MSG_PRE_COLLECT.set(string(m, "messages.msgPreCollect", MSG_PRE_COLLECT.get()));
+        MSG_COLLECTED.set(string(m, "messages.msgCollected", MSG_COLLECTED.get()));
+        MSG_ITEM_SWEPT.set(string(m, "messages.msgItemSwept", MSG_ITEM_SWEPT.get()));
+        MSG_PURGED.set(string(m, "messages.msgPurged", MSG_PURGED.get()));
+        MSG_STATUS.set(string(m, "messages.msgStatus", MSG_STATUS.get()));
+        MSG_HELP.set(string(m, "messages.msgHelp", MSG_HELP.get()));
+        MSG_CMD_COLLECT.set(string(m, "messages.msgCmdCollect", MSG_CMD_COLLECT.get()));
+        MSG_CMD_COLLECT_NONE.set(string(m, "messages.msgCmdCollectNone", MSG_CMD_COLLECT_NONE.get()));
+        MSG_CMD_PURGE.set(string(m, "messages.msgCmdPurge", MSG_CMD_PURGE.get()));
+
+        TIMER_SCALE.set(doubleVal(m, "trash.timerScale", TIMER_SCALE.get()));
+
+        setList(ITEM_BLACKLIST, stringList(m, "blacklist.items"));
+        setList(SWEEP_LIFETIMES, stringList(m, "sweep_per_item.itemLifetimes"));
+        setList(KEEP_DURATIONS, stringList(m, "retention_per_item.itemKeepDurations"));
+        setList(COMPRESS_RULES, stringList(m, "compress.rules"));
+        setList(WARN_SECONDS, intList(m, "messages.warnSeconds"));
+    }
+
+    private static boolean bool(Map<String, String> m, String key, boolean def) {
+        String v = m.get(key);
+        return v == null ? def : "true".equalsIgnoreCase(v.strip());
+    }
+
+    private static int intVal(Map<String, String> m, String key, int def) {
+        String v = m.get(key);
+        if (v == null) return def;
+        try {
+            return Integer.parseInt(v.strip());
+        } catch (NumberFormatException e) {
+            return def;
+        }
+    }
+
+    private static double doubleVal(Map<String, String> m, String key, double def) {
+        String v = m.get(key);
+        if (v == null) return def;
+        try {
+            return Double.parseDouble(v.strip());
+        } catch (NumberFormatException e) {
+            return def;
+        }
+    }
+
+    private static String string(Map<String, String> m, String key, String def) {
+        String v = m.get(key);
+        return v == null ? def : unquoteToml(v);
+    }
+
+    private static List<String> stringList(Map<String, String> m, String key) {
+        String v = m.get(key);
+        return v == null ? List.of() : splitTomlArray(v);
+    }
+
+    private static List<Integer> intList(Map<String, String> m, String key) {
+        List<Integer> out = new ArrayList<>();
+        for (String part : stringList(m, key)) {
+            try {
+                out.add(Integer.parseInt(part));
+            } catch (NumberFormatException ignored) {
+            }
+        }
+        return out;
+    }
+
+
+
+    private static Map<String, String> parseToml(Path file) throws IOException {
+        Map<String, String> map = new LinkedHashMap<>();
+        String section = "";
+        for (String raw : Files.readAllLines(file, StandardCharsets.UTF_8)) {
+            String line = raw.strip();
+            if (line.isEmpty() || line.startsWith("#")) continue;
+            if (line.startsWith("[") && line.endsWith("]")) {
+                section = line.substring(1, line.length() - 1).strip();
+                continue;
+            }
+            int eq = line.indexOf('=');
+            if (eq <= 0) continue;
+            String key = line.substring(0, eq).strip();
+            String value = line.substring(eq + 1).strip();
+            int hash = value.indexOf(" #");
+            if (hash > 0) value = value.substring(0, hash).strip();
+            map.put(section.isEmpty() ? key : section + "." + key, value);
+        }
+        return map;
+    }
+
+    private static String unquoteToml(String value) {
+        String v = value.strip();
+        if (v.length() >= 2 && v.startsWith("\"") && v.endsWith("\"")) {
+            return v.substring(1, v.length() - 1);
+        }
+        return v;
+    }
+
+    private static List<String> splitTomlArray(String raw) {
+        String body = raw.strip();
+        if (body.startsWith("[")) body = body.substring(1);
+        if (body.endsWith("]")) body = body.substring(0, body.length() - 1);
+        List<String> parts = new ArrayList<>();
+        for (String part : body.split(",")) {
+            String v = unquoteToml(part);
+            if (!v.isEmpty()) parts.add(v);
+        }
+        return parts;
+    }
+
+    @SuppressWarnings({"unchecked", "rawtypes"})
+    private static void setList(ForgeConfigSpec.ConfigValue value, List<?> list) {
+        value.set(list);
+    }
 
     public static void register() {
         // 用 COMMON 而不是 SERVER：配置文件落在 config/ 目录（文件名 smartclean-common.toml），玩家可直接编辑，
