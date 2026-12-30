@@ -1,0 +1,46 @@
+{
+  "pins": {
+    "1.19.2-forge": {
+      "dev/qln/smartclean/client/ClientSyncHandler.java": "2c1279b54be272f120b63a4f2996110e5ebffe2e36dee10c591c3ca4b9bab97c",
+      "dev/qln/smartclean/client/SCClient.java": "952464a54ecebc2689aeac2a33a88b23582b80b0fb7885da6ab13f236fd03795",
+      "dev/qln/smartclean/config/SCConfig.java": "dc96c5e9f20362cd1b7366b003abf394f5a955c593230892085f5e1642752c8b",
+      "dev/qln/smartclean/item/SCItems.java": "800fa1dbd85ddc76258c95f8b56c4bad9fcc1acc53539b2779344ec1e5b02763",
+      "dev/qln/smartclean/item/TrashBagItem.java": "df27232d673d54fa0c7a22899bc09849df821394b86be5754205f337484ad017",
+      "dev/qln/smartclean/menu/SCMenus.java": "a2803d27899bfb66ec536b40fa327125904b635c0c9f7ff958228d5284aa22cf",
+      "dev/qln/smartclean/menu/TrashSlot.java": "9c5935e5fd17550d8bb35dbee5eb4e39f6d9c6d033b523eadb9a0cd55ad80908",
+      "dev/qln/smartclean/net/SCNetwork.java": "5c7855e3f336937d83f0edb617b9b49b2220b98bdb78d362d2355a3423ef05a0",
+      "dev/qln/smartclean/storage/CompressRule.java": "c08097225eb0acba0c39f4809b3f70e3880cfed14f7ca5b279edf4d22b297bb2",
+      "dev/qln/smartclean/storage/TrashStore.java": "b80efebddaa2b8e63f1569aa1667906efdc53fc544c3546d60f3c83772db80b3",
+      "dev/qln/smartclean/util/BusinessNotice.java": "b3c99f97bbf1778667ea060ac0567a3f21f3175ece70772ac418e3ecbc720fbf",
+      "dev/qln/smartclean/util/MessageUtil.java": "ebe53bd400c7b27ce40d99d165abc1ac21c369f1ae7707bab75c97d4887cc5d6",
+      "dev/qln/smartclean/command/SCCommands.java": "3a1de1aa5d62455197b7584e1f3ed2d43347a840a1d6ae0eb56d6dbdf255160c",
+      "dev/qln/smartclean/menu/TrashMenu.java": "251fc7198ac0de49f87e65619d09b2d3eae1ccf246cbeb78820c84694522ad24",
+      "dev/qln/smartclean/service/TrashService.java": "ca855569bc7a06f2a57bbaddcde0ed560ecf4c5c17894e3155a547f47f730990",
+      "dev/qln/smartclean/storage/TrashPageView.java": "e3e178dd850c0095de8fd2ab68b0f626e264213e48c5e4378c98646d595b0f3c"
+    },
+    "1.20.1-forge": {
+      "dev/qln/smartclean/client/ClientSyncHandler.java": "2c1279b54be272f120b63a4f2996110e5ebffe2e36dee10c591c3ca4b9bab97c",
+      "dev/qln/smartclean/client/SCClient.java": "952464a54ecebc2689aeac2a33a88b23582b80b0fb7885da6ab13f236fd03795",
+      "dev/qln/smartclean/config/SCConfig.java": "dc96c5e9f20362cd1b7366b003abf394f5a955c593230892085f5e1642752c8b",
+      "dev/qln/smartclean/item/SCItems.java": "800fa1dbd85ddc76258c95f8b56c4bad9fcc1acc53539b2779344ec1e5b02763",
+      "dev/qln/smartclean/item/TrashBagItem.java": "df27232d673d54fa0c7a22899bc09849df821394b86be5754205f337484ad017",
+      "dev/qln/smartclean/menu/SCMenus.java": "a2803d27899bfb66ec536b40fa327125904b635c0c9f7ff958228d5284aa22cf",
+      "dev/qln/smartclean/menu/TrashSlot.java": "9c5935e5fd17550d8bb35dbee5eb4e39f6d9c6d033b523eadb9a0cd55ad80908",
+      "dev/qln/smartclean/net/SCNetwork.java": "5c7855e3f336937d83f0edb617b9b49b2220b98bdb78d362d2355a3423ef05a0",
+      "dev/qln/smartclean/storage/CompressRule.java": "c08097225eb0acba0c39f4809b3f70e3880cfed14f7ca5b279edf4d22b297bb2",
+      "dev/qln/smartclean/storage/TrashStore.java": "b80efebddaa2b8e63f1569aa1667906efdc53fc544c3546d60f3c83772db80b3",
+      "dev/qln/smartclean/util/BusinessNotice.java": "b3c99f97bbf1778667ea060ac0567a3f21f3175ece70772ac418e3ecbc720fbf",
+      "dev/qln/smartclean/util/MessageUtil.java": "ebe53bd400c7b27ce40d99d165abc1ac21c369f1ae7707bab75c97d4887cc5d6",
+      "dev/qln/smartclean/command/SCCommands.java": "3c6d8e5a52b6fbcd4e5c488b2157f1ee12cea1560b006960451638c2c93e90dc",
+      "dev/qln/smartclean/menu/TrashMenu.java": "b3e7b51a9387b4224c08e6da09d63231778aa3343c58451d1e4931cd298a6e66",
+      "dev/qln/smartclean/service/TrashService.java": "00409f34d1548b86c21a961f26b8969879d5d5533fec579030624d542bdfa6fd",
+      "dev/qln/smartclean/storage/TrashPageView.java": "ac6ef534b15efe063af2732e0fa3a96319900295bbd67e3aab047ae78a1ce899"
+    }
+  },
+  "conditionalBlocks": {
+    "dev/qln/smartclean/command/SCCommands.java": 6,
+    "dev/qln/smartclean/menu/TrashMenu.java": 4,
+    "dev/qln/smartclean/service/TrashService.java": 6,
+    "dev/qln/smartclean/storage/TrashPageView.java": 1
+  }
+}
