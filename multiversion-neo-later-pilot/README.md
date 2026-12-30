@@ -36,3 +36,21 @@ The existing experiments are deliberately strict **equivalence proofs**, not yet
 This approach reduces the long-term maintenance cost of nine copy-pasted targets and future additions while preserving the older version behavior. It is not a request to merge these pilot-only branch archives into main now, nor a release or functional migration.
 
 The next milestone has one integration branch, one fresh-clone baseline gate and one nine-target runtime/release-workflow gate. Expect the first uncached native NeoForge artifact assembly to take minutes per version, rather than treating the generator's seconds-long run as the cost of the full migration. Reserve roughly 1-2 hours of unattended verification on this machine after integration, with extra time if cold toolchain downloads or game startup failures recur. The code-layout migration itself is a separate reviewable piece of work.
+
+
+## Verified results and separately isolated dedicated-server fix
+
+All three migrated cold builds and three independent untouched control builds succeed. The candidate and untouched control comprise 57 class entries and 87 non-directory JAR entries in total; all bytes, compressed ZIP payloads and headers other than DOS timestamps match for each pair. The historical frozen products differ only by CRLF/LF in the four JSON language/model/recipe resources, with identical normalized bytes, plus one empty 26.2 directory header. Class files, manifest, mod metadata and every other resource match the historical product. All class major versions remain 69 (Java 25), with no new dependencies or BusinessNotice marker.
+
+| Runtime | Product sample | Dedicated and real client |
+| --- | --- | --- |
+| 26.2 / 26.2.0.95 | Source-equivalent 1.0.12 | Pass |
+| 26.3 / 26.3.0.118 | Source-equivalent 1.0.12 | Pass |
+| 26.4.1 / 26.4.1.3-beta | Source-equivalent 1.0.12 and exact frozen historical product | Both fail identically at dedicated startup due to pre-existing unguarded client registry |
+| 26.4.1 / 26.4.1.3-beta | Separately fixed 1.0.12, commit 5dc52a8bce47dd7db1556ffd96dd49ccdf7ce99b | Pass (dedicated and real client) |
+
+All three passing actual game sessions verify item storage 0 → 2 → 4, manual cleanup/empty feedback via chat, real three-second countdown and automatic action-bar cleanup. They open the native 90-slot TrashScreen, verify 8 configured pages and 4 visible items on page one, use actual page-button mouse-event handling to switch to the empty next page and back to the 4-item first page, check retained timers, and close the screen. Inputs use the game-version-native left-click button constant (0 on MC26.2, 1 on MC26.3 and MC26.4.1). Each includes three native 2560x1440 screenshots. Bubble is absent throughout; this is the unchanged native 1.0.12 message route.
+
+The 26.4.1 failure is a genuine pre-existing issue: SmartClean initializes SCClient client registry on the physical dedicated server, which has no ClientRegistries class. The separate [dedicated side guard](https://github.com/QLNPLUS/smart_clean/commit/5dc52a8bce47dd7db1556ffd96dd49ccdf7ce99b) is based directly on the original formal version ref, and changes only one source statement to call the same screen-registration method exclusively when FML's actual physical Dist is client. The rebuilt product differs from the equivalence candidate solely by SmartClean.class. It passes the dedicated-start/client-GUI/native-command checks above; no other version, config schema, storage logic, network or UI implementation changes. No modified 1.0.12 artifact is published, and the source-equivalence proof remains intact.
+
+Combined with the prior Fabric, Forge and NeoForge 1.0.13 experiments, all nine formal targets have build-equivalence evidence. There are 20 passing actual unchanged-product sessions, plus one passing isolated 26.4.1 dedicated-side fix session. The earlier optional 1.21.1 Bubble/UI Lib styled-runtime timeout affected both candidate and original reference, and remains explicitly unverified. This record is not a claim that the formal official branches have already converged or that every optional mod/version combination is supported.
