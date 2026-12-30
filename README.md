@@ -1,85 +1,71 @@
 # SmartClean
 
-基于 [ClearDrops](https://github.com/YuWan-030/cleardrops) 的掉落物清理与回收站模组，新增三项能力：
+基于 [ClearDrops](https://github.com/YuWan-030/cleardrops) 的掉落物回收与自动清理模组。支持分页回收站、按物品独立保留时间、压缩规则和原生聊天 / action bar 提示。
 
-1. **分页回收站 GUI**：不再占用容器槽位放"玻璃/占位物品"来翻页，改为在回收站界面左右两侧绘制翻页按钮；`Esc` 直接关闭界面，每页 54 格全部用于物品。
-2. **按物品 ID 的独立倒计时**：可为任意物品 ID 配置独立的世界侧回收倒计时与回收站内保留倒计时，优先级高于全局配置。
-3. **回收站物品压缩**：按配置规则，当回收站内某物品达到指定数量时，自动替换为目标物品与数量（例如 8 个原木 → 6 个木板）。
+> 当前分支是统一 Stonecutter 工作区候选，尚未取代正式版本分支，也不会发布 CurseForge 文件。所有历史版本提交仍然可恢复。
 
-## 版本与分支
+## 版本与加载器
 
-同一份功能在八套独立工程中并行维护，每个版本一个 git worktree：
+以 `targets.json` 为唯一构建矩阵。Minecraft 版本与模组版本是两个不同的字段，保留六个既有 1.0.13 和三个既有 1.0.12 版本，不隐式升级功能。
 
-| 目录 | Minecraft | 加载器 | Java | 分支 |
+| Minecraft | Loader pin | Mod | Java toolchain | Native Gradle |
 | --- | --- | --- | --- | --- |
-| `versions/1.20.1-forge` | 1.20.1 | Forge 47.x | 17 | `mc/1.20.1-forge` |
-| `versions/1.19.2-forge` | 1.19.2 | Forge 43.x | 17 | `mc/1.19.2-forge` |
-| `versions/1.21.1-neoforge` | 1.21.1 | NeoForge 21.1.x | 21 | `mc/1.21.1-neoforge` |
-| `versions/1.21.1-fabric` | 1.21.1 | Fabric 0.16.x | 21 | `mc/1.21.1-fabric` |
-| `versions/1.20.1-fabric` | 1.20.1 | Fabric 0.16.x | 17 | `mc/1.20.1-fabric` |
-| `versions/26.1.2-neoforge` | 26.1.2 | NeoForge 26.1.2.x | 25 | `mc/26.1.2-neoforge` |
-| `versions/26.2-neoforge` | 26.2 | NeoForge 26.2.0.x | 25 | `mc/26.2-neoforge` |
-| `versions/26.3-neoforge` | 26.3 | NeoForge 26.3.0.x | 25 | `mc/26.3-neoforge` |
+| 1.19.2 | Forge 43.4.0 | 1.0.13 | 17 | 7.6 |
+| 1.20.1 | Fabric 0.16.14 | 1.0.13 | 17 | 8.8 |
+| 1.20.1 | Forge 47.3.0 | 1.0.13 | 17 | 8.8 |
+| 1.21.1 | Fabric 0.16.14 | 1.0.13 | 21 | 8.8 |
+| 1.21.1 | NeoForge 21.1.209 | 1.0.13 | 21 | 8.14.2 |
+| 26.1.2 | NeoForge 26.1.2.114 | 1.0.13 | 25 | 8.14.2 |
+| 26.2 | NeoForge 26.2.0.95 | 1.0.12 | 25 | 8.14.2 |
+| 26.3 | NeoForge 26.3.0.118 | 1.0.12 | 25 | 8.14.2 |
+| 26.4.1 | NeoForge 26.4.1.3-beta | 1.0.12 | 25 | 8.14.2 |
 
-八个版本的功能集保持一致；因为 Minecraft / 加载器 API 差异较大，代码按版本独立维护，不做跨版本共享模块。
+1.0.13 保留原生提示及既有 Bubble Anyway 通知协议标记（不是强制依赖）；1.0.12 保留原生消息与既有功能。不要把未验证的跨版本 Bubble / UI Lib 组合当作兼容目标。
 
-Fabric 版没有 ForgeConfigSpec，配置由内置的极简 TOML 读写器处理，文件仍是 `config/smartclean-common.toml`，键名与默认值与其他加载器一致。
+## 工作区
 
-## 构建
+- `families/{fabric-1.0.13,forge-1.0.13,neo-1.0.13,neo-1.0.12}/src/main/java`：编辑各组共享 Java 源码，有限的实际 API 变化用 Stonecutter 条件分支处理。
+- `platforms/<node>/src/main/java`：仅该加载器 / 版本的真实适配代码。
+- `platforms/<node>/src/main/resources`：原生资源、模组信息、依赖范围及各版本专属内容。
+- `platforms/<node>`：保留原本的 Gradle wrapper、构建插件、工具链与通知契约测试。
+- `build/generated/stonecutter/<node>`：根构建自动生成的共享源码，不编辑、不提交。
+- `targets.json`：版本、加载器、原始来源提交、构建产物和工具链的单一机读矩阵。
 
-在对应 worktree 内执行：
+根工程通过 Gradle 9.8.0 / JDK25 / Stonecutter0.10.2 调度四个源码组，再调用对应原生 Gradle wrapper。旧 Gradle 的运行 JVM 与 MC 编译 / 游戏 JVM 分开，尤其 Gradle8.14.2 使用 JDK21 daemon，而 26.x 编译和游戏保持 JDK25。
 
-| 版本 | 构建命令 |
-| --- | --- |
-| `versions/1.20.1-forge` | `./gradlew build` |
-| `versions/1.19.2-forge` | `JAVA_HOME=<jdk17> ./gradlew build`（Gradle 7.6 + ForgeGradle 5） |
-| `versions/1.21.1-neoforge` | `./gradlew build --offline` |
-| `versions/1.21.1-fabric` | `./gradlew build` |
-| `versions/1.20.1-fabric` | `./gradlew build` |
-| `versions/26.1.2-neoforge` | `./gradlew build --offline` |
-| `versions/26.2-neoforge` | `./gradlew build --offline` |
-| `versions/26.3-neoforge` | `./gradlew build --offline` |
+### 构建
 
-八个版本均已在当前机器构建通过，产物位于各自 `build/libs/`：
+安装 JDK17、21、25。设置 `JAVA17_HOME`、`JAVA21_HOME`、`JAVA25_HOME`；根 Gradle 的 `JAVA_HOME` 使用 JDK25。根命令会自动配置原生 Gradle 的启动 JVM 和编译工具链路径，不需要本机绝对路径写入项目。
 
-- `smartclean-1.20.1-forge-1.0.6.jar`（Forge 1.20.1-47.3.0，JDK 17）
-- `smartclean-1.19.2-forge-1.0.6.jar`（Forge 1.19.2-43.4.0，JDK 17）
-- `smartclean-1.21.1-neoforge-1.0.6.jar`（NeoForge 21.1.209，JDK 21）
-- `smartclean-1.21.1-fabric-1.0.6.jar`（Fabric 0.16.14 + Fabric API 0.116.18+1.21.1，JDK 21）
-- `smartclean-1.20.1-fabric-1.0.6.jar`（Fabric 0.16.14 + Fabric API 0.92.12+1.20.1，JDK 17）
-- `smartclean-26.1.2-neoforge-1.0.6.jar`（NeoForge 26.1.2.114，JDK 25）
-- `smartclean-26.2-neoforge-1.0.6.jar`（NeoForge 26.2.0.95，JDK 25）
-- `smartclean-26.3-neoforge-1.0.6.jar`（NeoForge 26.3.0.118，JDK 25）
+Windows PowerShell:
 
-注意：当前网络下 `maven.neoforged.net` 不可达，NeoForge 版本依赖本机 Gradle 缓存，需要带 `--offline`；Forge 与 Fabric 从各自官方 maven 拉取（首次构建需联网，走代理）。JDK 由 Gradle toolchain 指定：17 / 21 走系统安装，25 走 `~/.gradle/jdks` 下的 Zulu 25。1.19.2 的 ForgeGradle 5 只支持 Gradle 7.x，因此该 worktree 自带 Gradle 7.6 wrapper，且必须用 JDK 17 启动 Gradle。
+```powershell
+$env:JAVA_HOME = $env:JAVA25_HOME
+.\gradlew.bat targetMatrix
+.\gradlew.bat buildNode '-Pnode=1.21.1-neoforge'
+.\gradlew.bat buildFamily '-Pfamily=neo-1.0.12'
+.\gradlew.bat buildMatrix
+.\gradlew.bat releaseDryRun '-Pnode=1.21.1-neoforge'
+```
 
-## 功能清单
+Linux/macOS:
 
-- 定时回收世界掉落物（可配置间隔、可关闭），回收前按秒数预警
-- 回收站多页存储（每页 54 格），左右翻页按钮 + 页码显示
-- 按物品 ID 独立回收倒计时（世界侧）/ 独立保留倒计时（回收站侧）
-- 回收站物品压缩规则（`源ID,源数量,目标ID,目标数量`）
-- 物品黑名单、虚空物品保护
-- 渐变消息前缀、占位符模板、配置热重载
-- 命令：`/smartclean help|gui|status|collect|purge|reload`
+```sh
+export JAVA_HOME="$JAVA25_HOME"
+./gradlew buildNode -Pnode=1.21.1-neoforge
+./gradlew buildMatrix
+./gradlew releaseDryRun -Pnode=1.21.1-neoforge
+```
 
-## 发布物料
+已有缓存时可以使用 `--offline`。产物在 `platforms/<node>/build/libs`。只想打开某个原生开发工程时先运行根工程 `generateNode -Pnode=<node>`，再在相应平台目录使用其原生 wrapper / IDE 运行任务。不要手动改生成的文件。共享代码改动后重新生成并构建受影响的整个 family。
 
-- [docs/CURSEFORGE_DESCRIPTION.md](docs/CURSEFORGE_DESCRIPTION.md)：CurseForge 项目描述（英文块 + `---` + 中文块，整段可粘贴到 CF 描述框）
+1.0.13 的 Fabric / Forge 根构建额外执行无需服务器夹具的原有 `noticeContract` 测试。NeoForge 的相同契约需要真实隔离服务器及用户已接受的 EULA，因此通过根命令 `verifyNoticeNode -Pnode=<node>` 显式运行，普通构建及 CI 不创建或接受 EULA，也不依赖测试世界。CI 读取同一份 targets.json 组成九目标矩阵，只构建、验证、生成本地 release dry-run 清单与短期 Actions 构建工件；无 CurseForge 上传、无 tag 创建、无 GitHub Release。真正发布仍需独立确认。
 
-## 材质
+## 历史与验证
 
-界面背景直接使用原版箱子贴图 `minecraft:textures/gui/container/generic_54.png`，和其它容器界面风格一致，不需要自绘面板。原版没有的资源只有两样，由 [tools/gen_textures.py](tools/gen_textures.py) 程序化生成（Pillow 逐像素绘制，非 AI 生图，配色取原版 GUI 调色板 #C6C6C6 面 / 黑边 / 白高光 / #555555 阴影）：
+原本 `mc/*` 分支的源码、提交和历史发布记录继续保留；它们不再作为候选工作区日常构建的依赖。新的代码变更在统一工作区开发，旧版本发布记录从原 commit 可恢复。正式切换待完整验证和确认后进行。
 
-- `assets/smartclean/textures/gui/page_buttons.png`（28×96，左右 × 普通/悬停/禁用 三态）
-- `icon.png`（模组列表图标，写进 `mods.toml` / `neoforge.mods.toml` 的 `logoFile`）
-
-改脚本后运行 `python tools/gen_textures.py <输出目录>` 重新出图，再把产物拷进各版本的 `src/main/resources`。
-
-## 客户端要求
-
-本模组的翻页按钮与独立倒计时显示由客户端渲染，**客户端需要安装同一模组**。仅装服务端时服务端逻辑仍然生效，但玩家无法打开分页界面。
-
-## 署名
-
-上游项目 ClearDrops 由 YuWan（YuWan-030）以 CC BY 4.0 发布，本仓库为其派生作品，保留署名与相同许可，详见 [NOTICE.md](NOTICE.md)。
+- [统一迁移方案、版本对应与回滚](docs/stonecutter-workspace.md)
+- [既有可选气泡提示说明](docs/optional-bubble-notices.md)
+- [既有测试说明](docs/TESTING.md)
+- [许可证](LICENSE)

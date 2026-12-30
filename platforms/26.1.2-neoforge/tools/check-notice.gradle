@@ -1,0 +1,42 @@
+// gradlew -I tools/check-notice.gradle noticeContract --offline
+// Uses a real isolated server in build/notice-server. The test needs the same accepted EULA
+// and local server configuration as a normal development server; it never writes to run/.
+allprojects {
+    plugins.withId('net.neoforged.moddev') {
+        sourceSets {
+            noticeCheck {
+                java.srcDir('tools/notice-src')
+                resources.srcDir('tools/notice-resources')
+                compileClasspath = files(sourceSets.main.output, sourceSets.main.compileClasspath)
+                runtimeClasspath = files(output, sourceSets.main.runtimeClasspath, sourceSets.main.compileClasspath)
+            }
+        }
+        def sandbox = layout.buildDirectory.dir('notice-server')
+        neoForge {
+            mods { smartclean_notice_probe { sourceSet sourceSets.noticeCheck } }
+            runs {
+                noticeProbeServer {
+                    server()
+                    gameDirectory = sandbox
+                    programArgument '--nogui'
+                }
+            }
+        }
+        tasks.matching { it.name == 'runNoticeProbeServer' }.configureEach {
+            doFirst {
+                def worldDir = sandbox.get().asFile
+                if (!new File(worldDir, 'eula.txt').exists())
+                    throw new GradleException('Prepare the isolated server first: ' + worldDir)
+                new File(worldDir, 'notice-contract.ok').delete()
+            }
+        }
+        tasks.register('noticeContract') {
+            group = 'verification'
+            dependsOn 'runNoticeProbeServer'
+            doLast {
+                if (!new File(sandbox.get().asFile, 'notice-contract.ok').isFile())
+                    throw new GradleException('The server exited without a passing packet-contract receipt')
+            }
+        }
+    }
+}

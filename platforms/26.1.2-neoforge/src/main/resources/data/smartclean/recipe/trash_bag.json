@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "HHH",
+    "HSH",
+    "HHH"
+  ],
+  "key": {
+    "H": "minecraft:rabbit_hide",
+    "S": "minecraft:string"
+  },
+  "result": {
+    "id": "smartclean:trash_bag",
+    "count": 1
+  }
+}

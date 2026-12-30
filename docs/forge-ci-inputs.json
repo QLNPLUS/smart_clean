@@ -1,0 +1,3682 @@
+{
+  "schema": 1,
+  "scope": "Exact native SmartClean Forge 1.0.13 dependency graph plus official Minecraft profile library classifiers and concrete native MCP/userdev tool inputs required for cold mapping generation. CI-only verified official bytes; no mapped/generated game jars, repackaging, dependency version changes or distribution.",
+  "nodes": {
+    "1.19.2-forge": {
+      "actualNativeGradle": "7.6",
+      "loaderVersion": "43.4.0",
+      "dynamicModules": [
+        "cpw.mods:modlauncher",
+        "net.jodah:typetools",
+        "net.minecraftforge:forgespi"
+      ],
+      "artifacts": [
+        {
+          "path": "ca/weblite/java-objc-bridge/1.1/java-objc-bridge-1.1.jar",
+          "size": 1330045,
+          "sha256": "77e34a13bccffc6c8b1a0e3ed46ddb0ea7dd56f2104ecdfacaaec9e4054ac332",
+          "sha1": "1227f9e0666314f9de41477e3ec277e542ed7f7b",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "ca/weblite/java-objc-bridge/1.1/java-objc-bridge-1.1.pom",
+          "size": 7592,
+          "sha256": "88cdde69b8948da316e137acd843bfdb955c3685c87b5a7eca0da67338af896a",
+          "sha1": "d70ed2579b90376b79946d37e504a8e9db5e547a",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "com/github/oshi/oshi-core/5.8.5/oshi-core-5.8.5.jar",
+          "size": 879623,
+          "sha256": "fe16bd8836eecf3d152585c2151322273b68237d13f223e662e0db959dd13680",
+          "sha1": "1d0ec654d820741327f5a9229d513732a4b7ce50",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "com/github/oshi/oshi-core/5.8.5/oshi-core-5.8.5.pom",
+          "size": 3143,
+          "sha256": "838d6c0891b2f5eead2310cb51adbdf75f51f79dd85eafa220d5fbd513cedbc9",
+          "sha1": "1a6a1e57cb1b07b71642b02801083d50b9a55c21",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "com/google/code/gson/gson/2.8.9/gson-2.8.9.jar",
+          "size": 258075,
+          "sha256": "d3999291855de495c94c743761b8ab5176cfeabe281a5ab0d8e8d45326fd703e",
+          "sha1": "8a432c1d6825781e21a02db2e2c33c5fde2833b9",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "com/google/code/gson/gson/2.8.9/gson-2.8.9.pom",
+          "size": 6325,
+          "sha256": "afded6e6a690fbf3ad4ae65ada397f0a90a5f630b303d1b741b9c97926fdd4de",
+          "sha1": "e40b03e4cc2b52efb19af75c07596e9d15a52d82",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar",
+          "size": 4617,
+          "sha256": "a171ee4c734dd2da837e4b16be9df4661afab72a41adaf31eb84dfdaf936ca26",
+          "sha1": "1dcf1de382a0bf95a3d8b0849546c88bac1292c9",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.pom",
+          "size": 2413,
+          "sha256": "e96042ce78fecba0da2be964522947c87b40a291b5fd3cd672a434924103c4b9",
+          "sha1": "e8160e78fdaaf7088621dc1649d9dd2dfcf8d0e8",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "com/google/guava/guava/31.0.1-jre/guava-31.0.1-jre.jar",
+          "size": 2974216,
+          "sha256": "d5be94d65e87bd219fb3193ad1517baa55a3b88fc91d21cf735826ab5af087b9",
+          "sha1": "119ea2b2bc205b138974d351777b20f02b92704b",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "com/google/guava/guava/31.0.1-jre/guava-31.0.1-jre.pom",
+          "size": 10963,
+          "sha256": "2be566920c21c60c5ccaf2827867caff766646e2113b7fcc3ee9c24a40b2f396",
+          "sha1": "d0ec1628dcc04e4835721416103672384ea3136f",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "com/ibm/icu/icu4j/70.1/icu4j-70.1.jar",
+          "size": 13708936,
+          "sha256": "2b4d8d4e098e86aa5f905ec81c46751d218b16afd3f7fc02b64f80dd20fffa20",
+          "sha1": "dfa3a1fbc55bf5db8c6e79fc0935ac7ab1202950",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "com/ibm/icu/icu4j/70.1/icu4j-70.1.pom",
+          "size": 4930,
+          "sha256": "916cc0257f6a66a18b7f7ad6ec510a1002fc5721cdb13e294edbb8475a2a80c5",
+          "sha1": "a976aef413e6e4324a0c448017f3cac73977a0d0",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "com/mojang/authlib/3.11.49/authlib-3.11.49.jar",
+          "size": 120100,
+          "sha256": "866d5b4c844ce698552ec4eb04c47cc7760ef71e3fa2be5f9f32ddac677d6e1a",
+          "sha1": "2e3055ec2a017c7f94b79744b4a68b65695a118c",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "com/mojang/blocklist/1.0.10/blocklist-1.0.10.jar",
+          "size": 964,
+          "sha256": "830bfd639c8db49236bbd8e45d3a2b8c96c56ff654a10118654958a6235d4c44",
+          "sha1": "5c685c5ffa94c4cd39496c7184c1d122e515ecef",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "com/mojang/brigadier/1.0.18/brigadier-1.0.18.jar",
+          "size": 77116,
+          "sha256": "edc4926aa4b49010f6e7ac46efd623fb38f9517344d26f6251d79a26a9738c0b",
+          "sha1": "c1ef1234282716483c92183f49bef47b1a89bfa9",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "com/mojang/datafixerupper/5.0.28/datafixerupper-5.0.28.jar",
+          "size": 684966,
+          "sha256": "d1990b4801ee970f211dd507d0f7f299e86af36f6330da83cfba87a8ddf4076d",
+          "sha1": "e2157e236e529aff80a5fc3ccb506e56d46b130b",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "com/mojang/javabridge/1.2.24/javabridge-1.2.24.jar",
+          "size": 6053,
+          "sha256": "b5f8871a1799b36e27a5f2ad8a4b47db39210031c967b794707b92e9e3f8598e",
+          "sha1": "0c876796229b2ef5120f186eab5acc870699d3b9",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "com/mojang/logging/1.0.0/logging-1.0.0.jar",
+          "size": 15343,
+          "sha256": "b2f5d129244f7a90973623cb683becfccd0e23b2ac3adec028f259f27b0a5400",
+          "sha1": "f6ca3b2eee0b80b384e8ed93d368faecb82dfb9b",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "com/mojang/patchy/2.2.10/patchy-2.2.10.jar",
+          "size": 4439,
+          "sha256": "16d70e7968b45caffc81576268eb000f473fb60bf257182d3447dea8ec919d5a",
+          "sha1": "da05971b07cbb379d002cf7eaec6a2048211fefc",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "com/mojang/text2speech/1.16.7/text2speech-1.16.7.jar",
+          "size": 12279,
+          "sha256": "987b4f9047b5c4bd968bebfa36b379ec9250910b2f1c4fee1a3bf07a2dc83116",
+          "sha1": "ee4095669061d1fe4bce5fea23d69d1520bc2d58",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "commons-codec/commons-codec/1.15/commons-codec-1.15.jar",
+          "size": 353793,
+          "sha256": "b3e9f6d63a790109bf0d056611fbed1cf69055826defeb9894a71369d246ed63",
+          "sha1": "49d94806b6e3dc933dacbd8acb0fdbab8ebd1e5d",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "commons-codec/commons-codec/1.15/commons-codec-1.15.pom",
+          "size": 15443,
+          "sha256": "c86ee198a35a3715487860f419cbf642e7e4d9e8714777947dbe6a4e3a20ab58",
+          "sha1": "c08f2dcdbba1a9466f3f9fa05e669fd61c3a47b7",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "commons-io/commons-io/2.11.0/commons-io-2.11.0.jar",
+          "size": 327135,
+          "sha256": "961b2f6d87dbacc5d54abf45ab7a6e2495f89b75598962d8c723cea9bc210908",
+          "sha1": "a2503f302b11ebde7ebc3df41daebe0e4eea3689",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "commons-io/commons-io/2.11.0/commons-io-2.11.0.pom",
+          "size": 19729,
+          "sha256": "2e016fd7e3244b5f2c20acad834d93aa4790486ee1e4564641361a3e831eef59",
+          "sha1": "3fe5d6ebed1afb72c3e8c166dba0b0e00fdd1f16",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "commons-logging/commons-logging/1.2/commons-logging-1.2.jar",
+          "size": 61829,
+          "sha256": "daddea1ea0be0f56978ab3006b8ac92834afeefbd9b7e4e6316fca57df0fa636",
+          "sha1": "4bfc12adfe4842bf07b657f0369c4cb522955686",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "commons-logging/commons-logging/1.2/commons-logging-1.2.pom",
+          "size": 19206,
+          "sha256": "c91ab5aa570d86f6fd07cc158ec6bc2c50080402972ee9179fe24100739fbb20",
+          "sha1": "075c03ba4b01932842a996ef8d3fc1ab61ddeac2",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "cpw/mods/bootstraplauncher/1.1.2/bootstraplauncher-1.1.2.jar",
+          "size": 8284,
+          "sha256": "853b61fd165caf4103b5b969afbc5b2b037abc310ed644518cd967b50d5189a4",
+          "sha1": "0c546e00443d8432cda6baa1c860346980742628",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/bootstraplauncher/1.1.2/bootstraplauncher-1.1.2.module",
+          "size": 2906,
+          "sha256": "89319d6e220c51217433318b2c28422abbc7a5c6611fef47d24da412fd034882",
+          "sha1": "23069247732caf935d46687f24d9f4bdc579e10d",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/bootstraplauncher/1.1.2/bootstraplauncher-1.1.2.pom",
+          "size": 1688,
+          "sha256": "c7a95b1ab37553c8fc522f251f62d11834f5acf1fca2b77e0b0f83d0afb91c0e",
+          "sha1": "30b5a3152a00443106f0ad9438b93cabae7191fe",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/10.0.8/modlauncher-10.0.8.jar",
+          "size": 130263,
+          "sha256": "a8529d8ef3c754dffe8873eca20778c8814b04ab6b9ab1a892d840bf7a9832a1",
+          "sha1": "658c4ddb704aeeaa94ff3e668785a5eebddd0cb5",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/10.0.8/modlauncher-10.0.8.module",
+          "size": 4321,
+          "sha256": "04eabcb1fdca79887b4bad416e5afc3fca59d8eadea5f4d7c607fbdbf0e87e98",
+          "sha1": "0492868c355d2ae4b1de749d65b41bb84ad1d08b",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/10.0.9/modlauncher-10.0.9.jar",
+          "size": 130343,
+          "sha256": "a9b3dcde1434d02702a251ef1d0671dbc90250b349778e1c27151d86c2a4aa81",
+          "sha1": "06d9443f56f50bb85cea383686ff9c867391458b",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/10.0.9/modlauncher-10.0.9.module",
+          "size": 4321,
+          "sha256": "2591e5ceef7cbb597c2c56ab8c2b7f764646b60234ceb1148762fb110e79fbc6",
+          "sha1": "c867f1b6ca5818de72e86d41662dcd3f57606365",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/10.0.9/modlauncher-10.0.9.pom",
+          "size": 2675,
+          "sha256": "ca0f8ee132aa7c5740bc809b4bb4b6f79513f60534177041e3051f2a31d59079",
+          "sha1": "0ff9939e7cc94bdbf3f1f5984d80a5dc1bed4562",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/9.0.24/modlauncher-9.0.24.module",
+          "size": 3528,
+          "sha256": "618224989ef9583bc3a9a561398caa07c1704ed7037335f2897f97f4a7afde16",
+          "sha1": "f1582b07064dec0161194ce434f432265b0fad3b",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/9.0.24/modlauncher-9.0.24.pom",
+          "size": 2675,
+          "sha256": "814466347974cb81579c6fbc8f724a65dbb0f1f5384a007c35b5e4eda53f78fc",
+          "sha1": "b3bb443774a897edf21c4b2ac806713b2abca8c4",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/maven-metadata.xml",
+          "size": 2565,
+          "sha256": "1e382b4d75560c2cf61a39cb04e836e2a77316dff0a57197e53579773383033a",
+          "sha1": "9e46b1cc4444a02e0a6d629d40196848ef695c9c",
+          "source": "forge",
+          "kind": "metadata"
+        },
+        {
+          "path": "cpw/mods/securejarhandler/2.1.4/securejarhandler-2.1.4.jar",
+          "size": 87315,
+          "sha256": "5b5a039857e4868bf1ee725a2d0cfc3cd4a83fb0d01c573a2fde089bc74c9fee",
+          "sha1": "f47e3b9dd860a7b82154b8f90a650ffd0aaa5582",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/securejarhandler/2.1.4/securejarhandler-2.1.4.module",
+          "size": 2886,
+          "sha256": "de43f35cc94603bf874d1790c0a6dd6c42e53d9987817d2f129ea3eeb4a7223e",
+          "sha1": "363f919eaf98c2cc2df41617ff78af7b3ed49e9b",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "io/netty/netty-buffer/4.1.77.Final/netty-buffer-4.1.77.Final.jar",
+          "size": 303738,
+          "sha256": "41b7ddc4dd124c7e75af33a13a426fda4e1ec87c387cd234971e7df4c0b51c26",
+          "sha1": "d97571f99e5e739d86824d0df99f35d295276b5f",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "io/netty/netty-buffer/4.1.77.Final/netty-buffer-4.1.77.Final.pom",
+          "size": 1580,
+          "sha256": "dbf6e2cb2158414a87814255f92a9c45d775bbde385d14e8116f306d16b3c08a",
+          "sha1": "eba26573c266d88d6d26c6213f573016be377caa",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "io/netty/netty-codec/4.1.77.Final/netty-codec-4.1.77.Final.jar",
+          "size": 337017,
+          "sha256": "84e4e01dd5b345311e971289b5bc08c0dfd6054a28d16853f0416943c9a3e458",
+          "sha1": "4efc5f59335301d6ba0d7cd31dd10651119b03c8",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "io/netty/netty-codec/4.1.77.Final/netty-codec-4.1.77.Final.pom",
+          "size": 4407,
+          "sha256": "b4b05984e407a521c81cfab996456d0bf347242ae9ac1daec032e9cc03683bd1",
+          "sha1": "636af589099775e529c921711627f4e2384b69ea",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "io/netty/netty-common/4.1.77.Final/netty-common-4.1.77.Final.jar",
+          "size": 653053,
+          "sha256": "40dd9b5ef14878f050a1f7f4d5647d53473f134e349665b47243bde56de7a51f",
+          "sha1": "ea0fc20f4e6178966b9d62017b7fcb83dfe0e713",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "io/netty/netty-common/4.1.77.Final/netty-common-4.1.77.Final.pom",
+          "size": 12692,
+          "sha256": "248a860acc9f87f116bf008115d7b5016eb4342e2d958c336150a1da4100a4ac",
+          "sha1": "83694d22f766b80d97dc564fbc301b60f03d5862",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "io/netty/netty-handler/4.1.77.Final/netty-handler-4.1.77.Final.jar",
+          "size": 528268,
+          "sha256": "7911becd4850ff3fc3d93b4be7c468a2f6444fb48c17eec03c807856faf11e0a",
+          "sha1": "47a81089de03635a27f509f3e4e13386ae1db275",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "io/netty/netty-handler/4.1.77.Final/netty-handler-4.1.77.Final.pom",
+          "size": 3723,
+          "sha256": "704d6cfceeeff47b3d7f7d0fda528261e79cda31f3a302cf15638387a3c3b8d8",
+          "sha1": "7f3bb224c556e5b5f5a26102f97708d78874918e",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "io/netty/netty-resolver/4.1.77.Final/netty-resolver-4.1.77.Final.jar",
+          "size": 37776,
+          "sha256": "0161cfe9544b3656ed0de67d8937828101859e94bcd0caaf58d21ac7011eabd4",
+          "sha1": "4a239dbf8d8bb5f98aa51462c35011c0516395fd",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "io/netty/netty-resolver/4.1.77.Final/netty-resolver-4.1.77.Final.pom",
+          "size": 1587,
+          "sha256": "8f51c8ae337b2ea1c81c011fcbbd61b269750f2cd68509c6378fde6147296a9a",
+          "sha1": "34553d2d3fcd403e0700ba7805847885e021997e",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "io/netty/netty-transport-classes-epoll/4.1.77.Final/netty-transport-classes-epoll-4.1.77.Final.jar",
+          "size": 139612,
+          "sha256": "0593fb942d7d57aadcc22360a238dcfac9f29013a20201ef49cc392b0dd2aaf9",
+          "sha1": "dd70dbccbcf98382223a59044f3c08d8e9920cad",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "io/netty/netty-transport-classes-epoll/4.1.77.Final/netty-transport-classes-epoll-4.1.77.Final.pom",
+          "size": 2133,
+          "sha256": "3ba54587d655846216eb54162ced6027b78f182f5c8823e1540667041ed6bfb6",
+          "sha1": "d6f8f424ea19828e9c5c77bccde29005490e2198",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "io/netty/netty-transport-native-epoll/4.1.77.Final/netty-transport-native-epoll-4.1.77.Final-linux-aarch_64.jar",
+          "size": 39226,
+          "sha256": "118ad3c04f7169c7893a4d909558c37ffaed15e4b549f2c25b864e2f966ecce8",
+          "sha1": "5f051599ced83e119ddeda891f471c0613721e5c",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "io/netty/netty-transport-native-epoll/4.1.77.Final/netty-transport-native-epoll-4.1.77.Final-linux-x86_64.jar",
+          "size": 37633,
+          "sha256": "5965ed3dd2558bfc017ccd765698fb2801d0c0d54900779d033d23959171a435",
+          "sha1": "8d10e9e138dac52172dd83229bdc89197100c723",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "io/netty/netty-transport-native-unix-common/4.1.77.Final/netty-transport-native-unix-common-4.1.77.Final.jar",
+          "size": 43213,
+          "sha256": "108d27f325fa9ce9a914fa53638fbeeb1a384148fb3a13389bd09a5e38e4ac1e",
+          "sha1": "c95d53486414b3270d08057957c5da8e0c37e4eb",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "io/netty/netty-transport-native-unix-common/4.1.77.Final/netty-transport-native-unix-common-4.1.77.Final.pom",
+          "size": 25774,
+          "sha256": "d272c07b4f4c5318f948b75b29c2bf16d12317c2b2b2c271e7ca20ddb92c7c9a",
+          "sha1": "58dfbdd8579a63b68a214e2e21d4f9c35f3b2dd6",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "io/netty/netty-transport/4.1.77.Final/netty-transport-4.1.77.Final.jar",
+          "size": 480832,
+          "sha256": "034cdf7d81feaad9977c3d8b4fc05611952bc9861dfb9085b8962e2c1de582aa",
+          "sha1": "2a3373bbd20d520c821f210bd5ee886788512043",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "io/netty/netty-transport/4.1.77.Final/netty-transport-4.1.77.Final.pom",
+          "size": 1926,
+          "sha256": "b0cdfee885b4504454919f1949164410df35e5c87188fb728c33960eddf1c321",
+          "sha1": "f6d5656fca506cbb64de435d384b36feb46a2c6e",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "it/unimi/dsi/fastutil/8.5.6/fastutil-8.5.6.jar",
+          "size": 23565248,
+          "sha256": "5021369bdc72e2ca24222d036c9b35c9733dc9c082a0891c4dba5a583663f30b",
+          "sha1": "76f95700418a68fbc4ac050525261f05dc681ca1",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "it/unimi/dsi/fastutil/8.5.6/fastutil-8.5.6.pom",
+          "size": 1547,
+          "sha256": "5632476925b0c55ffd54f9984ca71dfb6ff9ec77e5b2096496de53f1059a37d7",
+          "sha1": "3dc12cf3b8959c49b3dd470ceacea6fbb09aa61f",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "net/java/dev/jna/jna-platform/5.10.0/jna-platform-5.10.0.jar",
+          "size": 1343495,
+          "sha256": "1f71afd977051bf0109ef5e3767d4e2afd777be894d89788cc0f38ad68f6a16f",
+          "sha1": "fbed7d9669dba47714ad0d4f4454290a997aee69",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "net/java/dev/jna/jna-platform/5.10.0/jna-platform-5.10.0.pom",
+          "size": 2251,
+          "sha256": "e4a868f75f69d9542fc399dccdcb399b10c1ffc849525509be824e33b21b0295",
+          "sha1": "284e1ce65f4de5aa9bf28a282254f785259d9440",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "net/java/dev/jna/jna/5.10.0/jna-5.10.0.jar",
+          "size": 1756400,
+          "sha256": "e335c10679f743207d822c5f7948e930319835492575a9dba6b94f8a3b96fcc8",
+          "sha1": "7cf4c87dd802db50721db66947aa237d7ad09418",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "net/java/dev/jna/jna/5.10.0/jna-5.10.0.pom",
+          "size": 2030,
+          "sha256": "0773dd3bbaf5305e4c0c82fe345cc5d4c8e9fad62302a555118023f5e3eae316",
+          "sha1": "01301a12e96569aa714b8d79491d12a9e462ffa2",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official SHA1, observed missing JNA in hosted native compile"
+        },
+        {
+          "path": "net/jodah/typetools/0.8.3/typetools-0.8.3.jar",
+          "size": 15425,
+          "sha256": "f853e21f7de6bd192f0ce09e64a6c8b0e154c9cf9f34e62f08d5e26f73ce3b19",
+          "sha1": "98f84f353457629e81cc6827224871b1a8faa7af",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/jodah/typetools/0.8.3/typetools-0.8.3.module",
+          "size": 2708,
+          "sha256": "4f82b442e0b16503c2a1121e8b365a6876733979164d4604e748ae8f74cd85de",
+          "sha1": "f0fa6822077e58ab4835813aa7b5265b9524bc7f",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/jodah/typetools/maven-metadata.xml",
+          "size": 677,
+          "sha256": "88b4edb8f6f30d68a65a02d255208329031f2af8c30d9f1cc4ee40997a502de3",
+          "sha1": "fe20d35bfff5616dab21f8ae45e43846b06f54cd",
+          "source": "forge",
+          "kind": "metadata"
+        },
+        {
+          "path": "net/minecraftforge/DiffPatch/2.0.12/DiffPatch-2.0.12-all.jar",
+          "size": 1362400,
+          "sha256": "3749059d529d69534b068679d9c1bd4b40ef4f974a189ff1bb8931215d7ce10a",
+          "sha1": "7182b5f298c31f28aa50e97016f154b0ad746ad6",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/DiffPatch/2.0.12/DiffPatch-2.0.12.module",
+          "size": 5123,
+          "sha256": "40cd7ee76ca7f0d1bf2fe67c850a36357956e92faba977d2ba87430ea509a19c",
+          "sha1": "779f440defa86eff58eb9d50620028fe4cf067ad",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/DiffPatch/2.0.12/DiffPatch-2.0.12.pom",
+          "size": 2512,
+          "sha256": "09f52438826910bcffd1e4a793087268bff445f62f6f98833f8bd9da03c976c3",
+          "sha1": "19fb0609898d57c0aa8e3edce2a676bda2b89296",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/ForgeAutoRenamingTool/0.1.22/ForgeAutoRenamingTool-0.1.22-all.jar",
+          "size": 509933,
+          "sha256": "c459a06a0ff995c31335100c84fb018f12b392bb0574b5cf9e448b10f7cb3679",
+          "sha1": "0b337aca253a6fe63f9c39d4e6272ca1b2e7cfd8",
+          "source": "forge",
+          "kind": "artifact",
+          "provenance": "Actual MCP function / userdev binary patcher / native plugin remapper from the verified original toolchain; official SHA1"
+        },
+        {
+          "path": "net/minecraftforge/ForgeAutoRenamingTool/0.1.25/ForgeAutoRenamingTool-0.1.25-all.jar",
+          "size": 435098,
+          "sha256": "48483f19ea0208a840cd563c08544eeb6e5c557c8b61684c6df590c6e5175bb6",
+          "sha1": "8a684615a1ea8799c0bcda1759838f79618d1b3a",
+          "source": "forge",
+          "kind": "artifact",
+          "provenance": "Actual MCP function / userdev binary patcher / native plugin remapper from the verified original toolchain; official SHA1"
+        },
+        {
+          "path": "net/minecraftforge/JarJarFileSystems/0.3.16/JarJarFileSystems-0.3.16.jar",
+          "size": 32052,
+          "sha256": "860f49cb58a0c41ab4d0b14118b0b5910007a6b0266e7e6c5b48253461910b22",
+          "sha1": "e52afbb2599dc7c6f779efea0496d32fc01152e3",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarFileSystems/0.3.16/JarJarFileSystems-0.3.16.module",
+          "size": 2735,
+          "sha256": "613255b5b9988292120b3d017d16a0f8b02819602c08825c48666576258926a9",
+          "sha1": "8bce54d2c8914068d5357a3fbc7d31f78ea9476f",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarMetadata/0.3.16/JarJarMetadata-0.3.16.jar",
+          "size": 15242,
+          "sha256": "2ac8c77549948ee43f4322eee9608db8159bd26e64f255229d35361e07eacb4e",
+          "sha1": "f62c8c898dffc8666f5097a8587ed72095e8e83a",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarMetadata/0.3.16/JarJarMetadata-0.3.16.module",
+          "size": 4556,
+          "sha256": "cebb89f55b5373281f32ebbb3b851e0fedccbb019566e461dd27e8d905428623",
+          "sha1": "c7be4fa4f659c9081940b6341ccfc611e771b7fb",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarMetadata/0.3.17/JarJarMetadata-0.3.17.jar",
+          "size": 15894,
+          "sha256": "62cf7a5fe9a6c141ef5dba667dc6102384d1e6b75a54ed5f4dc7b99c610985c5",
+          "sha1": "113ea2c7abdd63c0c0ab72d3cd3e5eed1e5371a4",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarMetadata/0.3.17/JarJarMetadata-0.3.17.module",
+          "size": 4556,
+          "sha256": "b95ca1b89ddf109f60a2f2c4f33aa426c8c165ec99ff19796da07bed88341f74",
+          "sha1": "756617e9b0deba78c299132c32c6fbf7be99433d",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/JarJarMetadata/0.3.17/JarJarMetadata-0.3.17.pom",
+          "size": 2656,
+          "sha256": "b314ce5161e90e4f2e83987b0400883638ca18562c9061a3ce4a1ead34750966",
+          "sha1": "e741666bbe69c589b40ecbf9edb790872aae0e14",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/JarJarSelector/0.3.16/JarJarSelector-0.3.16.jar",
+          "size": 17374,
+          "sha256": "631bb520dbbfa63975c9b2297f9a354065ea20bfa44a622e390e6436053eceb2",
+          "sha1": "2a31421fb5e267249da103a644f23afb43d158af",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarSelector/0.3.16/JarJarSelector-0.3.16.module",
+          "size": 4892,
+          "sha256": "1018da426a42a796bc5faa1881d61b52b0966880181e3e238ed96f88093cd7ba",
+          "sha1": "bdba681d75c44ebfd3601b45b397fea54c1cede0",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarSelector/0.3.17/JarJarSelector-0.3.17.jar",
+          "size": 17374,
+          "sha256": "bc26087e1cf09c5b18d1cfc337b9af502eb7465c1847c03f74492e97ea0b70b3",
+          "sha1": "65385d801a2c64aced6adfab049c79d00e460e60",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarSelector/0.3.17/JarJarSelector-0.3.17.module",
+          "size": 4892,
+          "sha256": "93ebdd94db96346fc90b3e7aff0926612d9445a2501065cdb3755d56f042e484",
+          "sha1": "43f2a11130367aca4613bf98d392b0f015826d83",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/JarJarSelector/0.3.17/JarJarSelector-0.3.17.pom",
+          "size": 2842,
+          "sha256": "242cf00c7aaa12370590f0d192f0c168477126861fb537f356d73b82d85906cb",
+          "sha1": "c5020467c39fd4243a387c5465f8aab209fc1d5a",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/accesstransformers/8.0.4/accesstransformers-8.0.4.jar",
+          "size": 77756,
+          "sha256": "3225e2a513f658df686fe8b2ae5b4808525851a2c238ce65e38847cc4ffc6441",
+          "sha1": "272d240aa73f42195b2a68e2ebd8b701ecf41f63",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/accesstransformers/8.0.4/accesstransformers-8.0.4.module",
+          "size": 4372,
+          "sha256": "9dbf95f559de40cccd00ffef9e0119394e092a8bccb2c6c39ae4844bd9643f17",
+          "sha1": "1d1827458cc957f3acabdf0edcba533a4aa00d0d",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/accesstransformers/8.0.4/accesstransformers-8.0.4.pom",
+          "size": 3325,
+          "sha256": "d29cc89bafe21c719788d6b3602e4e23b94e76d63260db1cb911899a089d063b",
+          "sha1": "47173052f793a9ef877b0c534219be2cd8e7f106",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/accesstransformers/8.0.7/accesstransformers-8.0.7-fatjar.jar",
+          "size": 15472207,
+          "sha256": "93c20e6f0dca74093b5467bbfb8833b262d10cd34ee0fc4f0475541576849a0c",
+          "sha1": "4cba12b2b7087c94f754f7fc09a94d931a865182",
+          "source": "forge",
+          "kind": "artifact",
+          "provenance": "Actual MCP function / userdev binary patcher / native plugin remapper from the verified original toolchain; official SHA1"
+        },
+        {
+          "path": "net/minecraftforge/artifactural/3.0.14/artifactural-3.0.14.jar",
+          "size": 62018,
+          "sha256": "bb1f99267f3d9815397fcb6115084f0f649bb9305fd495f1d8c038af32cdc8e8",
+          "sha1": "4d8feeac542f8ef0e1d6e9e0969195a8760e8d5a",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/artifactural/3.0.14/artifactural-3.0.14.pom",
+          "size": 1161,
+          "sha256": "48ef43c10baf44182f6b06b078198b5f35a2aa883b22e49960892a66c69ed768",
+          "sha1": "8461497faf82105ad090104ee75839d2832a0276",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/binarypatcher/1.1.1/binarypatcher-1.1.1-fatjar.jar",
+          "size": 3814811,
+          "sha256": "0b035c849666cdd839b2c44deebf488736bdb19c1d588e8adf0bc9e15a5541cd",
+          "sha1": "708ba55c4af2b0d61e1b50763346b152dad1d12f",
+          "source": "forge",
+          "kind": "artifact",
+          "provenance": "Actual MCP function / userdev binary patcher / native plugin remapper from the verified original toolchain; official SHA1"
+        },
+        {
+          "path": "net/minecraftforge/coremods/5.0.1/coremods-5.0.1.jar",
+          "size": 24199,
+          "sha256": "a0678f4d444c9d9ac816f91638308604576aa1297168e33a154538d1acc0c1ac",
+          "sha1": "386b00279628b105b2d507539c46e134e96f6237",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/coremods/5.0.1/coremods-5.0.1.module",
+          "size": 3173,
+          "sha256": "3a75079d9662b4cafcfe3589e3b7fbd35f4fd7a6573399867cefe80454a5ed49",
+          "sha1": "c6ff4071da5dbebd10656d8a6415a19510e12571",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/coremods/5.0.1/coremods-5.0.1.pom",
+          "size": 2996,
+          "sha256": "ee10a1d85aaf69e27afdb329d73f9831d682c88d22815d92401cfbd01cf82c97",
+          "sha1": "ac982253d9be2008c0e1079378e20316403d2c6b",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/eventbus/6.0.3/eventbus-6.0.3.jar",
+          "size": 52624,
+          "sha256": "4bc0d5eaa086a4aecc613771fd02ad04373a06e83359185ee87f5caae4f29897",
+          "sha1": "42fe522ace1bbcbcbba9c880c42411857baf36a9",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/eventbus/6.0.3/eventbus-6.0.3.module",
+          "size": 3979,
+          "sha256": "d0e3077a38cad4b2702d476efaedc72a1bf600bf16bb995084dd6dbc1f8780f4",
+          "sha1": "14643e8f65efc3ff34f4febe87b721bd8c5592ec",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/fmlcore/1.19.2-43.4.0/fmlcore-1.19.2-43.4.0.jar",
+          "size": 113639,
+          "sha256": "7759350688f802c2e7ed21b31ea21f7c45cfb960d1f495036872bee3a842d702",
+          "sha1": "6ed7b29f63c0a041a2e47ad6ca1ec9cb89ddeaf9",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/fmlcore/1.19.2-43.4.0/fmlcore-1.19.2-43.4.0.module",
+          "size": 2631,
+          "sha256": "306a52b87fc9aac290f25957da2a9351bfed7d6ab97405920fe1f6eb0c8dfb7a",
+          "sha1": "879ff4969137c719a4704f830e90660e4722507c",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/fmlloader/1.19.2-43.4.0/fmlloader-1.19.2-43.4.0.jar",
+          "size": 261210,
+          "sha256": "da52ae0ceaabb6cd025c7c3a48ff87b115931e483d725d2100d49c70938a9481",
+          "sha1": "be821c9460b13723d9ad0739858be7a5d4e01a85",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/fmlloader/1.19.2-43.4.0/fmlloader-1.19.2-43.4.0.module",
+          "size": 8298,
+          "sha256": "30ce2324710a6f31900abcaa30ca4ef4d9d3be4449faae15eb16134edec6c822",
+          "sha1": "c209a43eb8f5f4965ab50d3051180656286404bb",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/forgeflower/1.5.605.9/forgeflower-1.5.605.9.jar",
+          "size": 846986,
+          "sha256": "035052fc73a94bb0d1c1a22955ae20bc2e5bddcade9a65854df473aded64295c",
+          "sha1": "55caaafa5be6e63ae62db93b4a4c79a105d9157b",
+          "source": "forge",
+          "kind": "artifact",
+          "provenance": "Actual MCP function / userdev binary patcher / native plugin remapper from the verified original toolchain; official SHA1"
+        },
+        {
+          "path": "net/minecraftforge/forgespi/4.0.15-4.x/forgespi-4.0.15-4.x.module",
+          "size": 3041,
+          "sha256": "e9336e4d8f6e573e7c75c261fd22b559967be1bc48c9706e4e85c4ede36b2c87",
+          "sha1": "148c93b2fd1fa2ae7d35dfffe71b49d633cd8453",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/forgespi/4.0.15-4.x/forgespi-4.0.15-4.x.pom",
+          "size": 2896,
+          "sha256": "21f919998cf7318cf0e5f67ff8680a9789d65c7436dc61203eee6536a55c25b5",
+          "sha1": "63de36d4414d8974aa3586a143201192048458f3",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/forgespi/6.0.0/forgespi-6.0.0.jar",
+          "size": 32714,
+          "sha256": "f7bbe556d381b9c138aae2a348ddf42ecb72de4f1f181c11df0ccc5234e494f0",
+          "sha1": "4a2004591666531f8b30d3402317b1ff6411bd3e",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/forgespi/6.0.0/forgespi-6.0.0.module",
+          "size": 3016,
+          "sha256": "f3e3d941302503b854de7e22f7ed7c4d1e0571e6409fc448f160223997659c44",
+          "sha1": "43a6bd8e93e199d48e2d7c9a434e6fc0bf12a99e",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/forgespi/maven-metadata.xml",
+          "size": 2209,
+          "sha256": "421a41e504319d559dfaab47ab2fc8f6180b51cd8870d392058835e60c88cce4",
+          "sha1": "501daaf5e63ac9664418ee6847d8d564bd6d453a",
+          "source": "forge",
+          "kind": "metadata"
+        },
+        {
+          "path": "net/minecraftforge/gradle/ForgeGradle/5.1.77/ForgeGradle-5.1.77.jar",
+          "size": 467822,
+          "sha256": "b53aef4a7e222f9b283ca40b6e8b69dde20b8a7e569cae4d8e5e9eb8b43395ac",
+          "sha1": "03d65abb01fc361ed4a19d1e41a404edf6a8e4f6",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/gradle/ForgeGradle/5.1.77/ForgeGradle-5.1.77.module",
+          "size": 6466,
+          "sha256": "5e302ada925cda2fc030103ea6d657e50fcd92d18f4b9d8a41bb5715385f761e",
+          "sha1": "ad82734ba2bc064adb69809b9cc420fbef536e28",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/gradle/ForgeGradle/5.1.77/ForgeGradle-5.1.77.pom",
+          "size": 4877,
+          "sha256": "df8d9dd1bd2ed44f8342eb935ea06ad0142727e6f2027a2599690b7451ed1797",
+          "sha1": "826fe97557503ee1918f415aa29d7e564162e62f",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/installertools/1.2.0/installertools-1.2.0-fatjar.jar",
+          "size": 3248290,
+          "sha256": "13239d3ab1c884a1441e1ca723f242faa6f1300fb8abdfa9a8b067b722cd8225",
+          "sha1": "b13299e9ac169c942e3ef3c57de0891ac781b2e9",
+          "source": "forge",
+          "kind": "artifact",
+          "provenance": "Actual MCP function / userdev binary patcher / native plugin remapper from the verified original toolchain; official SHA1"
+        },
+        {
+          "path": "net/minecraftforge/installertools/1.3.0/installertools-1.3.0-fatjar.jar",
+          "size": 5716426,
+          "sha256": "f7644a81c783a3b396b7abf631f472c505aa147c9554812ac1511087a0237153",
+          "sha1": "461d58805e24a50493d10fc32d48b973aa1dafd5",
+          "source": "forge",
+          "kind": "artifact",
+          "provenance": "Actual MCP function / userdev binary patcher / native plugin remapper from the verified original toolchain; official SHA1"
+        },
+        {
+          "path": "net/minecraftforge/installertools/1.3.2/installertools-1.3.2-fatjar.jar",
+          "size": 5716684,
+          "sha256": "b9caa6293aa4b291efca656e256dc278285278952ed6eb79bf8804b866622765",
+          "sha1": "216361298c683887c4cf0cc62988b5c3fba713fb",
+          "source": "forge",
+          "kind": "artifact",
+          "provenance": "Actual MCP function / userdev binary patcher / native plugin remapper from the verified original toolchain; official SHA1"
+        },
+        {
+          "path": "net/minecraftforge/javafmllanguage/1.19.2-43.4.0/javafmllanguage-1.19.2-43.4.0.jar",
+          "size": 16491,
+          "sha256": "dace027d2ae25dc0a27b84924e561fc0ecb7914d7e9c2699b10f2caea189def5",
+          "sha1": "2a7c572a7e3a470d7e6cc15e3a02eb8c1e9321bc",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/javafmllanguage/1.19.2-43.4.0/javafmllanguage-1.19.2-43.4.0.module",
+          "size": 2327,
+          "sha256": "d4584106e758e92ebb58a03897e402d9057234cbb46f40416b439d5f7038eb34",
+          "sha1": "2a36b1dc2b2565b27d4c4a6939eef72934dd0a5a",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/lowcodelanguage/1.19.2-43.4.0/lowcodelanguage-1.19.2-43.4.0.jar",
+          "size": 7374,
+          "sha256": "5df786ca8f55a48b46c8f4897dd4e0ad8808bcbedc183666d95958908f8f96ff",
+          "sha1": "bc0371d437577093930052ab00a6f0e910933a37",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/lowcodelanguage/1.19.2-43.4.0/lowcodelanguage-1.19.2-43.4.0.module",
+          "size": 3137,
+          "sha256": "8eacb8a1afac8dc69b099ee2ead8942335e868b8b644c522c6577f7d40b4832f",
+          "sha1": "2c1c49bbd0cb8d52d983eff971aa46b87cea02fd",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/mclanguage/1.19.2-43.4.0/mclanguage-1.19.2-43.4.0.jar",
+          "size": 4984,
+          "sha256": "a0a5c3a3efb3d6a1f160c407badbcacf9606a0537e41001b13ca1c85eea6b51d",
+          "sha1": "463ccdc6c519611452d4ea97017881e1dce1af65",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/mclanguage/1.19.2-43.4.0/mclanguage-1.19.2-43.4.0.module",
+          "size": 2300,
+          "sha256": "9e5756b9a622133948a466e39110a2718393ffca3c228484fb0d66be817eefa8",
+          "sha1": "9343cb54d79089af8d9ca40fa514ee47a3464dbd",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/mergetool/1.1.5/mergetool-1.1.5-api.jar",
+          "size": 2572,
+          "sha256": "39d9a3d9277c1402b8e7b97f917ce278241cf1796312aec85b87f19a376dd99a",
+          "sha1": "f3da18e12c696d35a47c82cbb2cc8b5aa15e1154",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/mergetool/1.1.5/mergetool-1.1.5-fatjar.jar",
+          "size": 461447,
+          "sha256": "e5f4b711d06acc853bd199f258b02cc4e303f2efe683d73e20d6a2955f3f55a8",
+          "sha1": "65da0881df277fb63e43756fd8e9e6778288d604",
+          "source": "forge",
+          "kind": "artifact",
+          "provenance": "Actual MCP function / userdev binary patcher / native plugin remapper from the verified original toolchain; official SHA1"
+        },
+        {
+          "path": "net/minecraftforge/mergetool/1.1.5/mergetool-1.1.5.jar",
+          "size": 28066,
+          "sha256": "5a848b6dbfd4e5f7c217ff121300f36e1149d4e568271aac91f09edf1c54f9ec",
+          "sha1": "e31dad26696043b540681aabc93e2001a1a2cd44",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/mergetool/1.1.5/mergetool-1.1.5.module",
+          "size": 4268,
+          "sha256": "19fb2a76b6ddc0cfd4cbc4ec2b34b56361e5cdbd3b42897611fd145ecadffe40",
+          "sha1": "a181311b6891ec6faa6d6579106b3921cf6c8b85",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/mergetool/1.1.5/mergetool-1.1.5.pom",
+          "size": 2516,
+          "sha256": "7b5bcd09d5d07d8f019909811805cd860cbdc359b5225a7f2929d2f8c45d78f2",
+          "sha1": "c44025cd35f77d030eb21aa4e20dfb1e66bc2422",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/srgutils/0.4.11/srgutils-0.4.11.jar",
+          "size": 69289,
+          "sha256": "800a5463e85692f31dafc86aba9878139e4a68a3b6e79ec85ac3b400c3b0e6ee",
+          "sha1": "fbad1341ffdb47d276bbdc40ecb06da49e053e74",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/srgutils/0.4.11/srgutils-0.4.11.pom",
+          "size": 1239,
+          "sha256": "d66a3038481658a96ab9a264bda12d9dd7e8853a6a6ffe8b3155a822e944267e",
+          "sha1": "efc5b0124ccc511e69d9c624dea4d1c28aa9a793",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/srgutils/0.4.15/srgutils-0.4.15.jar",
+          "size": 69393,
+          "sha256": "f6bdebb7fae108329acddfc812f237c7f6328a98e3f282a105edfc161d0215e3",
+          "sha1": "ca408b131759478f164e010fae0d73997e125fb5",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/srgutils/0.4.15/srgutils-0.4.15.module",
+          "size": 2672,
+          "sha256": "c118768ef5b59d9baea1474019b2e850e4bfb8e9ec0f82bc6076da4ef3eb8155",
+          "sha1": "dfc400eb7c1952a779f16891884128002bc81078",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/srgutils/0.4.15/srgutils-0.4.15.pom",
+          "size": 1596,
+          "sha256": "4dda744ec3824aa5d9259e5373cf0925f9556f2540afbce1c9c4aa64267613ab",
+          "sha1": "ef9c92aef306b4152fdb85315992787e1da9f63c",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/unsafe/0.2.0/unsafe-0.2.0.jar",
+          "size": 2834,
+          "sha256": "946937e182ab3b518b5b88264f367e1f35ac12bc83abed220490c60c717be239",
+          "sha1": "54d7a0a5e8fdb71b973025caa46f341ae5904f39",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/unsafe/0.2.0/unsafe-0.2.0.pom",
+          "size": 1506,
+          "sha256": "c4b8ce2d2649dc0bfe03f581a0611b72db98ee7b62edaa08fd8439e1d22ed065",
+          "sha1": "c272e6eeb8b573b74ea3905b3c12850e657c7c39",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar",
+          "size": 78146,
+          "sha256": "df26cc58f235f477db07f753ba5a3ab243ebe5789d9f89ecf68dd62ea9a66c28",
+          "sha1": "4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.pom",
+          "size": 13968,
+          "sha256": "6a67763b76afcd9c80b95e5c5e24782d18cc1b0e3d9b454ad3f8754c76b76815",
+          "sha1": "c761a09cd9a4695b242c1fc35322d5b1659df7ed",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/apache/commons/commons-compress/1.21/commons-compress-1.21.jar",
+          "size": 1018316,
+          "sha256": "6aecfd5459728a595601cfa07258d131972ffc39b492eb48bdd596577a2f244a",
+          "sha1": "4ec95b60d4e86b5c95a0e919cb172a0af98011ef",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/apache/commons/commons-compress/1.21/commons-compress-1.21.pom",
+          "size": 19684,
+          "sha256": "675bb023c9beedde3232949979b9742a5fea946280a55a1b462d4ca7801088cd",
+          "sha1": "f9f4f26a1ea08778cc818c1555587741605bb4da",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar",
+          "size": 587402,
+          "sha256": "d919d904486c037f8d193412da0c92e22a9fa24230b9d67a57855c5c31c7e94e",
+          "sha1": "c6842c86792ff03b9f1d1fe2aab8dc23aa6c6f0e",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom",
+          "size": 30660,
+          "sha256": "82d31f1dcc4583effd744e979165b16da64bf86bca623fc5d1b03ed94f45c85a",
+          "sha1": "302d01a9279f7a400b1e767be60f12c02a5cf513",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar",
+          "size": 780321,
+          "sha256": "6fe9026a566c6a5001608cf3fc32196641f6c1e5e1986d1037ccdbd5f31ef743",
+          "sha1": "e5f6cae5ca7ecaac1ec2827a9e2d65ae2869cada",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.pom",
+          "size": 6609,
+          "sha256": "78eb9ada74929fcd63d07adc4f49236841a45cc29d5f817bf45801f513fd7e6c",
+          "sha1": "e5b134e5cd3e28dc431ca5397e9b53d28d1cfa74",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/apache/httpcomponents/httpcore/4.4.14/httpcore-4.4.14.jar",
+          "size": 328436,
+          "sha256": "f956209e450cb1d0c51776dfbd23e53e9dd8db9a1298ed62b70bf0944ba63b28",
+          "sha1": "9dd1a631c082d92ecd4bd8fd4cf55026c720a8c1",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/apache/httpcomponents/httpcore/4.4.14/httpcore-4.4.14.pom",
+          "size": 4967,
+          "sha256": "55716398a978f10203f9e25c8aefc0580daf7f0907c6ed0aead81ec5fb6b7fd8",
+          "sha1": "16db7143a7586192ac1d863c7ecfaf25541bbc47",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/apache/logging/log4j/log4j-api/2.17.0/log4j-api-2.17.0.jar",
+          "size": 301776,
+          "sha256": "ab9cadc80e234580e3f3c8c18644314fccd4b3cd3f7085d4e934866cb561b95d",
+          "sha1": "bbd791e9c8c9421e45337c4fe0a10851c086e36c",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/apache/logging/log4j/log4j-api/2.17.0/log4j-api-2.17.0.pom",
+          "size": 13860,
+          "sha256": "6422d9af59acb0077e8a91c7c34a4062ff56a9731c34836a72427084e27aa479",
+          "sha1": "d9575323137b91abc8b2e04f3c7e2546ffc9e11c",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/apache/logging/log4j/log4j-core/2.17.0/log4j-core-2.17.0.jar",
+          "size": 1789339,
+          "sha256": "65c33dc9b24a5e5f6cacae62680641582894749c7bf16c951032ef92f3e12a60",
+          "sha1": "fe6e7a32c1228884b9691a744f953a55d0dd8ead",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/apache/logging/log4j/log4j-core/2.17.0/log4j-core-2.17.0.pom",
+          "size": 23250,
+          "sha256": "5944274eb95590ace7c26201d9725b4ab1c7654d2953ae7cc26d73ffde4068be",
+          "sha1": "2727ef04c43129623ecf9f13ba403122f7f49c40",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/apache/logging/log4j/log4j-slf4j18-impl/2.17.0/log4j-slf4j18-impl-2.17.0.jar",
+          "size": 21244,
+          "sha256": "40bb460ce600aabf832be01141d07ed439fe288140aafae4fdc391d682e9cf43",
+          "sha1": "bd7f6c0b9224dd214afb4e684957e2349b529a8d",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/apache/logging/log4j/log4j-slf4j18-impl/2.17.0/log4j-slf4j18-impl-2.17.0.pom",
+          "size": 9231,
+          "sha256": "bfbbbb9343d03b5789a422e6a03c5846b4973ec40a3ff8dfae2f9fa6ac3cc8b4",
+          "sha1": "a12f24808e171a84f09d0d22213b051d2351a407",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1-natives-linux.jar",
+          "size": 119817,
+          "sha256": "65ed04bff7d07fec9b7fde7c3b11c405286c8d66e4eb4f4c9b792e267ece5b06",
+          "sha1": "81716978214ecbda15050ca394b06ef61501a49e",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1-natives-macos-arm64.jar",
+          "size": 129077,
+          "sha256": "9c795578748d58f42d5d472ed80d2e96993bd4fb1ffc0058ceda2c631ef3989a",
+          "sha1": "cac0d3f712a3da7641fa174735a5f315de7ffe0a",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1-natives-macos.jar",
+          "size": 131655,
+          "sha256": "1b6cff9e648a722ee0cc14669612052aa5ba809469fa8b3fb21f24c3abe70de9",
+          "sha1": "9ec4ce1fc8c85fdef03ef4ff2aace6f5775fb280",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1-natives-windows-arm64.jar",
+          "size": 123808,
+          "sha256": "1c8209a714eb3309d711786f01a068c8a2307bba947306530f47b86d47ef378d",
+          "sha1": "beda65ee503443e60aa196d58ed31f8d001dc22a",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1-natives-windows-x86.jar",
+          "size": 139251,
+          "sha256": "a58020066e1e3d53ffc4c7fb4a158c0cb3ffb4f33aaeb3e54d2552732194c412",
+          "sha1": "b997e3391d6ce8f05487e7335d95c606043884a1",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1-natives-windows.jar",
+          "size": 145512,
+          "sha256": "9e744ecb84029d7acedae876e2557659184a29afee55e453f4ab2567349bf849",
+          "sha1": "ed892f945cf7e79c8756796f32d00fa4ceaf573b",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1.jar",
+          "size": 128801,
+          "sha256": "08bbc34eb752f863e37f83ab1c7b0c22f7cb26d0f8fb0a4a4a8c6028ac45b385",
+          "sha1": "cbac1b8d30cb4795149c1ef540f912671a8616d0",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1.pom",
+          "size": 1514,
+          "sha256": "4ca42b43c8aa0e87485960747740b9945aaa1fdf7e4134e6fa24e8f9df1c1760",
+          "sha1": "d4b8f8af2d6c3d2ccc1adb18b1efec6e65281b01",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-jemalloc/3.3.1/lwjgl-jemalloc-3.3.1-natives-linux.jar",
+          "size": 166524,
+          "sha256": "9b79af5c7fd0d94906ee1d2a53a3420a27507d66224b4ff46b9f6772645ded34",
+          "sha1": "33dbb017b6ed6b25f993ad9d56741a49e7937718",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-jemalloc/3.3.1/lwjgl-jemalloc-3.3.1-natives-macos-arm64.jar",
+          "size": 103475,
+          "sha256": "e74d0e13ac02f4102c20c17f0d416608ad85343495ecae30029df6568bac2d27",
+          "sha1": "e577b87d8ad2ade361aaea2fcf226c660b15dee8",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-jemalloc/3.3.1/lwjgl-jemalloc-3.3.1-natives-macos.jar",
+          "size": 117480,
+          "sha256": "07aab03094058e38a9876ba9339e08a2240394ef888b7e7fcfd4762358f6d968",
+          "sha1": "56424dc8db3cfb8e7b594aa6d59a4f4387b7f544",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-jemalloc/3.3.1/lwjgl-jemalloc-3.3.1-natives-windows-arm64.jar",
+          "size": 114250,
+          "sha256": "c186df9b20a4dfa5cf853215ef519399f55ce374f682fc2c35d26249a2c7a363",
+          "sha1": "cae85c4edb219c88b6a0c26a87955ad98dc9519d",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-jemalloc/3.3.1/lwjgl-jemalloc-3.3.1-natives-windows-x86.jar",
+          "size": 110405,
+          "sha256": "639bb2d75df3dd59ea7b0bf8b847e0af57074694d793920ba1c9537897b2c3d8",
+          "sha1": "fb476c8ec110e1c137ad3ce8a7f7bfe6b11c6324",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-jemalloc/3.3.1/lwjgl-jemalloc-3.3.1-natives-windows.jar",
+          "size": 135585,
+          "sha256": "225f37df5500614675be9acb6278cb6c9c80a349264798b2cfc7ec434f1ed472",
+          "sha1": "948a89b76a16aa324b046ae9308891216ffce5f9",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-jemalloc/3.3.1/lwjgl-jemalloc-3.3.1.jar",
+          "size": 36601,
+          "sha256": "ee49fc0a8d9456452e54cd6f777823eda666e2c63fc14d65b2fd2cc2cfed5dbe",
+          "sha1": "a817bcf213db49f710603677457567c37d53e103",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-jemalloc/3.3.1/lwjgl-jemalloc-3.3.1.pom",
+          "size": 1452,
+          "sha256": "f99486115555f113da1ce3acd5fecbc9693b5fda353ff7ab6bd2e3d7ffddb27e",
+          "sha1": "f8fcf5b5ba1dcdea8957748dafef6a8d7cb76e70",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-openal/3.3.1/lwjgl-openal-3.3.1-natives-linux.jar",
+          "size": 476825,
+          "sha256": "0b7381f51edc610cb607245dc34a762d2b21b7447814044068a1a6003bb87838",
+          "sha1": "f906b6439f6daa66001182ea7727e3467a93681b",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-openal/3.3.1/lwjgl-openal-3.3.1-natives-macos-arm64.jar",
+          "size": 346125,
+          "sha256": "c22ecbcef8fee4aeeaf981032df3e2cbc30a911a90252edac1f149797d587575",
+          "sha1": "23d55e7490b57495320f6c9e1936d78fd72c4ef8",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-openal/3.3.1/lwjgl-openal-3.3.1-natives-macos.jar",
+          "size": 397196,
+          "sha256": "5184ca24b8dfe97255b6cb558c529bd6a388981bbe55e213718e3fd2bd9e86e4",
+          "sha1": "3a57b8911835fb58b5e558d0ca0d28157e263d45",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-openal/3.3.1/lwjgl-openal-3.3.1-natives-windows-arm64.jar",
+          "size": 505234,
+          "sha256": "a62cf181751a439e9b9c4a346920b64cf96a567a9ee21e566764bcac20f0750c",
+          "sha1": "40d65f1a7368a2aa47336f9cb69f5a190cf9975a",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-openal/3.3.1/lwjgl-openal-3.3.1-natives-windows-x86.jar",
+          "size": 520313,
+          "sha256": "7d5b5b6fad5efbb2e8c24f347600c7cbc6efdd1361fd37b0b5a13319231e851e",
+          "sha1": "888349f7b1be6fbae58bf8edfb9ef12def04c4e3",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-openal/3.3.1/lwjgl-openal-3.3.1-natives-windows.jar",
+          "size": 576872,
+          "sha256": "5f7e666aa24ca8b3fb758e72c03ffb9d809b30489c6a7b47ead67c6977ff654e",
+          "sha1": "30a474d0e57193d7bc128849a3ab66bc9316fdb1",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-openal/3.3.1/lwjgl-openal-3.3.1.jar",
+          "size": 88237,
+          "sha256": "7325ee1b91a8a10c0626c69b557a88f2df6ac1bdca0e52e2a92d324249f2cad0",
+          "sha1": "2623a6b8ae1dfcd880738656a9f0243d2e6840bd",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-openal/3.3.1/lwjgl-openal-3.3.1.pom",
+          "size": 1453,
+          "sha256": "f99ce8c1cb6a8725d26ddcb3345c403cdbbcc7ca8ee96608bbf3c2c4fd966a21",
+          "sha1": "443702a46464828daefed79116eed22714f1dd0e",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1-natives-linux.jar",
+          "size": 79125,
+          "sha256": "bcfcd9f8dfd229488ad9ec353d48c7b02de5ca21badd4092f1902239a1ed0690",
+          "sha1": "ab9ab6fde3743e3550fa5d46d785ecb45b047d99",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1-natives-macos-arm64.jar",
+          "size": 41665,
+          "sha256": "dbd110044eae8adbca8e3c7a730529a351559e74cea887bb3cd6ef0dc016f295",
+          "sha1": "eafe34b871d966292e8db0f1f3d6b8b110d4e91d",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1-natives-macos.jar",
+          "size": 40709,
+          "sha256": "711f29972888509262a957f1b3138bfa9b505519d11df6e5763d1c9a3f8b3c5d",
+          "sha1": "a0d12697ea019a7362eff26475b0531340e876a6",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1-natives-windows-arm64.jar",
+          "size": 82445,
+          "sha256": "ce0463d1557baf3a7c19fc1a7b4b633c5d4d6df30252a35aaa50294dde063562",
+          "sha1": "527d78f1e9056aff3ed02ce93019c73c5e8f1721",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1-natives-windows-x86.jar",
+          "size": 87463,
+          "sha256": "683d8ad3d0d0977a6ea18b88a4cbe7e8fd4f06c1ab21babedab88309740bcc60",
+          "sha1": "deef3eb9b178ff2ff3ce893cc72ae741c3a17974",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1-natives-windows.jar",
+          "size": 100205,
+          "sha256": "851b9b593cac21e3af51dd4c303e8df3fe6a344a3f81d6b9bcc186e7e540bfda",
+          "sha1": "c1807e9bd571402787d7e37e3029776ae2513bb8",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1.jar",
+          "size": 921563,
+          "sha256": "e436d2144f3a36fff772fd64233316809b795f390defd4d55660fc686e7c2834",
+          "sha1": "831a5533a21a5f4f81bbc51bb13e9899319b5411",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1.pom",
+          "size": 1474,
+          "sha256": "2cbf57c67a8d0466ad808e1a27fe3dd3c110e8ac02dc8ab2bac84a8519775541",
+          "sha1": "e15842cf7e02ff14444dac1907eb4dd85330e74a",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-stb/3.3.1/lwjgl-stb-3.3.1-natives-linux.jar",
+          "size": 227237,
+          "sha256": "f81b998e8c5d623d571e2fcd46fcb87b7d30ed25df77de63aec8cfedb34c4a70",
+          "sha1": "3ee7aec8686e52867677110415566a5342a80230",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-stb/3.3.1/lwjgl-stb-3.3.1-natives-macos-arm64.jar",
+          "size": 178408,
+          "sha256": "0d7a0ff2db68f3abe4169167e2f489dff77bda282f42f86e41e944be7c436dd8",
+          "sha1": "fcf073ed911752abdca5f0b00a53cfdf17ff8e8b",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-stb/3.3.1/lwjgl-stb-3.3.1-natives-macos.jar",
+          "size": 203582,
+          "sha256": "a178d66030399c698978dfe4a9500b7557a9daf4c061e83c8870337e9b0bd3e7",
+          "sha1": "def8879b8d38a47a4cc1d48b1f9a7b772e51258e",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-stb/3.3.1/lwjgl-stb-3.3.1-natives-windows-arm64.jar",
+          "size": 216848,
+          "sha256": "a7f7d7cda44d627659e80c3cf4868b531d9d6ab81e9dfdd5edca6381a0d1f618",
+          "sha1": "fde63cdd2605c00636721a6c8b961e41d1f6b247",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-stb/3.3.1/lwjgl-stb-3.3.1-natives-windows-x86.jar",
+          "size": 225147,
+          "sha256": "bf73e3b51bb430e588bd158e96cca298e98ca12f29dc5cf1445c1f0c5c39ba1b",
+          "sha1": "a8d41f419eecb430b7c91ea2ce2c5c451cae2091",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-stb/3.3.1/lwjgl-stb-3.3.1-natives-windows.jar",
+          "size": 256301,
+          "sha256": "fd6ff7a26e8645af79a0d21ca73e8dc9e473f3402d1333e544a81d21ca5077e7",
+          "sha1": "86315914ac119efdb02dc9e8e978ade84f1702af",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-stb/3.3.1/lwjgl-stb-3.3.1.jar",
+          "size": 112380,
+          "sha256": "64e5ccce2fc7cbcf0c834a5be8642d9e2498ce3fe31c14ff1df741878a3f8121",
+          "sha1": "b119297cf8ed01f247abe8685857f8e7fcf5980f",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-stb/3.3.1/lwjgl-stb-3.3.1.pom",
+          "size": 1410,
+          "sha256": "74a82c6cfbea84d231024d9fd8580ed95ba63c201a7d47aab263ba8687c30959",
+          "sha1": "224694ed14b2bd30984af779dc9b1380760ec6e0",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-tinyfd/3.3.1/lwjgl-tinyfd-3.3.1-natives-linux.jar",
+          "size": 45389,
+          "sha256": "7bd70b28233f46219da1989ac3e9f6eef72ebf211ce3752ff1e645cea418a4cf",
+          "sha1": "a35110b9471bea8cde826ab297550ee8c22f5035",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-tinyfd/3.3.1/lwjgl-tinyfd-3.3.1-natives-macos-arm64.jar",
+          "size": 41380,
+          "sha256": "118d5589765d6686d4783719c2de8ca665a2497d8b9dc28ad34fd10ed5343faa",
+          "sha1": "972ecc17bad3571e81162153077b4d47b7b9eaa9",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-tinyfd/3.3.1/lwjgl-tinyfd-3.3.1-natives-macos.jar",
+          "size": 44821,
+          "sha256": "1f5c86a2b2c0495aa56a12a74c7c2fc2c9353cc38aa00cc13a324047641c324d",
+          "sha1": "78641a0fa5e9afa714adfdd152c357930c97a1ce",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-tinyfd/3.3.1/lwjgl-tinyfd-3.3.1-natives-windows-arm64.jar",
+          "size": 109139,
+          "sha256": "50e5d0345dcbe004972de853aa54650c77b3f0d0d2056dd5bae0f66528ebe78f",
+          "sha1": "83a5e780df610829ff3a737822b4f931cffecd91",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-tinyfd/3.3.1/lwjgl-tinyfd-3.3.1-natives-windows-x86.jar",
+          "size": 110042,
+          "sha256": "fb244153f2ff990716d263a859c2e170c7e5db2ea42993831083c79527212517",
+          "sha1": "842eedd876fae354abc308c98a263f6bbc9e8a4d",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-tinyfd/3.3.1/lwjgl-tinyfd-3.3.1-natives-windows.jar",
+          "size": 127930,
+          "sha256": "ecc7152109680597569d9b322045f29c1a7ddeec7182cf69189dae154138b9c8",
+          "sha1": "a5d830475ec0958d9fdba1559efa99aef211e6ff",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-tinyfd/3.3.1/lwjgl-tinyfd-3.3.1.jar",
+          "size": 6767,
+          "sha256": "488f51ed95f0fac48d1d87cb0e3bac08c012dcbf6ef3c1688685d708cdbccd56",
+          "sha1": "0ff1914111ef2e3e0110ef2dabc8d8cdaad82347",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-tinyfd/3.3.1/lwjgl-tinyfd-3.3.1.pom",
+          "size": 1375,
+          "sha256": "efc46d562b5aeeb151cc99c1867e4a51e54bcf05acfb61303ad654878e4dcaaf",
+          "sha1": "72ff75dbdceafbb1ebfbec65b0e2f00f0c88b8cb",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1-natives-linux.jar",
+          "size": 110704,
+          "sha256": "22ef2afa31a1740a337ec9c6806c6b8d97e931a63e2c43270cbaf14fb3f6fc4e",
+          "sha1": "1de885aba434f934201b99f2f1afb142036ac189",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1-natives-macos-arm64.jar",
+          "size": 42693,
+          "sha256": "7197e89ab80a2a2183b4ee925ccb44e572f0cb757a92776adf8265269200a36a",
+          "sha1": "71d0d5e469c9c95351eb949064497e3391616ac9",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1-natives-macos.jar",
+          "size": 55706,
+          "sha256": "f48e610a981dca515b9bbe7345cc76e3450c13404b052d8ac357ef0af8e90abf",
+          "sha1": "fc6bb723dec2cd031557dccb2a95f0ab80acb9db",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1-natives-windows-arm64.jar",
+          "size": 130064,
+          "sha256": "ce3def195e9174f7df0039bbd555d83ae2a5e2358ee6fa02a27232f5d100f0de",
+          "sha1": "0f46cadcf95675908fd3a550d63d9d709cb68998",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1-natives-windows-x86.jar",
+          "size": 134695,
+          "sha256": "e90c1f9cf5701aeef2982ebf0905a2b991f4622b8a7f8250eaf0873b5a0a0223",
+          "sha1": "3b14f4beae9dd39791ec9e12190a9380cd8a3ce6",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1-natives-windows.jar",
+          "size": 159361,
+          "sha256": "093d13d62a6434bc656bf10a3b37e2530fd9af3b0bc20f8e9545be58659d1443",
+          "sha1": "0036c37f16ab611b3aa11f3bcf80b1d509b4ce6b",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1.jar",
+          "size": 724243,
+          "sha256": "cf83f90e32fb973ff5edfca4ef35f55ca51bb70a579b6a1f290744f552e8e484",
+          "sha1": "ae58664f88e18a9bb2c77b063833ca7aaec484cb",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1.pom",
+          "size": 1128,
+          "sha256": "c4c5c7afab8eb7825366a23086c3dfeddae8308c115c5d6217a826ec324b37e3",
+          "sha1": "8503376f2d2754a457b7997cc8bc6aec6c85314b",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/slf4j/slf4j-api/1.8.0-beta4/slf4j-api-1.8.0-beta4.jar",
+          "size": 44213,
+          "sha256": "602b712329c84b4a83c40464f4fdfd0fe4238c53ef397139a867064739dbf4e0",
+          "sha1": "83b0359d847ee053d745be7ec0d8e9e8a44304b4",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.19.2 version manifest exact SHA1/size 9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb"
+        },
+        {
+          "path": "org/slf4j/slf4j-api/1.8.0-beta4/slf4j-api-1.8.0-beta4.pom",
+          "size": 1654,
+          "sha256": "f8316d28acf252b21b1e9e8eed9a84c2afbdc8e040f69d3a10bab813d3d85a85",
+          "sha1": "0bbd45e9c4e1384fb96d3f0d32494d7d02668fb5",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/spongepowered/mixin/0.8.5/mixin-0.8.5-processor.jar",
+          "size": 3969240,
+          "sha256": "61fb74fc3f66315fae976d17192a532193ca613a5a04e0dc1b333f0fd4366226",
+          "sha1": "06d1c8bf4c28e697f472a83bd6add76ec4951734",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar",
+          "size": 1089277,
+          "sha256": "ca15a907e4d1f6b38cefed51d7df96a83347dcfb0bc8ced53111519e991d887d",
+          "sha1": "9d1c0c3a304ae6697ecd477218fa61b850bf57fc",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "org/spongepowered/mixin/0.8.5/mixin-0.8.5.pom",
+          "size": 1081,
+          "sha256": "e025d1d85fe18ba8a9bdbf347e2a7cf033d579e2c9046cccab7a8e0deabfb6da",
+          "sha1": "c38e9382ead1ce46bca4bb6b34d9912cbacc4dba",
+          "source": "forge",
+          "kind": "artifact"
+        }
+      ],
+      "minecraftLibrarySource": {
+        "officialVersionManifestURL": "https://piston-meta.mojang.com/v1/packages/9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb/1.19.2.json",
+        "sha1": "9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb",
+        "artifacts": 88
+      },
+      "mcpConfigSource": {
+        "path": "de/oceanlabs/mcp/mcp_config/1.19.2-20220805.130853/mcp_config-1.19.2-20220805.130853.zip",
+        "sha1": "f825e1ca07c31b1b3046fc459ba8823eed535818"
+      },
+      "userdevConfigSource": {
+        "path": "net/minecraftforge/forge/1.19.2-43.4.0/forge-1.19.2-43.4.0-userdev.jar",
+        "sha1": "8911d58c71c7472715ab19075e8345fe3b9603d5"
+      },
+      "coldMcpTools": [
+        "net.minecraftforge:ForgeAutoRenamingTool:0.1.22:all",
+        "net.minecraftforge:ForgeAutoRenamingTool:0.1.25:all",
+        "net.minecraftforge:accesstransformers:8.0.7:fatjar",
+        "net.minecraftforge:binarypatcher:1.1.1:fatjar",
+        "net.minecraftforge:forgeflower:1.5.605.9",
+        "net.minecraftforge:installertools:1.2.0:fatjar",
+        "net.minecraftforge:installertools:1.3.0:fatjar",
+        "net.minecraftforge:installertools:1.3.2:fatjar",
+        "net.minecraftforge:mergetool:1.1.5:fatjar"
+      ]
+    },
+    "1.20.1-forge": {
+      "actualNativeGradle": "8.8",
+      "loaderVersion": "47.3.0",
+      "dynamicModules": [
+        "cpw.mods:modlauncher",
+        "net.jodah:typetools"
+      ],
+      "artifacts": [
+        {
+          "path": "ca/weblite/java-objc-bridge/1.1/java-objc-bridge-1.1.jar",
+          "size": 1330045,
+          "sha256": "77e34a13bccffc6c8b1a0e3ed46ddb0ea7dd56f2104ecdfacaaec9e4054ac332",
+          "sha1": "1227f9e0666314f9de41477e3ec277e542ed7f7b",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "ca/weblite/java-objc-bridge/1.1/java-objc-bridge-1.1.pom",
+          "size": 7592,
+          "sha256": "88cdde69b8948da316e137acd843bfdb955c3685c87b5a7eca0da67338af896a",
+          "sha1": "d70ed2579b90376b79946d37e504a8e9db5e547a",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "com/github/oshi/oshi-core/6.2.2/oshi-core-6.2.2.jar",
+          "size": 947865,
+          "sha256": "efbca93df18f3eb16964a92d8342f0674dd5d90da575ef8e04ef2e4eabec6910",
+          "sha1": "54f5efc19bca95d709d9a37d19ffcbba3d21c1a6",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "com/github/oshi/oshi-core/6.2.2/oshi-core-6.2.2.pom",
+          "size": 2841,
+          "sha256": "fa00adfd6d2f5bd3731711c318ab9c0f4ed6963b72af5491377e6f479d45d5b3",
+          "sha1": "490440072dd080e80ba2be11f7c365958ec4d1b7",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "com/google/code/gson/gson/2.10/gson-2.10.jar",
+          "size": 286235,
+          "sha256": "0cdd163ce3598a20fc04eee71b140b24f6f2a3b35f0a499dbbdd9852e83fbfaf",
+          "sha1": "dd9b193aef96e973d5a11ab13cd17430c2e4306b",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "com/google/code/gson/gson/2.10/gson-2.10.pom",
+          "size": 9363,
+          "sha256": "ac69d9f254260caeab3998eaad60f355599c25121e195156bfdffc8a355fc6bd",
+          "sha1": "03c9221549841dd251d2f80ffe3bfd60c663b5af",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar",
+          "size": 4617,
+          "sha256": "a171ee4c734dd2da837e4b16be9df4661afab72a41adaf31eb84dfdaf936ca26",
+          "sha1": "1dcf1de382a0bf95a3d8b0849546c88bac1292c9",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.pom",
+          "size": 2413,
+          "sha256": "e96042ce78fecba0da2be964522947c87b40a291b5fd3cd672a434924103c4b9",
+          "sha1": "e8160e78fdaaf7088621dc1649d9dd2dfcf8d0e8",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "com/google/guava/guava/31.1-jre/guava-31.1-jre.jar",
+          "size": 2959479,
+          "sha256": "a42edc9cab792e39fe39bb94f3fca655ed157ff87a8af78e1d6ba5b07c4a00ab",
+          "sha1": "60458f877d055d0c9114d9e1a2efb737b4bc282c",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "com/google/guava/guava/31.1-jre/guava-31.1-jre.pom",
+          "size": 10981,
+          "sha256": "9193d07bf4f660108d7358e58b27d21b44e34e80d6734e98e21916376f270de2",
+          "sha1": "03a6ac93765fbbc416179f7c7127b9ddddbf38d9",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "com/ibm/icu/icu4j/71.1/icu4j-71.1.jar",
+          "size": 13963762,
+          "sha256": "91c4f8ebf0ceb489547098fe9d5c09a65eb419caea6ed714867f5280800bcf1a",
+          "sha1": "9e7d3304c23f9ba5cb71915f7cce23231a57a445",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "com/ibm/icu/icu4j/71.1/icu4j-71.1.pom",
+          "size": 4930,
+          "sha256": "6dea8e31017faaa38c1eb51b53bcb4016af418be264193cae1ac54c414bc5166",
+          "sha1": "c1624c82e74b9daea4966b879972141ed19420f2",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "com/mojang/authlib/4.0.43/authlib-4.0.43.jar",
+          "size": 121766,
+          "sha256": "697043d19e0b84b04f011dbec1bec3d80c04d8c468e7e4c6b221c0183bc1c0ef",
+          "sha1": "2ff9d747a77570a07a60d32ac77eb6162ad2a2d9",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "com/mojang/blocklist/1.0.10/blocklist-1.0.10.jar",
+          "size": 964,
+          "sha256": "830bfd639c8db49236bbd8e45d3a2b8c96c56ff654a10118654958a6235d4c44",
+          "sha1": "5c685c5ffa94c4cd39496c7184c1d122e515ecef",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "com/mojang/brigadier/1.1.8/brigadier-1.1.8.jar",
+          "size": 77121,
+          "sha256": "cf65afa612fffbe4dc976115dac0312f48b9c84b3ddaf58bec8018a9454440d7",
+          "sha1": "5244ce82c3337bba4a196a3ce858bfaecc74404a",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "com/mojang/datafixerupper/6.0.8/datafixerupper-6.0.8.jar",
+          "size": 689960,
+          "sha256": "6e38e9fc5404be7e45189aa14ca6058bc85df20d6760a212b6d48e666abf0fef",
+          "sha1": "3ba4a30557a9b057760af4011f909ba619fc5125",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "com/mojang/logging/1.1.1/logging-1.1.1.jar",
+          "size": 15343,
+          "sha256": "c1756eaf0685da94142bacc84309bb7ccddf65e004638c3299ab645710b5938c",
+          "sha1": "832b8e6674a9b325a5175a3a6267dfaf34c85139",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "com/mojang/patchy/2.2.10/patchy-2.2.10.jar",
+          "size": 4439,
+          "sha256": "16d70e7968b45caffc81576268eb000f473fb60bf257182d3447dea8ec919d5a",
+          "sha1": "da05971b07cbb379d002cf7eaec6a2048211fefc",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "com/mojang/text2speech/1.17.9/text2speech-1.17.9.jar",
+          "size": 12243,
+          "sha256": "c2a95b499e76fada7dd63e9b0ec797b678d411c2b0ee6f37f4dc674662bfb0af",
+          "sha1": "3cad216e3a7f0c19b4b394388bc9ffc446f13b14",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "commons-codec/commons-codec/1.15/commons-codec-1.15.jar",
+          "size": 353793,
+          "sha256": "b3e9f6d63a790109bf0d056611fbed1cf69055826defeb9894a71369d246ed63",
+          "sha1": "49d94806b6e3dc933dacbd8acb0fdbab8ebd1e5d",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "commons-codec/commons-codec/1.15/commons-codec-1.15.pom",
+          "size": 15443,
+          "sha256": "c86ee198a35a3715487860f419cbf642e7e4d9e8714777947dbe6a4e3a20ab58",
+          "sha1": "c08f2dcdbba1a9466f3f9fa05e669fd61c3a47b7",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "commons-io/commons-io/2.11.0/commons-io-2.11.0.jar",
+          "size": 327135,
+          "sha256": "961b2f6d87dbacc5d54abf45ab7a6e2495f89b75598962d8c723cea9bc210908",
+          "sha1": "a2503f302b11ebde7ebc3df41daebe0e4eea3689",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "commons-io/commons-io/2.11.0/commons-io-2.11.0.pom",
+          "size": 19729,
+          "sha256": "2e016fd7e3244b5f2c20acad834d93aa4790486ee1e4564641361a3e831eef59",
+          "sha1": "3fe5d6ebed1afb72c3e8c166dba0b0e00fdd1f16",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "commons-logging/commons-logging/1.2/commons-logging-1.2.jar",
+          "size": 61829,
+          "sha256": "daddea1ea0be0f56978ab3006b8ac92834afeefbd9b7e4e6316fca57df0fa636",
+          "sha1": "4bfc12adfe4842bf07b657f0369c4cb522955686",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "commons-logging/commons-logging/1.2/commons-logging-1.2.pom",
+          "size": 19206,
+          "sha256": "c91ab5aa570d86f6fd07cc158ec6bc2c50080402972ee9179fe24100739fbb20",
+          "sha1": "075c03ba4b01932842a996ef8d3fc1ab61ddeac2",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "cpw/mods/bootstraplauncher/1.1.2/bootstraplauncher-1.1.2.jar",
+          "size": 8284,
+          "sha256": "853b61fd165caf4103b5b969afbc5b2b037abc310ed644518cd967b50d5189a4",
+          "sha1": "0c546e00443d8432cda6baa1c860346980742628",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/bootstraplauncher/1.1.2/bootstraplauncher-1.1.2.module",
+          "size": 2906,
+          "sha256": "89319d6e220c51217433318b2c28422abbc7a5c6611fef47d24da412fd034882",
+          "sha1": "23069247732caf935d46687f24d9f4bdc579e10d",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/bootstraplauncher/1.1.2/bootstraplauncher-1.1.2.pom",
+          "size": 1688,
+          "sha256": "c7a95b1ab37553c8fc522f251f62d11834f5acf1fca2b77e0b0f83d0afb91c0e",
+          "sha1": "30b5a3152a00443106f0ad9438b93cabae7191fe",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/10.0.8/modlauncher-10.0.8.jar",
+          "size": 130263,
+          "sha256": "a8529d8ef3c754dffe8873eca20778c8814b04ab6b9ab1a892d840bf7a9832a1",
+          "sha1": "658c4ddb704aeeaa94ff3e668785a5eebddd0cb5",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/10.0.8/modlauncher-10.0.8.module",
+          "size": 4321,
+          "sha256": "04eabcb1fdca79887b4bad416e5afc3fca59d8eadea5f4d7c607fbdbf0e87e98",
+          "sha1": "0492868c355d2ae4b1de749d65b41bb84ad1d08b",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/10.0.9/modlauncher-10.0.9.jar",
+          "size": 130343,
+          "sha256": "a9b3dcde1434d02702a251ef1d0671dbc90250b349778e1c27151d86c2a4aa81",
+          "sha1": "06d9443f56f50bb85cea383686ff9c867391458b",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/10.0.9/modlauncher-10.0.9.module",
+          "size": 4321,
+          "sha256": "2591e5ceef7cbb597c2c56ab8c2b7f764646b60234ceb1148762fb110e79fbc6",
+          "sha1": "c867f1b6ca5818de72e86d41662dcd3f57606365",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/10.0.9/modlauncher-10.0.9.pom",
+          "size": 2675,
+          "sha256": "ca0f8ee132aa7c5740bc809b4bb4b6f79513f60534177041e3051f2a31d59079",
+          "sha1": "0ff9939e7cc94bdbf3f1f5984d80a5dc1bed4562",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/maven-metadata.xml",
+          "size": 2565,
+          "sha256": "1e382b4d75560c2cf61a39cb04e836e2a77316dff0a57197e53579773383033a",
+          "sha1": "9e46b1cc4444a02e0a6d629d40196848ef695c9c",
+          "source": "forge",
+          "kind": "metadata"
+        },
+        {
+          "path": "cpw/mods/securejarhandler/2.1.10/securejarhandler-2.1.10.jar",
+          "size": 88749,
+          "sha256": "7ec9207f47bc8847a16566b9a3b4ced8d073c49592897eb30ce2aaf643fdfcab",
+          "sha1": "51e6a22c6c716beb11e244bf5b8be480f51dd6b5",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/securejarhandler/2.1.10/securejarhandler-2.1.10.module",
+          "size": 2891,
+          "sha256": "d028cce0ac16be587c9154b2c4340ca62774feee220d962872153efb14bf91e9",
+          "sha1": "62e5b434c1b3c59c8014ac9af21d9cc97e936735",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/securejarhandler/2.1.10/securejarhandler-2.1.10.pom",
+          "size": 2016,
+          "sha256": "735cf636bbd14b24279864aaaeeda8cba8e7daf16e1348f1f00f11eb3ef50085",
+          "sha1": "24afa4188792cb3b57f9ea6927239c878341a487",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "io/netty/netty-buffer/4.1.82.Final/netty-buffer-4.1.82.Final.jar",
+          "size": 304664,
+          "sha256": "a7ce7f6d8c1e82b044cd56765dab4338251596416de03b1f9a05d7402429c29d",
+          "sha1": "a544270cf1ae8b8077082f5036436a9a9971ea71",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "io/netty/netty-buffer/4.1.82.Final/netty-buffer-4.1.82.Final.pom",
+          "size": 1580,
+          "sha256": "b1c7ecbd18ac10ecdcf1af5c612e24d5fbb6d2bbbdc70b4253163cc070ca2ed7",
+          "sha1": "c0d0368094218a38731e25ef22d33ba4a8653275",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "io/netty/netty-codec/4.1.82.Final/netty-codec-4.1.82.Final.jar",
+          "size": 339155,
+          "sha256": "170c0ce091c2e1cc1d952d87a6a30deb773922507bbc609b962b539f03f53407",
+          "sha1": "b77200379acb345a9ffdece1c605e591ac3e4e0a",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "io/netty/netty-codec/4.1.82.Final/netty-codec-4.1.82.Final.pom",
+          "size": 4407,
+          "sha256": "dbda75897dcc594949a90ea5ae0f574ab30481df020083fe4efbe6a46596c60b",
+          "sha1": "17f2e104fcacb765eeb1e75c7fba0101f86a46a9",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "io/netty/netty-common/4.1.82.Final/netty-common-4.1.82.Final.jar",
+          "size": 653880,
+          "sha256": "d5923db1cc68b26baf5368f1f76ec2c6100d12db8406c6de00eb6dbc08052550",
+          "sha1": "022d148e85c3f5ebdacc0ce1f5aabb1d420f73f3",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "io/netty/netty-common/4.1.82.Final/netty-common-4.1.82.Final.pom",
+          "size": 11823,
+          "sha256": "138ba53d039cb4c19bd6c1b7855dcb34d15268b24daa5cb7f490599595e9eaaa",
+          "sha1": "c9a4c12430534819d40af57dbe5d206de5b59818",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "io/netty/netty-handler/4.1.82.Final/netty-handler-4.1.82.Final.jar",
+          "size": 538569,
+          "sha256": "31015505983dc57eec491ad4873411ba51f0f3beb24d22d509336c72511019cb",
+          "sha1": "644041d1fa96a5d3130a29e8978630d716d76e38",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "io/netty/netty-handler/4.1.82.Final/netty-handler-4.1.82.Final.pom",
+          "size": 3912,
+          "sha256": "d3dd4861870dc8ffbc3c0a07e2a747e335b8d2b017a44edf14eb11fd6f220acb",
+          "sha1": "48b20e2d9f41ea03dc399e0e5da81f6dc8fafe07",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "io/netty/netty-resolver/4.1.82.Final/netty-resolver-4.1.82.Final.jar",
+          "size": 37776,
+          "sha256": "4cfeba7ec535964a35722178aeecc87ec186dba0203d04389a850e8e62575383",
+          "sha1": "38f665ae8dcd29032eea31245ba7806bed2e0fa8",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "io/netty/netty-resolver/4.1.82.Final/netty-resolver-4.1.82.Final.pom",
+          "size": 1587,
+          "sha256": "7ef78aa0f196513c0d6b02ef1d9c2fd1b230ced01428de05735339b3dbdcb227",
+          "sha1": "737bb3ea431346d4433adc54599ce6ed4390150e",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "io/netty/netty-transport-classes-epoll/4.1.82.Final/netty-transport-classes-epoll-4.1.82.Final.jar",
+          "size": 142066,
+          "sha256": "73f827fca18870959b9581c6875130576e5de684cfb4e6f346f8c1c266840ba3",
+          "sha1": "e7c7dd18deac93105797f30057c912651ea76521",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "io/netty/netty-transport-classes-epoll/4.1.82.Final/netty-transport-classes-epoll-4.1.82.Final.pom",
+          "size": 2133,
+          "sha256": "82b1a84f46725515d820e31f658184f009a901da6c7dbafb2281393e69af9d15",
+          "sha1": "0b79fb91a765f69decdf034cb37a74c9e053f76f",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "io/netty/netty-transport-native-epoll/4.1.82.Final/netty-transport-native-epoll-4.1.82.Final-linux-aarch_64.jar",
+          "size": 39489,
+          "sha256": "c9551f4622b4c44c9e7dc8c6dc17874b4ddb953a943f402740e64126180ee85e",
+          "sha1": "476409d6255001ca53a55f65b01c13822f8dc93a",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "io/netty/netty-transport-native-epoll/4.1.82.Final/netty-transport-native-epoll-4.1.82.Final-linux-x86_64.jar",
+          "size": 37922,
+          "sha256": "d4651f6082fb60f4218f100322de33e350184f5287900d163698298cf72ddbe7",
+          "sha1": "c7350a71920f3ae9142945e25fed4846cce53374",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "io/netty/netty-transport-native-epoll/4.1.82.Final/netty-transport-native-epoll-4.1.82.Final.pom",
+          "size": 18990,
+          "sha256": "ef48e78b0f2ba64571cb126ff22bf943565c72127fe51cb10dbf2e4592072e5a",
+          "sha1": "0ed549e548523bd367856595a5330cf0a3eab7fa",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "io/netty/netty-transport-native-unix-common/4.1.82.Final/netty-transport-native-unix-common-4.1.82.Final.jar",
+          "size": 43684,
+          "sha256": "1096f16527a51dd5f44ced90636110a429cc7359a9a8a91db25000b747793429",
+          "sha1": "3e895b35ca1b8a0eca56cacff4c2dde5d2c6abce",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "io/netty/netty-transport-native-unix-common/4.1.82.Final/netty-transport-native-unix-common-4.1.82.Final.pom",
+          "size": 29415,
+          "sha256": "a59ca03f9d5b2bc2a8cb2020dbc82d02c61fc3cdc422385633d59e4d286a2a44",
+          "sha1": "94f828161fc1b9c9b6486c2310e4bc8b1b2a1ce7",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "io/netty/netty-transport/4.1.82.Final/netty-transport-4.1.82.Final.jar",
+          "size": 485752,
+          "sha256": "c210069be4ab4120f5ac7cb5e4a126d3a007e78a64fd44c9971220e013dbaef1",
+          "sha1": "e431a218d91acb6476ccad5f5aafde50aa3945ca",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "io/netty/netty-transport/4.1.82.Final/netty-transport-4.1.82.Final.pom",
+          "size": 1926,
+          "sha256": "15f5c726dc5e443d5796f4db65a542997285f90774c20f2dd89f9e3488d9334b",
+          "sha1": "b701cd7e7ea810f426f22b67bdb8c82803356a70",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "it/unimi/dsi/fastutil/8.5.9/fastutil-8.5.9.jar",
+          "size": 23376043,
+          "sha256": "9578bf2a1700cf20d21746a2ee89e57ba1abbd37fa9feda68ff5e9a28473a7f9",
+          "sha1": "bb7ea75ecdb216654237830b3a96d87ad91f8cc5",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "it/unimi/dsi/fastutil/8.5.9/fastutil-8.5.9.pom",
+          "size": 1585,
+          "sha256": "7bc32491637a7e545293f18de80ac414b2150ccc7020b64233af86bfa6cdc7b3",
+          "sha1": "4f9e4cfa1b82642e1abba0295ed787fa18e0afb6",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "net/java/dev/jna/jna-platform/5.12.1/jna-platform-5.12.1.jar",
+          "size": 1356627,
+          "sha256": "8ce969116cac95bd61b07a8d5e07174b352e63301473caac72c395e3c08488d2",
+          "sha1": "097406a297c852f4a41e688a176ec675f72e8329",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "net/java/dev/jna/jna-platform/5.12.1/jna-platform-5.12.1.pom",
+          "size": 2251,
+          "sha256": "c279ffa3b5168e2203087231c638919a7cec7458006b1cda66959747860fb457",
+          "sha1": "afc1169293781c5677eb8148cda76ea9779d8ef9",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "net/java/dev/jna/jna/5.12.1/jna-5.12.1.jar",
+          "size": 1866196,
+          "sha256": "91a814ac4f40d60dee91d842e1a8ad874c62197984403d0e3c30d39e55cf53b3",
+          "sha1": "b1e93a735caea94f503e95e6fe79bf9cdc1e985d",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "net/java/dev/jna/jna/5.12.1/jna-5.12.1.pom",
+          "size": 2030,
+          "sha256": "65ff25849bad859554b50317792f5689adb4529ae4031e9a5246319cb2b85356",
+          "sha1": "28b38eb06d49cc01a0d779101788b0fe46d0973b",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "net/jodah/typetools/0.6.3/typetools-0.6.3.jar",
+          "size": 18281,
+          "sha256": "408300867804be05d1083cc0287dd3a21295a9e76090e288013ba5a4182dc96d",
+          "sha1": "a01aaa6ddaea9ec07ec4f209487b7a46a526283a",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/jodah/typetools/0.6.3/typetools-0.6.3.pom",
+          "size": 6840,
+          "sha256": "b4106bdd827f868a7f1bfc7635eabafa41e476dca120b6f73248d7c899c11f75",
+          "sha1": "4c71f200014bfe04198c107c2c5bbfa369dabbf5",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/jodah/typetools/maven-metadata.xml",
+          "size": 677,
+          "sha256": "88b4edb8f6f30d68a65a02d255208329031f2af8c30d9f1cc4ee40997a502de3",
+          "sha1": "fe20d35bfff5616dab21f8ae45e43846b06f54cd",
+          "source": "forge",
+          "kind": "metadata"
+        },
+        {
+          "path": "net/minecraftforge/DiffPatch/2.0.12/DiffPatch-2.0.12-all.jar",
+          "size": 1362400,
+          "sha256": "3749059d529d69534b068679d9c1bd4b40ef4f974a189ff1bb8931215d7ce10a",
+          "sha1": "7182b5f298c31f28aa50e97016f154b0ad746ad6",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/DiffPatch/2.0.12/DiffPatch-2.0.12.module",
+          "size": 5123,
+          "sha256": "40cd7ee76ca7f0d1bf2fe67c850a36357956e92faba977d2ba87430ea509a19c",
+          "sha1": "779f440defa86eff58eb9d50620028fe4cf067ad",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/DiffPatch/2.0.12/DiffPatch-2.0.12.pom",
+          "size": 2512,
+          "sha256": "09f52438826910bcffd1e4a793087268bff445f62f6f98833f8bd9da03c976c3",
+          "sha1": "19fb0609898d57c0aa8e3edce2a676bda2b89296",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/ForgeAutoRenamingTool/1.0.2/ForgeAutoRenamingTool-1.0.2-all.jar",
+          "size": 443702,
+          "sha256": "a95a95065dc0919d3b705f9ba50404fead73b39dc2c57ac023a950855f3f5387",
+          "sha1": "e0f193605cbb099e8cfec90cdc931bb8998254ed",
+          "source": "forge",
+          "kind": "artifact",
+          "provenance": "Actual MCP function / userdev binary patcher / native plugin remapper from the verified original toolchain; official SHA1"
+        },
+        {
+          "path": "net/minecraftforge/JarJarFileSystems/0.3.19/JarJarFileSystems-0.3.19.jar",
+          "size": 32195,
+          "sha256": "beaa1875dd433f2dd152395c3e3c52ef2bb99f20b74860a07d70f7c4626e56d4",
+          "sha1": "2464eb7d6b9ddb9db36a82cf8a95193e5c6fe020",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarFileSystems/0.3.19/JarJarFileSystems-0.3.19.module",
+          "size": 2735,
+          "sha256": "2859d124a695b9e07c6a958fbaa1782b3c86caa46d32d5ccb943edf2363360c8",
+          "sha1": "21875d1ab693d153513301b61c1b739f1d7567b8",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarFileSystems/0.3.19/JarJarFileSystems-0.3.19.pom",
+          "size": 1554,
+          "sha256": "aa5db05bbe3a8298cfb0d969ab2c6307ca559447695968922836533e80e30aaa",
+          "sha1": "6f28724e4494aacb6949d0b6291bb02666ea2f4f",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarMetadata/0.3.19/JarJarMetadata-0.3.19.jar",
+          "size": 15895,
+          "sha256": "6141c710b5b7b673bd544740a31339f0754d7a794cc46b952b7ef7897b7ce265",
+          "sha1": "0083feaa9b770e6ac0e96ee4fc23fa89325c5fe2",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarMetadata/0.3.19/JarJarMetadata-0.3.19.module",
+          "size": 4556,
+          "sha256": "948d258495b548ea47e80ed6e567c3cb6760590ae269df7260b94c2b548ea748",
+          "sha1": "f32aa04db84861f703636d7544cc4350422fed23",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarMetadata/0.3.19/JarJarMetadata-0.3.19.pom",
+          "size": 2656,
+          "sha256": "fbdad98cbcd35923e67b267d5fa05893baac9fe94d5bd0490d3ebbb7bee0f765",
+          "sha1": "b586850acba803961362b085a005e16695ce2019",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarSelector/0.3.19/JarJarSelector-0.3.19.jar",
+          "size": 17374,
+          "sha256": "f7acfbafc9a715ee7d7ce2d539815b3ebccebc5064e0a7252c4a6a1c71d1e740",
+          "sha1": "376cc9c8ea60720cf027c01fc033de915699801c",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarSelector/0.3.19/JarJarSelector-0.3.19.module",
+          "size": 4892,
+          "sha256": "8ac33510a5521b1a62922f16b7162b0fa4aa9a10a05967efa8eff560ab43a9c1",
+          "sha1": "db682eebe5a18ec41c026c157651c6487942edc6",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarSelector/0.3.19/JarJarSelector-0.3.19.pom",
+          "size": 2842,
+          "sha256": "77d82f6fe5a7a5245550103bc87b511a490c2a4596eba09002e3783e77a84f3c",
+          "sha1": "1410649f82aefc3a7b14f124829a20ab7de430ec",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/accesstransformers/8.0.4/accesstransformers-8.0.4.jar",
+          "size": 77756,
+          "sha256": "3225e2a513f658df686fe8b2ae5b4808525851a2c238ce65e38847cc4ffc6441",
+          "sha1": "272d240aa73f42195b2a68e2ebd8b701ecf41f63",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/accesstransformers/8.0.4/accesstransformers-8.0.4.module",
+          "size": 4372,
+          "sha256": "9dbf95f559de40cccd00ffef9e0119394e092a8bccb2c6c39ae4844bd9643f17",
+          "sha1": "1d1827458cc957f3acabdf0edcba533a4aa00d0d",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/accesstransformers/8.0.4/accesstransformers-8.0.4.pom",
+          "size": 3325,
+          "sha256": "d29cc89bafe21c719788d6b3602e4e23b94e76d63260db1cb911899a089d063b",
+          "sha1": "47173052f793a9ef877b0c534219be2cd8e7f106",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/artifactural/3.0.21/artifactural-3.0.21.jar",
+          "size": 63223,
+          "sha256": "e0948101562515212e4f7bd0c7d0789f240e6a01372ff432817e38f48cb34a50",
+          "sha1": "399dd7a3aa46a985aedfa6d62b8954c4a57a9bd6",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/artifactural/3.0.21/artifactural-3.0.21.module",
+          "size": 3208,
+          "sha256": "f1e688481910b9f0f2c42d3519b447128df157d0e022075d6752d3ff3a4f62c8",
+          "sha1": "1ce9b1777f20613622620056bdc6e09bd17edf86",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/artifactural/3.0.21/artifactural-3.0.21.pom",
+          "size": 2057,
+          "sha256": "afa2da678864330a0e79f94ad50755797d60e19129c657844661c55c6bf3899e",
+          "sha1": "3b1a7c925c7087d319f2baabfde6475ad1ca4d03",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/binarypatcher/1.1.1/binarypatcher-1.1.1-fatjar.jar",
+          "size": 3814811,
+          "sha256": "0b035c849666cdd839b2c44deebf488736bdb19c1d588e8adf0bc9e15a5541cd",
+          "sha1": "708ba55c4af2b0d61e1b50763346b152dad1d12f",
+          "source": "forge",
+          "kind": "artifact",
+          "provenance": "Actual MCP function / userdev binary patcher / native plugin remapper from the verified original toolchain; official SHA1"
+        },
+        {
+          "path": "net/minecraftforge/coremods/5.1.6/coremods-5.1.6.jar",
+          "size": 24124,
+          "sha256": "c6359febe1146dea046d957c2de1559686a4a110efe115e04593e5d4b9ee70cb",
+          "sha1": "062fab3c3d59d37f8e15af311cb638c6f6123423",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/coremods/5.1.6/coremods-5.1.6.module",
+          "size": 3971,
+          "sha256": "3f341fd73007f69211b226bbbc36d3de3a1ca44795c6c1799ae3c132e5a7a817",
+          "sha1": "2f52a9cb0a98ab8ec56a5bfe72026f542f9ba19c",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/coremods/5.1.6/coremods-5.1.6.pom",
+          "size": 2576,
+          "sha256": "d2b4fcd512f7055dccac553a9d8703b4829b77cac4b725db2fcd020131a36dfc",
+          "sha1": "1625f5de8de40a108e414648eba3cb886b531a3c",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/eventbus/6.0.5/eventbus-6.0.5.jar",
+          "size": 53985,
+          "sha256": "ae8bd4ea6b32509ace6dba904698b52e13d222625488c8291a05ab870e66c1dd",
+          "sha1": "699143dd438431d06b57416944f7cedbe52e1475",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/eventbus/6.0.5/eventbus-6.0.5.module",
+          "size": 3979,
+          "sha256": "214ce9db12a9cd815ec6569b2e6db61deff1b24f2fd98cab331c7e7fbb4df029",
+          "sha1": "d473ee20a616f66a887926f21c634a99cf5430c0",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/eventbus/6.0.5/eventbus-6.0.5.pom",
+          "size": 2894,
+          "sha256": "3491c906993c24288888e33637ea6b49ae7951da94dd3e41e04447159c686956",
+          "sha1": "2cdd4f9634cb0f0cb61aa198f7a8624c83e19b8f",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/fmlcore/1.20.1-47.3.0/fmlcore-1.20.1-47.3.0.jar",
+          "size": 118685,
+          "sha256": "6776a2a606d1d0633f9d14b66b2a9b7b8bb417e3c4d338925d15f997f6dbceb9",
+          "sha1": "3b6be96aba3e323f3c918e8ef6a96312d82d76ad",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/fmlcore/1.20.1-47.3.0/fmlcore-1.20.1-47.3.0.module",
+          "size": 2631,
+          "sha256": "e373825c0069b244d3f39229ba6859cc7bf5f5d42d1f8b4e9edf77d7fddb3c2b",
+          "sha1": "da3bb03dbaf5cb904d96cb81dc780c5a525cf649",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/fmlcore/1.20.1-47.3.0/fmlcore-1.20.1-47.3.0.pom",
+          "size": 2135,
+          "sha256": "bffb9fea112d866da12de8bd8a1a52a775a4a3c686d008c205258aaeaf0242ba",
+          "sha1": "09a5f4c0ecfcca1d41a3205fab83f31ca2adefd3",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/fmlearlydisplay/1.20.1-47.3.0/fmlearlydisplay-1.20.1-47.3.0.jar",
+          "size": 170830,
+          "sha256": "4ab57d59784f64c698bf5ab24f28f8650d97eeb8c5e907a4feed291278dea4d1",
+          "sha1": "91e33682894f35862e9ce29d633e3258120952f0",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/fmlearlydisplay/1.20.1-47.3.0/fmlearlydisplay-1.20.1-47.3.0.module",
+          "size": 4234,
+          "sha256": "e778682b40a72c4f56349e4f0aa3ba00b46b633f3621499b7a94d0a6ae8a751c",
+          "sha1": "8914d95c7f29059f3a6d07d50566d93a390e39d0",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/fmlearlydisplay/1.20.1-47.3.0/fmlearlydisplay-1.20.1-47.3.0.pom",
+          "size": 3201,
+          "sha256": "186ab471d08cde14fe1dd920d57f36fc5085e7c77efd61555124b8e849945f04",
+          "sha1": "3306cbac073f166b4996769c8dc03d9ce4285a8a",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/fmlloader/1.20.1-47.3.0/fmlloader-1.20.1-47.3.0.jar",
+          "size": 264538,
+          "sha256": "573d132b4471529f934024f6c6fbbca6a6869257af3587a205e70d73bd08854a",
+          "sha1": "547850469c8a336b4c60cb8619f6cd421e9e5f55",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/fmlloader/1.20.1-47.3.0/fmlloader-1.20.1-47.3.0.module",
+          "size": 9081,
+          "sha256": "40a5a9a0f8fa15fec69b680a232e23e442c5805814216d3c77d1589225e1a074",
+          "sha1": "0c8e32b5917e141ec06a519e3a654dd8aa25bd68",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/fmlloader/1.20.1-47.3.0/fmlloader-1.20.1-47.3.0.pom",
+          "size": 5777,
+          "sha256": "286560c8fffd28f368a34f38a1976736d9a298d1f255f7b89494871d14ada5bc",
+          "sha1": "159f1bd66d902886462a04cd79619e9c0ddfea90",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/forgeflower/2.0.629.0/forgeflower-2.0.629.0.jar",
+          "size": 865450,
+          "sha256": "88ab184ff019c39778c6d5574112d4e13768eea21e1b927b6a3e5066b03f73ad",
+          "sha1": "e32f2001a30ecbc32ad18a0971f896c96c97d44c",
+          "source": "forge",
+          "kind": "artifact",
+          "provenance": "Actual MCP function / userdev binary patcher / native plugin remapper from the verified original toolchain; official SHA1"
+        },
+        {
+          "path": "net/minecraftforge/forgespi/7.0.1/forgespi-7.0.1.jar",
+          "size": 29831,
+          "sha256": "2298eaba25d066afd9b329de7f75e7bf78ef47f3045e6ecb0e40428d875e4b84",
+          "sha1": "3b4972a0cdb135853dba219be61a79b22cff1309",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/forgespi/7.0.1/forgespi-7.0.1.module",
+          "size": 4078,
+          "sha256": "15f4998f052da8369df6ccd0b25f3f34b180380d50cdc1b12ec618f31cfeed12",
+          "sha1": "620727565eb972e46d9d2fbee9e9fbd6f2b1e4fa",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/forgespi/7.0.1/forgespi-7.0.1.pom",
+          "size": 3254,
+          "sha256": "cf565f5c21ecb09b8e155007d63825b3a93859733a9c1821c57f17b09171f4d3",
+          "sha1": "7588efe85f7cef0d5e4312a9a6b2497fb6d25f1a",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/gradle/ForgeGradle/6.0.54/ForgeGradle-6.0.54.jar",
+          "size": 508115,
+          "sha256": "1d54a97a225ed5180300e8070a1c818597d98ec45a11fedecb425254b7982da2",
+          "sha1": "abfc5f1f905524349236e01ee686f7359a5dbd4e",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/gradle/ForgeGradle/6.0.54/ForgeGradle-6.0.54.module",
+          "size": 5157,
+          "sha256": "242af69f678fba778bd34d7af577bf6b48dc6cc766d4ad52e9ebcb00c505f999",
+          "sha1": "d5d70fd4124026352a9e2f477524aace22dce21e",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/gradle/ForgeGradle/6.0.54/ForgeGradle-6.0.54.pom",
+          "size": 4104,
+          "sha256": "4bba725a86422bef59342db927cd5ab53baea7ffab9d74d23b6cdd1cb462d4c1",
+          "sha1": "34745dac8dbad10fb88e59472fd1f7709a607e1a",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/gradle/net.minecraftforge.gradle.gradle.plugin/6.0.54/net.minecraftforge.gradle.gradle.plugin-6.0.54.pom",
+          "size": 758,
+          "sha256": "491dfd88dc9d4150775c9eb7f9aa8fb803b86503c3f064e0a0c70685c1af9f19",
+          "sha1": "577d8eb400fa749b4a6d95e1de0e3fd6627b3894",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/installertools/1.2.0/installertools-1.2.0-fatjar.jar",
+          "size": 3248290,
+          "sha256": "13239d3ab1c884a1441e1ca723f242faa6f1300fb8abdfa9a8b067b722cd8225",
+          "sha1": "b13299e9ac169c942e3ef3c57de0891ac781b2e9",
+          "source": "forge",
+          "kind": "artifact",
+          "provenance": "Actual MCP function / userdev binary patcher / native plugin remapper from the verified original toolchain; official SHA1"
+        },
+        {
+          "path": "net/minecraftforge/installertools/1.3.2/installertools-1.3.2-fatjar.jar",
+          "size": 5716684,
+          "sha256": "b9caa6293aa4b291efca656e256dc278285278952ed6eb79bf8804b866622765",
+          "sha1": "216361298c683887c4cf0cc62988b5c3fba713fb",
+          "source": "forge",
+          "kind": "artifact",
+          "provenance": "Actual MCP function / userdev binary patcher / native plugin remapper from the verified original toolchain; official SHA1"
+        },
+        {
+          "path": "net/minecraftforge/javafmllanguage/1.20.1-47.3.0/javafmllanguage-1.20.1-47.3.0.jar",
+          "size": 16516,
+          "sha256": "61d2438d548b17a8049f20f2857032c5fca846f4e96c98b1aafcb2479471f1b4",
+          "sha1": "d7ebc62120f202109e300e084ca1a31a7b946a62",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/javafmllanguage/1.20.1-47.3.0/javafmllanguage-1.20.1-47.3.0.module",
+          "size": 2327,
+          "sha256": "0b950e583f7ba0fc2ec7e7151f582b4cee999636d8dd93b86d64ffccf624c772",
+          "sha1": "2727cfc569833fa2733ec881071e0554ff512653",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/javafmllanguage/1.20.1-47.3.0/javafmllanguage-1.20.1-47.3.0.pom",
+          "size": 1984,
+          "sha256": "0aa01ce3554ec7c91ec3c85237949abac70a4360d914142568d205e7a058cff7",
+          "sha1": "c79eb9c261e4a5b91a4700ca8b99c5c398b73d58",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/lowcodelanguage/1.20.1-47.3.0/lowcodelanguage-1.20.1-47.3.0.jar",
+          "size": 7398,
+          "sha256": "adc594eac8c7b4983f008f39bd5460b51ef96849714db79d09e94d2be24319b9",
+          "sha1": "1bf3e845ea0ce750096da8c71c8364b188ab74d4",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/lowcodelanguage/1.20.1-47.3.0/lowcodelanguage-1.20.1-47.3.0.module",
+          "size": 3137,
+          "sha256": "acd59b96f2c808d2968b2e9d08628eb5ed6d191cade280c1ce9e92fff944bdad",
+          "sha1": "0792a622f86f86201d31e2db3c682efa3b64fb4a",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/lowcodelanguage/1.20.1-47.3.0/lowcodelanguage-1.20.1-47.3.0.pom",
+          "size": 1984,
+          "sha256": "2689b8d7f822c2a638ba06690e81516613fddd0f4b43ab7cbae8d83a572c91ac",
+          "sha1": "565e21b47169697e265828cd26a489e3b3a8949f",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/mclanguage/1.20.1-47.3.0/mclanguage-1.20.1-47.3.0.jar",
+          "size": 4998,
+          "sha256": "630e38190066a7f6b42e94809cb9395ddb807bf222103f8fb6af61f7259afd20",
+          "sha1": "6093682e943ddccbabf70539319d7f2fe64db2e7",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/mclanguage/1.20.1-47.3.0/mclanguage-1.20.1-47.3.0.module",
+          "size": 2300,
+          "sha256": "fba94e4e6bdfb45ac052d2dc44fc9588785948e8f002d39a91ec0fec4c49a52b",
+          "sha1": "97a8679669db3d9c58132885c9fa151912394185",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/mclanguage/1.20.1-47.3.0/mclanguage-1.20.1-47.3.0.pom",
+          "size": 1974,
+          "sha256": "406014406d1d960384746df42f566936f49f5a245d57c35cf3b9dfe0101b81ee",
+          "sha1": "c250e2bc982873d8bdc172694272d7020e2848ae",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/mergetool/1.1.7/mergetool-1.1.7-api.jar",
+          "size": 2624,
+          "sha256": "b4b513223d1c3cd2be95f3abe7721c63f7eded5206a134e52845b0868608e358",
+          "sha1": "aa7c6d9d187d585a8a215c288d65b0038be80b2a",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/mergetool/1.1.7/mergetool-1.1.7-fatjar.jar",
+          "size": 467912,
+          "sha256": "2fbb74386cc9f9f4e816d2b5167ed9274c0864eae532d658e34587b2a47857e8",
+          "sha1": "3d41564f78f123d64573cae7948014baf3aaba3f",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/mergetool/1.1.7/mergetool-1.1.7.jar",
+          "size": 28066,
+          "sha256": "d80c6163da3c1b57da5cb6489b5d1b59aa5adac0f23cb6ef72026a6c18493449",
+          "sha1": "fe2225c1a7834ee20d5a1e2630bcca798367d962",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/mergetool/1.1.7/mergetool-1.1.7.module",
+          "size": 4268,
+          "sha256": "3baa6fc1adf9363b9636b34cf5c1df3131309f238022f83ec87d9bab627a0a4f",
+          "sha1": "cc055f3567721ee014bffdc57f5abdd9252716b5",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/mergetool/1.1.7/mergetool-1.1.7.pom",
+          "size": 2516,
+          "sha256": "a92c8ccd56db126c115e1b8485557983504e883b1abb244620c2383ef74f8c47",
+          "sha1": "d92415ae3087d83eb9c1fe190e765d781e76d8da",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/renamer/2.0.4/renamer-2.0.4-all.jar",
+          "size": 453943,
+          "sha256": "86a5c5d35b87e19c3ea99ffdc6d8e12b2bca3067a646a40a9fd91b6dc0d9376c",
+          "sha1": "c33018f7422e54cf42f86e25118389db50a29242",
+          "source": "forge",
+          "kind": "artifact",
+          "provenance": "Actual MCP function / userdev binary patcher / native plugin remapper from the verified original toolchain; official SHA1"
+        },
+        {
+          "path": "net/minecraftforge/srgutils/0.4.15/srgutils-0.4.15.jar",
+          "size": 69393,
+          "sha256": "f6bdebb7fae108329acddfc812f237c7f6328a98e3f282a105edfc161d0215e3",
+          "sha1": "ca408b131759478f164e010fae0d73997e125fb5",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/srgutils/0.4.15/srgutils-0.4.15.module",
+          "size": 2672,
+          "sha256": "c118768ef5b59d9baea1474019b2e850e4bfb8e9ec0f82bc6076da4ef3eb8155",
+          "sha1": "dfc400eb7c1952a779f16891884128002bc81078",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/srgutils/0.4.15/srgutils-0.4.15.pom",
+          "size": 1596,
+          "sha256": "4dda744ec3824aa5d9259e5373cf0925f9556f2540afbce1c9c4aa64267613ab",
+          "sha1": "ef9c92aef306b4152fdb85315992787e1da9f63c",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/srgutils/0.6.2/srgutils-0.6.2.jar",
+          "size": 74235,
+          "sha256": "f10b366cdc4df20de8a50511f49fded5ea0fe8f7a476ff984a12f65a1602533e",
+          "sha1": "e8e7d58835222461405514ab69fd6b29726e950d",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/srgutils/0.6.2/srgutils-0.6.2.module",
+          "size": 2666,
+          "sha256": "b49160e530e17ec94f7d1fa36a7a4b0a062e20aea97e2426f3a1d7820b740982",
+          "sha1": "ff655f65003d8949297f9c13e8bf3fe81bb8ed10",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/srgutils/0.6.2/srgutils-0.6.2.pom",
+          "size": 1898,
+          "sha256": "555bbf1341a92c1679c3118d7d5be3cbdfdaa4eb590735ccffff7b9e4194e068",
+          "sha1": "ceb529f93ae0cf645bc6df2fe96a4e89558a8fc4",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/unsafe/0.2.0/unsafe-0.2.0.jar",
+          "size": 2834,
+          "sha256": "946937e182ab3b518b5b88264f367e1f35ac12bc83abed220490c60c717be239",
+          "sha1": "54d7a0a5e8fdb71b973025caa46f341ae5904f39",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/unsafe/0.2.0/unsafe-0.2.0.pom",
+          "size": 1506,
+          "sha256": "c4b8ce2d2649dc0bfe03f581a0611b72db98ee7b62edaa08fd8439e1d22ed065",
+          "sha1": "c272e6eeb8b573b74ea3905b3c12850e657c7c39",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar",
+          "size": 78146,
+          "sha256": "df26cc58f235f477db07f753ba5a3ab243ebe5789d9f89ecf68dd62ea9a66c28",
+          "sha1": "4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.pom",
+          "size": 13968,
+          "sha256": "6a67763b76afcd9c80b95e5c5e24782d18cc1b0e3d9b454ad3f8754c76b76815",
+          "sha1": "c761a09cd9a4695b242c1fc35322d5b1659df7ed",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/apache/commons/commons-compress/1.21/commons-compress-1.21.jar",
+          "size": 1018316,
+          "sha256": "6aecfd5459728a595601cfa07258d131972ffc39b492eb48bdd596577a2f244a",
+          "sha1": "4ec95b60d4e86b5c95a0e919cb172a0af98011ef",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/apache/commons/commons-compress/1.21/commons-compress-1.21.pom",
+          "size": 19684,
+          "sha256": "675bb023c9beedde3232949979b9742a5fea946280a55a1b462d4ca7801088cd",
+          "sha1": "f9f4f26a1ea08778cc818c1555587741605bb4da",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar",
+          "size": 587402,
+          "sha256": "d919d904486c037f8d193412da0c92e22a9fa24230b9d67a57855c5c31c7e94e",
+          "sha1": "c6842c86792ff03b9f1d1fe2aab8dc23aa6c6f0e",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.pom",
+          "size": 30660,
+          "sha256": "82d31f1dcc4583effd744e979165b16da64bf86bca623fc5d1b03ed94f45c85a",
+          "sha1": "302d01a9279f7a400b1e767be60f12c02a5cf513",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar",
+          "size": 780321,
+          "sha256": "6fe9026a566c6a5001608cf3fc32196641f6c1e5e1986d1037ccdbd5f31ef743",
+          "sha1": "e5f6cae5ca7ecaac1ec2827a9e2d65ae2869cada",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.pom",
+          "size": 6609,
+          "sha256": "78eb9ada74929fcd63d07adc4f49236841a45cc29d5f817bf45801f513fd7e6c",
+          "sha1": "e5b134e5cd3e28dc431ca5397e9b53d28d1cfa74",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/apache/httpcomponents/httpcore/4.4.15/httpcore-4.4.15.jar",
+          "size": 328324,
+          "sha256": "3cbaed088c499a10f96dde58f39dc0e7985171abd88138ca1655a872011bb142",
+          "sha1": "7f2e0c573eaa7a74bac2e89b359e1f73d92a0a1d",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/apache/httpcomponents/httpcore/4.4.15/httpcore-4.4.15.pom",
+          "size": 4967,
+          "sha256": "29acfeaa8a88bb620fc34371a30b3d40328dc5a79cc74902cf446c0943c1be6b",
+          "sha1": "fcd592279d3c26678aad344894e20f9a01102a16",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/apache/logging/log4j/log4j-api/2.19.0/log4j-api-2.19.0.jar",
+          "size": 317566,
+          "sha256": "5ccb24ad9f92e768d0bc456d3061a737951262df803e004d2cad096b75a88d60",
+          "sha1": "ea1b37f38c327596b216542bc636cfdc0b8036fa",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/apache/logging/log4j/log4j-api/2.19.0/log4j-api-2.19.0.pom",
+          "size": 15548,
+          "sha256": "0ca92243632eac7c64445f263be50304b75a7abbfb7885cd6c81f5711274d4a5",
+          "sha1": "4d675aa38d070fd53e45dcea720caaf86f8cb94a",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/apache/logging/log4j/log4j-core/2.19.0/log4j-core-2.19.0.jar",
+          "size": 1864386,
+          "sha256": "b4a1796fab7bfc36df015c1b4052459147997e8d215a7199d71d05f9e747e4f4",
+          "sha1": "3b6eeb4de4c49c0fe38a4ee27188ff5fee44d0bb",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/apache/logging/log4j/log4j-core/2.19.0/log4j-core-2.19.0.pom",
+          "size": 23778,
+          "sha256": "735afcfb6136182aa2767eb6459761afd32b825791d4e0895ea1a94b2adb9b39",
+          "sha1": "78d254f21c65cb5b31a5d13b81af65c1303e0107",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/apache/logging/log4j/log4j-slf4j2-impl/2.19.0/log4j-slf4j2-impl-2.19.0.jar",
+          "size": 27721,
+          "sha256": "825605eacb2d5605b105c53d4108c18125e0f82f62960d0be583278b9c524f3c",
+          "sha1": "5c04bfdd63ce9dceb2e284b81e96b6a70010ee10",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/apache/logging/log4j/log4j-slf4j2-impl/2.19.0/log4j-slf4j2-impl-2.19.0.pom",
+          "size": 9610,
+          "sha256": "a39570252163a7fc218291a56f61812e89f7bcfb5cab1497fa89c28f42ec28f9",
+          "sha1": "41be19557672b247a2a7bee761160ef962cc9de5",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/joml/joml/1.10.5/joml-1.10.5.jar",
+          "size": 712082,
+          "sha256": "cac9f22f83a7aa33eebda73c16ff5261e3cb4911b6bafcf4c79ea486099d0c9a",
+          "sha1": "22566d58af70ad3d72308bab63b8339906deb649",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/joml/joml/1.10.5/joml-1.10.5.pom",
+          "size": 29359,
+          "sha256": "4dca8c1e135445b1f24079afb69e7478b999235400076a66b77c0439ccbeca06",
+          "sha1": "be601d298295c5f496fe8ea3573ccd2588d308b9",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1-natives-linux.jar",
+          "size": 119817,
+          "sha256": "65ed04bff7d07fec9b7fde7c3b11c405286c8d66e4eb4f4c9b792e267ece5b06",
+          "sha1": "81716978214ecbda15050ca394b06ef61501a49e",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1-natives-macos-arm64.jar",
+          "size": 129077,
+          "sha256": "9c795578748d58f42d5d472ed80d2e96993bd4fb1ffc0058ceda2c631ef3989a",
+          "sha1": "cac0d3f712a3da7641fa174735a5f315de7ffe0a",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1-natives-macos.jar",
+          "size": 131655,
+          "sha256": "1b6cff9e648a722ee0cc14669612052aa5ba809469fa8b3fb21f24c3abe70de9",
+          "sha1": "9ec4ce1fc8c85fdef03ef4ff2aace6f5775fb280",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1-natives-windows-arm64.jar",
+          "size": 123808,
+          "sha256": "1c8209a714eb3309d711786f01a068c8a2307bba947306530f47b86d47ef378d",
+          "sha1": "beda65ee503443e60aa196d58ed31f8d001dc22a",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1-natives-windows-x86.jar",
+          "size": 139251,
+          "sha256": "a58020066e1e3d53ffc4c7fb4a158c0cb3ffb4f33aaeb3e54d2552732194c412",
+          "sha1": "b997e3391d6ce8f05487e7335d95c606043884a1",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1-natives-windows.jar",
+          "size": 145512,
+          "sha256": "9e744ecb84029d7acedae876e2557659184a29afee55e453f4ab2567349bf849",
+          "sha1": "ed892f945cf7e79c8756796f32d00fa4ceaf573b",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1.jar",
+          "size": 128801,
+          "sha256": "08bbc34eb752f863e37f83ab1c7b0c22f7cb26d0f8fb0a4a4a8c6028ac45b385",
+          "sha1": "cbac1b8d30cb4795149c1ef540f912671a8616d0",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1.pom",
+          "size": 1514,
+          "sha256": "4ca42b43c8aa0e87485960747740b9945aaa1fdf7e4134e6fa24e8f9df1c1760",
+          "sha1": "d4b8f8af2d6c3d2ccc1adb18b1efec6e65281b01",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-jemalloc/3.3.1/lwjgl-jemalloc-3.3.1-natives-linux.jar",
+          "size": 166524,
+          "sha256": "9b79af5c7fd0d94906ee1d2a53a3420a27507d66224b4ff46b9f6772645ded34",
+          "sha1": "33dbb017b6ed6b25f993ad9d56741a49e7937718",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-jemalloc/3.3.1/lwjgl-jemalloc-3.3.1-natives-macos-arm64.jar",
+          "size": 103475,
+          "sha256": "e74d0e13ac02f4102c20c17f0d416608ad85343495ecae30029df6568bac2d27",
+          "sha1": "e577b87d8ad2ade361aaea2fcf226c660b15dee8",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-jemalloc/3.3.1/lwjgl-jemalloc-3.3.1-natives-macos.jar",
+          "size": 117480,
+          "sha256": "07aab03094058e38a9876ba9339e08a2240394ef888b7e7fcfd4762358f6d968",
+          "sha1": "56424dc8db3cfb8e7b594aa6d59a4f4387b7f544",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-jemalloc/3.3.1/lwjgl-jemalloc-3.3.1-natives-windows-arm64.jar",
+          "size": 114250,
+          "sha256": "c186df9b20a4dfa5cf853215ef519399f55ce374f682fc2c35d26249a2c7a363",
+          "sha1": "cae85c4edb219c88b6a0c26a87955ad98dc9519d",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-jemalloc/3.3.1/lwjgl-jemalloc-3.3.1-natives-windows-x86.jar",
+          "size": 110405,
+          "sha256": "639bb2d75df3dd59ea7b0bf8b847e0af57074694d793920ba1c9537897b2c3d8",
+          "sha1": "fb476c8ec110e1c137ad3ce8a7f7bfe6b11c6324",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-jemalloc/3.3.1/lwjgl-jemalloc-3.3.1-natives-windows.jar",
+          "size": 135585,
+          "sha256": "225f37df5500614675be9acb6278cb6c9c80a349264798b2cfc7ec434f1ed472",
+          "sha1": "948a89b76a16aa324b046ae9308891216ffce5f9",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-jemalloc/3.3.1/lwjgl-jemalloc-3.3.1.jar",
+          "size": 36601,
+          "sha256": "ee49fc0a8d9456452e54cd6f777823eda666e2c63fc14d65b2fd2cc2cfed5dbe",
+          "sha1": "a817bcf213db49f710603677457567c37d53e103",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-jemalloc/3.3.1/lwjgl-jemalloc-3.3.1.pom",
+          "size": 1452,
+          "sha256": "f99486115555f113da1ce3acd5fecbc9693b5fda353ff7ab6bd2e3d7ffddb27e",
+          "sha1": "f8fcf5b5ba1dcdea8957748dafef6a8d7cb76e70",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-openal/3.3.1/lwjgl-openal-3.3.1-natives-linux.jar",
+          "size": 476825,
+          "sha256": "0b7381f51edc610cb607245dc34a762d2b21b7447814044068a1a6003bb87838",
+          "sha1": "f906b6439f6daa66001182ea7727e3467a93681b",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-openal/3.3.1/lwjgl-openal-3.3.1-natives-macos-arm64.jar",
+          "size": 346125,
+          "sha256": "c22ecbcef8fee4aeeaf981032df3e2cbc30a911a90252edac1f149797d587575",
+          "sha1": "23d55e7490b57495320f6c9e1936d78fd72c4ef8",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-openal/3.3.1/lwjgl-openal-3.3.1-natives-macos.jar",
+          "size": 397196,
+          "sha256": "5184ca24b8dfe97255b6cb558c529bd6a388981bbe55e213718e3fd2bd9e86e4",
+          "sha1": "3a57b8911835fb58b5e558d0ca0d28157e263d45",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-openal/3.3.1/lwjgl-openal-3.3.1-natives-windows-arm64.jar",
+          "size": 505234,
+          "sha256": "a62cf181751a439e9b9c4a346920b64cf96a567a9ee21e566764bcac20f0750c",
+          "sha1": "40d65f1a7368a2aa47336f9cb69f5a190cf9975a",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-openal/3.3.1/lwjgl-openal-3.3.1-natives-windows-x86.jar",
+          "size": 520313,
+          "sha256": "7d5b5b6fad5efbb2e8c24f347600c7cbc6efdd1361fd37b0b5a13319231e851e",
+          "sha1": "888349f7b1be6fbae58bf8edfb9ef12def04c4e3",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-openal/3.3.1/lwjgl-openal-3.3.1-natives-windows.jar",
+          "size": 576872,
+          "sha256": "5f7e666aa24ca8b3fb758e72c03ffb9d809b30489c6a7b47ead67c6977ff654e",
+          "sha1": "30a474d0e57193d7bc128849a3ab66bc9316fdb1",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-openal/3.3.1/lwjgl-openal-3.3.1.jar",
+          "size": 88237,
+          "sha256": "7325ee1b91a8a10c0626c69b557a88f2df6ac1bdca0e52e2a92d324249f2cad0",
+          "sha1": "2623a6b8ae1dfcd880738656a9f0243d2e6840bd",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-openal/3.3.1/lwjgl-openal-3.3.1.pom",
+          "size": 1453,
+          "sha256": "f99ce8c1cb6a8725d26ddcb3345c403cdbbcc7ca8ee96608bbf3c2c4fd966a21",
+          "sha1": "443702a46464828daefed79116eed22714f1dd0e",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1-natives-linux.jar",
+          "size": 79125,
+          "sha256": "bcfcd9f8dfd229488ad9ec353d48c7b02de5ca21badd4092f1902239a1ed0690",
+          "sha1": "ab9ab6fde3743e3550fa5d46d785ecb45b047d99",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1-natives-macos-arm64.jar",
+          "size": 41665,
+          "sha256": "dbd110044eae8adbca8e3c7a730529a351559e74cea887bb3cd6ef0dc016f295",
+          "sha1": "eafe34b871d966292e8db0f1f3d6b8b110d4e91d",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1-natives-macos.jar",
+          "size": 40709,
+          "sha256": "711f29972888509262a957f1b3138bfa9b505519d11df6e5763d1c9a3f8b3c5d",
+          "sha1": "a0d12697ea019a7362eff26475b0531340e876a6",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1-natives-windows-arm64.jar",
+          "size": 82445,
+          "sha256": "ce0463d1557baf3a7c19fc1a7b4b633c5d4d6df30252a35aaa50294dde063562",
+          "sha1": "527d78f1e9056aff3ed02ce93019c73c5e8f1721",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1-natives-windows-x86.jar",
+          "size": 87463,
+          "sha256": "683d8ad3d0d0977a6ea18b88a4cbe7e8fd4f06c1ab21babedab88309740bcc60",
+          "sha1": "deef3eb9b178ff2ff3ce893cc72ae741c3a17974",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1-natives-windows.jar",
+          "size": 100205,
+          "sha256": "851b9b593cac21e3af51dd4c303e8df3fe6a344a3f81d6b9bcc186e7e540bfda",
+          "sha1": "c1807e9bd571402787d7e37e3029776ae2513bb8",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1.jar",
+          "size": 921563,
+          "sha256": "e436d2144f3a36fff772fd64233316809b795f390defd4d55660fc686e7c2834",
+          "sha1": "831a5533a21a5f4f81bbc51bb13e9899319b5411",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1.pom",
+          "size": 1474,
+          "sha256": "2cbf57c67a8d0466ad808e1a27fe3dd3c110e8ac02dc8ab2bac84a8519775541",
+          "sha1": "e15842cf7e02ff14444dac1907eb4dd85330e74a",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-stb/3.3.1/lwjgl-stb-3.3.1-natives-linux.jar",
+          "size": 227237,
+          "sha256": "f81b998e8c5d623d571e2fcd46fcb87b7d30ed25df77de63aec8cfedb34c4a70",
+          "sha1": "3ee7aec8686e52867677110415566a5342a80230",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-stb/3.3.1/lwjgl-stb-3.3.1-natives-macos-arm64.jar",
+          "size": 178408,
+          "sha256": "0d7a0ff2db68f3abe4169167e2f489dff77bda282f42f86e41e944be7c436dd8",
+          "sha1": "fcf073ed911752abdca5f0b00a53cfdf17ff8e8b",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-stb/3.3.1/lwjgl-stb-3.3.1-natives-macos.jar",
+          "size": 203582,
+          "sha256": "a178d66030399c698978dfe4a9500b7557a9daf4c061e83c8870337e9b0bd3e7",
+          "sha1": "def8879b8d38a47a4cc1d48b1f9a7b772e51258e",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-stb/3.3.1/lwjgl-stb-3.3.1-natives-windows-arm64.jar",
+          "size": 216848,
+          "sha256": "a7f7d7cda44d627659e80c3cf4868b531d9d6ab81e9dfdd5edca6381a0d1f618",
+          "sha1": "fde63cdd2605c00636721a6c8b961e41d1f6b247",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-stb/3.3.1/lwjgl-stb-3.3.1-natives-windows-x86.jar",
+          "size": 225147,
+          "sha256": "bf73e3b51bb430e588bd158e96cca298e98ca12f29dc5cf1445c1f0c5c39ba1b",
+          "sha1": "a8d41f419eecb430b7c91ea2ce2c5c451cae2091",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-stb/3.3.1/lwjgl-stb-3.3.1-natives-windows.jar",
+          "size": 256301,
+          "sha256": "fd6ff7a26e8645af79a0d21ca73e8dc9e473f3402d1333e544a81d21ca5077e7",
+          "sha1": "86315914ac119efdb02dc9e8e978ade84f1702af",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-stb/3.3.1/lwjgl-stb-3.3.1.jar",
+          "size": 112380,
+          "sha256": "64e5ccce2fc7cbcf0c834a5be8642d9e2498ce3fe31c14ff1df741878a3f8121",
+          "sha1": "b119297cf8ed01f247abe8685857f8e7fcf5980f",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-stb/3.3.1/lwjgl-stb-3.3.1.pom",
+          "size": 1410,
+          "sha256": "74a82c6cfbea84d231024d9fd8580ed95ba63c201a7d47aab263ba8687c30959",
+          "sha1": "224694ed14b2bd30984af779dc9b1380760ec6e0",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-tinyfd/3.3.1/lwjgl-tinyfd-3.3.1-natives-linux.jar",
+          "size": 45389,
+          "sha256": "7bd70b28233f46219da1989ac3e9f6eef72ebf211ce3752ff1e645cea418a4cf",
+          "sha1": "a35110b9471bea8cde826ab297550ee8c22f5035",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-tinyfd/3.3.1/lwjgl-tinyfd-3.3.1-natives-macos-arm64.jar",
+          "size": 41380,
+          "sha256": "118d5589765d6686d4783719c2de8ca665a2497d8b9dc28ad34fd10ed5343faa",
+          "sha1": "972ecc17bad3571e81162153077b4d47b7b9eaa9",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-tinyfd/3.3.1/lwjgl-tinyfd-3.3.1-natives-macos.jar",
+          "size": 44821,
+          "sha256": "1f5c86a2b2c0495aa56a12a74c7c2fc2c9353cc38aa00cc13a324047641c324d",
+          "sha1": "78641a0fa5e9afa714adfdd152c357930c97a1ce",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-tinyfd/3.3.1/lwjgl-tinyfd-3.3.1-natives-windows-arm64.jar",
+          "size": 109139,
+          "sha256": "50e5d0345dcbe004972de853aa54650c77b3f0d0d2056dd5bae0f66528ebe78f",
+          "sha1": "83a5e780df610829ff3a737822b4f931cffecd91",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-tinyfd/3.3.1/lwjgl-tinyfd-3.3.1-natives-windows-x86.jar",
+          "size": 110042,
+          "sha256": "fb244153f2ff990716d263a859c2e170c7e5db2ea42993831083c79527212517",
+          "sha1": "842eedd876fae354abc308c98a263f6bbc9e8a4d",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-tinyfd/3.3.1/lwjgl-tinyfd-3.3.1-natives-windows.jar",
+          "size": 127930,
+          "sha256": "ecc7152109680597569d9b322045f29c1a7ddeec7182cf69189dae154138b9c8",
+          "sha1": "a5d830475ec0958d9fdba1559efa99aef211e6ff",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-tinyfd/3.3.1/lwjgl-tinyfd-3.3.1.jar",
+          "size": 6767,
+          "sha256": "488f51ed95f0fac48d1d87cb0e3bac08c012dcbf6ef3c1688685d708cdbccd56",
+          "sha1": "0ff1914111ef2e3e0110ef2dabc8d8cdaad82347",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl-tinyfd/3.3.1/lwjgl-tinyfd-3.3.1.pom",
+          "size": 1375,
+          "sha256": "efc46d562b5aeeb151cc99c1867e4a51e54bcf05acfb61303ad654878e4dcaaf",
+          "sha1": "72ff75dbdceafbb1ebfbec65b0e2f00f0c88b8cb",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1-natives-linux.jar",
+          "size": 110704,
+          "sha256": "22ef2afa31a1740a337ec9c6806c6b8d97e931a63e2c43270cbaf14fb3f6fc4e",
+          "sha1": "1de885aba434f934201b99f2f1afb142036ac189",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1-natives-macos-arm64.jar",
+          "size": 42693,
+          "sha256": "7197e89ab80a2a2183b4ee925ccb44e572f0cb757a92776adf8265269200a36a",
+          "sha1": "71d0d5e469c9c95351eb949064497e3391616ac9",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1-natives-macos.jar",
+          "size": 55706,
+          "sha256": "f48e610a981dca515b9bbe7345cc76e3450c13404b052d8ac357ef0af8e90abf",
+          "sha1": "fc6bb723dec2cd031557dccb2a95f0ab80acb9db",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1-natives-windows-arm64.jar",
+          "size": 130064,
+          "sha256": "ce3def195e9174f7df0039bbd555d83ae2a5e2358ee6fa02a27232f5d100f0de",
+          "sha1": "0f46cadcf95675908fd3a550d63d9d709cb68998",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1-natives-windows-x86.jar",
+          "size": 134695,
+          "sha256": "e90c1f9cf5701aeef2982ebf0905a2b991f4622b8a7f8250eaf0873b5a0a0223",
+          "sha1": "3b14f4beae9dd39791ec9e12190a9380cd8a3ce6",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1-natives-windows.jar",
+          "size": 159361,
+          "sha256": "093d13d62a6434bc656bf10a3b37e2530fd9af3b0bc20f8e9545be58659d1443",
+          "sha1": "0036c37f16ab611b3aa11f3bcf80b1d509b4ce6b",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1.jar",
+          "size": 724243,
+          "sha256": "cf83f90e32fb973ff5edfca4ef35f55ca51bb70a579b6a1f290744f552e8e484",
+          "sha1": "ae58664f88e18a9bb2c77b063833ca7aaec484cb",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1.pom",
+          "size": 1128,
+          "sha256": "c4c5c7afab8eb7825366a23086c3dfeddae8308c115c5d6217a826ec324b37e3",
+          "sha1": "8503376f2d2754a457b7997cc8bc6aec6c85314b",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/slf4j/slf4j-api/2.0.1/slf4j-api-2.0.1.jar",
+          "size": 61388,
+          "sha256": "b36b99b8d99ea7857554d9b25dfdbd1fb25378c926f7b9e0249983c99335b2c4",
+          "sha1": "f48d81adce2abf5ad3cfe463df517952749e03bc",
+          "source": "mojang",
+          "kind": "artifact",
+          "provenance": "Official Minecraft 1.20.1 version manifest exact SHA1/size 1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004"
+        },
+        {
+          "path": "org/slf4j/slf4j-api/2.0.1/slf4j-api-2.0.1.pom",
+          "size": 1611,
+          "sha256": "4bebfb6de98e9e670bb880343df7e59cf03e37c2b809cabbed2987e6efe588f5",
+          "sha1": "71a3f2b8f04aab29410a96eab341117021c4fbc5",
+          "source": "central",
+          "kind": "artifact",
+          "provenance": "Verified Gradle content-addressed metadata"
+        },
+        {
+          "path": "org/spongepowered/mixin/0.8.5/mixin-0.8.5-processor.jar",
+          "size": 3969240,
+          "sha256": "61fb74fc3f66315fae976d17192a532193ca613a5a04e0dc1b333f0fd4366226",
+          "sha1": "06d1c8bf4c28e697f472a83bd6add76ec4951734",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar",
+          "size": 1089277,
+          "sha256": "ca15a907e4d1f6b38cefed51d7df96a83347dcfb0bc8ced53111519e991d887d",
+          "sha1": "9d1c0c3a304ae6697ecd477218fa61b850bf57fc",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "org/spongepowered/mixin/0.8.5/mixin-0.8.5.pom",
+          "size": 1081,
+          "sha256": "e025d1d85fe18ba8a9bdbf347e2a7cf033d579e2c9046cccab7a8e0deabfb6da",
+          "sha1": "c38e9382ead1ce46bca4bb6b34d9912cbacc4dba",
+          "source": "forge",
+          "kind": "artifact"
+        }
+      ],
+      "minecraftLibrarySource": {
+        "officialVersionManifestURL": "https://piston-meta.mojang.com/v1/packages/1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004/1.20.1.json",
+        "sha1": "1b7bc59c96a8f0461b9adc15cbe7d3985b2d6004",
+        "artifacts": 88
+      },
+      "mcpConfigSource": {
+        "path": "de/oceanlabs/mcp/mcp_config/1.20.1-20230612.114412/mcp_config-1.20.1-20230612.114412.zip",
+        "sha1": "c7d29380ddb38becad7c0819b5b325e43bca23f0"
+      },
+      "userdevConfigSource": {
+        "path": "net/minecraftforge/forge/1.20.1-47.3.0/forge-1.20.1-47.3.0-userdev.jar",
+        "sha1": "73f9ae3c71922227ec2adccbc7cf49a2a250d5c2"
+      },
+      "coldMcpTools": [
+        "net.minecraftforge:ForgeAutoRenamingTool:1.0.2:all",
+        "net.minecraftforge:binarypatcher:1.1.1:fatjar",
+        "net.minecraftforge:forgeflower:2.0.629.0",
+        "net.minecraftforge:installertools:1.2.0:fatjar",
+        "net.minecraftforge:installertools:1.3.2:fatjar",
+        "net.minecraftforge:mergetool:1.1.7:fatjar",
+        "net.minecraftforge:renamer:2.0.4:all"
+      ]
+    }
+  }
+}
