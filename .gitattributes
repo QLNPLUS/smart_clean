@@ -1,0 +1,19 @@
+# Deterministic text in the new workspace; preserve the historical index as-is.
+families/** text=auto eol=lf
+platforms/**/src/** text=auto eol=lf
+platforms/**/tools/** text=auto eol=lf
+platforms/**/build.gradle text eol=lf
+platforms/**/settings.gradle text eol=lf
+platforms/**/gradle.properties text eol=lf
+platforms/**/gradlew -text
+platforms/**/gradlew.bat -text
+platforms/**/gradle/wrapper/gradle-wrapper.jar -text
+gradlew -text
+gradlew.bat -text
+gradle/wrapper/gradle-wrapper.jar -text
+build.gradle.kts text eol=lf
+settings.gradle.kts text eol=lf
+gradle.properties text eol=lf
+targets.json text eol=lf
+.github/workflows/** text eol=lf
+tools/ci_matrix.py text eol=lf

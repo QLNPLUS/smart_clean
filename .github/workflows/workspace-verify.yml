@@ -1,0 +1,65 @@
+name: Verify SmartClean workspace (no publishing)
+on:
+  pull_request:
+  workflow_dispatch:
+
+# This is an isolated build/verification workflow. No CF token, write
+# permission, release action, tag creation, or deployment is configured.
+permissions:
+  contents: read
+
+jobs:
+  matrix:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.targets.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: targets
+        run: python3 tools/ci_matrix.py >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: matrix
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.matrix.outputs.matrix) }}
+    name: ${{ matrix.node }} (${{ matrix.modVersion }})
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        id: jdk17
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-java@v4
+        id: jdk21
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: actions/setup-java@v4
+        id: jdk25
+        with:
+          distribution: temurin
+          java-version: '25'
+      - name: Build actual native node and local release dry-run
+        env:
+          JAVA17_HOME: ${{ steps.jdk17.outputs.path }}
+          JAVA21_HOME: ${{ steps.jdk21.outputs.path }}
+          JAVA25_HOME: ${{ steps.jdk25.outputs.path }}
+          JAVA_HOME: ${{ steps.jdk25.outputs.path }}
+          NODE: ${{ matrix.node }}
+        run: ./gradlew buildNode releaseDryRun "-Pnode=$NODE" --no-daemon --console=plain
+      - name: Keep verification artifact only
+        uses: actions/upload-artifact@v4
+        with:
+          name: verify-${{ matrix.node }}
+          path: |
+            platforms/${{ matrix.node }}/build/libs/${{ matrix.artifact }}
+            build/release-dry-run/${{ matrix.node }}.json
+          if-no-files-found: error
