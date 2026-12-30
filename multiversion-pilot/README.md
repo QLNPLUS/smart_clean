@@ -8,7 +8,7 @@ The experiment makes one editable shared source set of 12 classes, totaling 1,79
 
 ## Reproduce
 
-From here, with Python 3.9+, Git objects for both commits, and `JAVA17_HOME`, `JAVA21_HOME`, `JAVA25_HOME`:
+From here, with Python 3.9+, Git objects for both pinned commits (fetch the official Fabric version branches if your clone used `--single-branch`), and `JAVA17_HOME`, `JAVA21_HOME`, `JAVA25_HOME`:
 
 ```sh
 python -B -m unittest test_build
@@ -26,3 +26,18 @@ The strict source-equality guard intentionally rejects future behavior changes u
 First prove the other loader families on their **actual released branch versions**. The NeoForge 26.x variants include changes in rendering, commands and versioned mappings; the 1.19.2 Forge toolchain is older. Do not use Fabric's JDK or plugin profile for them. Extract only coherent identical/common logic, keep platform adapters in their own areas, and verify exact artifacts before changing source-of-truth. Use Minecraft **and loader** as the join key for optional Bubble and other Mod integrations. Do not advertise the remaining seven nodes as Stonecutter-migrated or change their version numbers.
 
 Only after reviewing a migration plan with the owner should the common source workspace replace the independent branch structure. No old branch is deleted or force-pushed.
+
+
+The read-only snapshot shows 12 byte-identical common Java files across Forge 1.19.2/1.20.1, eight across NeoForge 1.21.1/26.1.2, and six across NeoForge 26.1.2/26.2/26.3/26.4.1. Across all nine, only MessageUtil currently matches byte-for-byte; cross-family sharing should not precede the adapter design. The older 26.2, 26.3 and 26.4 branches are still SmartClean 1.0.12, so a preliminary notification-version audit is required before mixing them with 1.0.13.
+
+
+## Verification of this experiment
+
+Both ordinary production JARs were rebuilt from freshly archived commits with the Gradle build cache disabled. Both match **the entire frozen 1.0.13 archives byte-for-byte**, including every class, resource and manifest entry (1.20.1: 19 classes, 29 entries; 1.21.1: 21 classes, 31 entries). The SHA-256 values are:
+
+- 1.20.1 Fabric: `adbb32c742309ed34923f2a2442501166284936cc2e2059bd7323cb1f296355b`
+- 1.21.1 Fabric: `35aa5645eb8550ab3c1caf2939c107699efbc064e3391c1decc0038fabc73bba`
+
+Five real local dedicated-server and GPU-client sessions passed: each version with and without optional Bubble Anyway 1.8.0, plus 1.21.1 with its notification option disabled using its actual flat `notices.enabled=false` config key. Both use Fabric Loader 0.16.14 with the declared Fabric API. Tests collect a real two-item stack, verify the empty-collect branch, and let the actual server countdown and timed collection run. Recycle-bin totals rise from zero to two to four, confirming game state rather than just rendered message strings. Native status always remains in chat. Enabled business notices render in Bubble with no duplicate native presentation. Absent or disabled Bubble retains native command chat and timed ActionBar. Five 2560x1440 gameplay captures and the build/branch hash receipts were retained locally. These are targeted smoke scenarios, not tests of every cleanup, compression or paging permutation; the production artifacts are unchanged.
+
+All nine official branches and their local HEADs were independently rechecked; the pre-existing five modified build files and two untracked files remained byte-identical. This experiment is a source-consolidation proof, not an installed replacement of those branches.
