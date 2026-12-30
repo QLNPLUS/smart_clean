@@ -1,0 +1,7 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="CC-BY-4.0"
+[[mods]]
+modId="smartclean_notice_probe"
+version="1"
+displayName="SmartClean notice protocol verification fixture"

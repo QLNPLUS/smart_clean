@@ -1,6 +1,7 @@
 package dev.qln.smartclean.item;
 
 import dev.qln.smartclean.SmartClean;
+import dev.qln.smartclean.util.BusinessNotice;
 import dev.qln.smartclean.config.SCConfig;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
@@ -60,13 +61,13 @@ public final class SCItems {
         event.setCanceled(true);
         if (player.isShiftKeyDown()) {
             int cleared = SmartClean.SERVICE.purgeNow();
-            Component message = Component.literal("已清除回收站物品（" + cleared + " 格）");
+            Component message = BusinessNotice.mark(Component.literal("已清除回收站物品（" + cleared + " 格）"));
             if (player.getServer() != null) {
                 player.getServer().getPlayerList().getPlayers().forEach(p -> p.sendSystemMessage(message));
             }
         } else {
             int moved = SmartClean.SERVICE.collectNow();
-            player.sendSystemMessage(Component.literal("已回收掉落物（" + moved + " 个实体）"), SCConfig.USE_ACTION_BAR.get());
+            player.sendSystemMessage(BusinessNotice.mark(Component.literal("已回收掉落物（" + moved + " 个实体）")), SCConfig.USE_ACTION_BAR.get());
         }
     }
 
