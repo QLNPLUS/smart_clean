@@ -146,7 +146,8 @@
       "artifact": "smartclean-26.4.1-neoforge-1.0.12.jar",
       "sourceRef": "1ff1db4d0f4b5882124a06e68c596bbb89c85d0c",
       "priorProofRef": "70d6ec65384e4c64b7dbd3fd1ed15399dc664cad",
-      "buildPlugin": "2.0.148"
+      "buildPlugin": "2.0.148",
+      "dedicatedSideFixRef": "5dc52a8bce47dd7db1556ffd96dd49ccdf7ce99b"
     }
   },
   "families": {
