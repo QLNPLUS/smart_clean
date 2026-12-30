@@ -16,12 +16,13 @@ import urllib.parse
 import urllib.request
 
 ROOT = Path(__file__).resolve().parents[2]
-ORIGINS = (
-    "https://maven.minecraftforge.net/",
-    "https://maven.minecraftforge.net/releases/",
-    "https://repo.maven.apache.org/maven2/",
-)
-MAVEN_HOSTS = {urllib.parse.urlsplit(url).hostname for url in ORIGINS}
+ORIGINS = {
+    "forge": "https://maven.minecraftforge.net/",
+    "forge-releases": "https://maven.minecraftforge.net/releases/",
+    "central": "https://repo.maven.apache.org/maven2/",
+    "mojang": "https://libraries.minecraft.net/",
+}
+MAVEN_HOSTS = {urllib.parse.urlsplit(url).hostname for url in ORIGINS.values()}
 GRADLE_HOSTS = {"services.gradle.org", "downloads.gradle.org", "github.com",
                 "release-assets.githubusercontent.com", "objects.githubusercontent.com",
                 "github-releases.githubusercontent.com"}
@@ -76,7 +77,7 @@ def coordinate(entry):
 def fetch(entry):
     errors = []
     for attempt in range(3):
-        for origin in ORIGINS:
+        for origin in (ORIGINS[entry["source"]], *(u for k,u in ORIGINS.items() if k != entry["source"])):
             try:
                 with request(origin + entry["path"], MAVEN_HOSTS) as res:
                     data = res.read(entry["size"] + 1)
@@ -154,15 +155,17 @@ def main():
     assert len({e["path"] for e in entries}) == len(entries)
     repo = a.repo.resolve()
     repo.mkdir(parents=True, exist_ok=True)
-    coords, dynamics = set(), set()
+    coords, dynamics, profile_artifacts = set(), set(), set()
     for e in entries:
         g,n,v,_ = coordinate(e)
-        assert e["source"] == "forge" and 0 < e["size"] <= 64 * 1024 * 1024
+        assert e["source"] in ORIGINS and 0 < e["size"] <= 64 * 1024 * 1024
         assert re.fullmatch(r"[0-9a-f]{64}", e["sha256"]) and re.fullmatch(r"[0-9a-f]{40}", e["sha1"])
         if v is None:
             dynamics.add((g,n))
-        else:
+        elif e["path"].endswith((".pom", ".module")):
             coords.add((g,n,v))
+        elif g == "com.mojang" and e["path"].endswith(".jar"):
+            profile_artifacts.add((g,n,v))
     assert set(node["dynamicModules"]) == {f"{g}:{n}" for g,n in dynamics}
     def obtain(e):
         g,n,v,fn = coordinate(e)
@@ -192,13 +195,20 @@ def main():
     with ThreadPoolExecutor(max_workers=6) as pool:
         list(pool.map(obtain, entries))
     for e in entries:
-        assert valid((repo/e["path"]).read_bytes(), e)
+        dest = repo/e["path"]
+        data = dest.read_bytes()
+        assert valid(data, e)
+        # ForgeGradle's separate manual downloader recognizes the MD5 cache
+        # handshake. It is derived only after all stronger pinned SHA checks.
+        dest.with_name(dest.name + ".md5").write_text(hashlib.md5(data).hexdigest(), encoding="ascii")
     # Scope the repository to the native Forge project only. The root
-    # Stonecutter and other loader projects remain untouched. A normal priority
-    # repository is used for pluginManagement (Gradle forbids combining
-    # exclusive plugin content and project buildscript repositories).
-    # The project side uses exact-version exclusivity; the only module-wide
-    # filters are pre-existing dynamic selectors, with official exact metadata.
+    # Stonecutter and other loader projects remain untouched. Both the plugin
+    # and project repositories are regular first-priority Maven repositories.
+    # ForgeGradle's cold MavenArtifactDownloader temporarily clears/restores
+    # the project repositories; exclusiveContent can break that fallback.
+    # Filter genuine POM/module coordinates only; raw classifier/tools remain
+    # available for the manual downloader without any fabricated metadata.
+    # Existing dynamic selectors get the exact official version metadata.
     filters = [f"includeVersion('{g}', '{n}', '{v}')" for g,n,v in sorted(coords) if (g,n) not in dynamics]
     filters += [f"includeModule('{g}', '{n}')" for g,n in sorted(dynamics)]
     uri = repo.as_uri()
@@ -206,6 +216,13 @@ def main():
         return [" " * level + l for l in lines]
     common = ["name = 'smartcleanVerifiedForgeInputs'", f"url = uri('{uri}')",
               "metadataSources { gradleMetadata(); mavenPom() }"]
+    # ForgeGradle's normal Minecraft profile library repo uses artifact-only
+    # semantics for Mojang libraries. Do not introduce their optional POM
+    # dependencies; the official Minecraft version manifest already provides
+    # the actual complete selection. The exact local JAR is sufficient.
+    profile = ["name = 'smartcleanVerifiedMojangProfile'", f"url = uri('{uri}')",
+               "metadataSources { artifact() }"]
+    profile_filters = [f"includeVersion('{g}', '{n}', '{v}')" for g,n,v in sorted(profile_artifacts)]
     lines = [
         "gradle.beforeSettings { settings ->",
         f"    if (settings.settingsDir.name != '{a.node}') return",
@@ -214,12 +231,12 @@ def main():
         *indent(filters, 12), "        }", "    }", "}",
         "gradle.beforeProject { project ->",
         f"    if (project.rootDir.name != '{a.node}') return",
-        "    project.repositories.exclusiveContent {",
-        "        forRepository {",
-        "            project.repositories.maven {",
-        *indent(common, 16), "            }", "        }",
-        "        filter {", *indent(filters, 12), "        }",
-        "    }", "}",
+        "    project.repositories.maven {",
+        *indent(common, 8), "        content {",
+        *indent(filters, 12), "        }", "    }",
+        "    project.repositories.maven {",
+        *indent(profile, 8), "        content {",
+        *indent(profile_filters, 12), "        }", "    }", "}",
     ]
     a.init.parent.mkdir(parents=True, exist_ok=True)
     a.init.write_text("\n".join(lines)+"\n", encoding="utf-8")
