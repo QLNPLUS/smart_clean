@@ -1,0 +1,32 @@
+{
+  "pins": {
+    "1.20.1-fabric": {
+      "dev/qln/smartclean/SCEvents.java": "657d59c698f37b003029098ad7098bfdf611184530ac4769fcf7d2b2688e0582",
+      "dev/qln/smartclean/command/SCCommands.java": "e097eff9c969112cab450cd803f3112bb82f4bd63fd551f4800563a1524b4a72",
+      "dev/qln/smartclean/config/SCConfig.java": "988a2c94aea40392ef40cf2e614f6d4f2d8f0774d3c253d4d4cecb9c5b51ed96",
+      "dev/qln/smartclean/item/TrashBagItem.java": "53469cee4b9b52ff24bf36c8f73abdbc532e9128917832c18a376c0e81181d20",
+      "dev/qln/smartclean/menu/TrashMenu.java": "79ace0882f5b9aa21b1817e4bc8ac91fafaea6e2d43dae4b99aa3502204c5665",
+      "dev/qln/smartclean/menu/TrashSlot.java": "5a63a867ba1281df9e3696bf70e22efde484d9307db8ab4fe758e41253836b5c",
+      "dev/qln/smartclean/service/TrashService.java": "2b5edc3484ac9a8e4b5336a0dffe622beea93374f92d67d569be25cc1c6cd6c7",
+      "dev/qln/smartclean/storage/CompressRule.java": "27a18cb0289347facb1cce97f58252c4f56b8c7805b6219e24464332717fd8a6",
+      "dev/qln/smartclean/storage/TrashPageView.java": "75c77327b005f0354b1a3217d234966d8a12091ab37b3b64595e12e7e122ab64",
+      "dev/qln/smartclean/util/BusinessNotice.java": "b3c99f97bbf1778667ea060ac0567a3f21f3175ece70772ac418e3ecbc720fbf",
+      "dev/qln/smartclean/util/MessageUtil.java": "ebe53bd400c7b27ce40d99d165abc1ac21c369f1ae7707bab75c97d4887cc5d6",
+      "dev/qln/smartclean/storage/TrashStore.java": "b80efebddaa2b8e63f1569aa1667906efdc53fc544c3546d60f3c83772db80b3"
+    },
+    "1.21.1-fabric": {
+      "dev/qln/smartclean/SCEvents.java": "657d59c698f37b003029098ad7098bfdf611184530ac4769fcf7d2b2688e0582",
+      "dev/qln/smartclean/command/SCCommands.java": "e097eff9c969112cab450cd803f3112bb82f4bd63fd551f4800563a1524b4a72",
+      "dev/qln/smartclean/config/SCConfig.java": "988a2c94aea40392ef40cf2e614f6d4f2d8f0774d3c253d4d4cecb9c5b51ed96",
+      "dev/qln/smartclean/item/TrashBagItem.java": "53469cee4b9b52ff24bf36c8f73abdbc532e9128917832c18a376c0e81181d20",
+      "dev/qln/smartclean/menu/TrashMenu.java": "79ace0882f5b9aa21b1817e4bc8ac91fafaea6e2d43dae4b99aa3502204c5665",
+      "dev/qln/smartclean/menu/TrashSlot.java": "5a63a867ba1281df9e3696bf70e22efde484d9307db8ab4fe758e41253836b5c",
+      "dev/qln/smartclean/service/TrashService.java": "2b5edc3484ac9a8e4b5336a0dffe622beea93374f92d67d569be25cc1c6cd6c7",
+      "dev/qln/smartclean/storage/CompressRule.java": "27a18cb0289347facb1cce97f58252c4f56b8c7805b6219e24464332717fd8a6",
+      "dev/qln/smartclean/storage/TrashPageView.java": "75c77327b005f0354b1a3217d234966d8a12091ab37b3b64595e12e7e122ab64",
+      "dev/qln/smartclean/util/BusinessNotice.java": "b3c99f97bbf1778667ea060ac0567a3f21f3175ece70772ac418e3ecbc720fbf",
+      "dev/qln/smartclean/util/MessageUtil.java": "ebe53bd400c7b27ce40d99d165abc1ac21c369f1ae7707bab75c97d4887cc5d6",
+      "dev/qln/smartclean/storage/TrashStore.java": "5111d0ed686430fa3a593c1f9ad0d59c3842a1ad737c74ec1ec471cb8dda82aa"
+    }
+  }
+}
