@@ -1,6 +1,7 @@
 package dev.qln.smartclean.item;
 
 import dev.qln.smartclean.SmartClean;
+import dev.qln.smartclean.util.BusinessNotice;
 import dev.qln.smartclean.config.SCConfig;
 import net.fabricmc.fabric.api.event.player.AttackBlockCallback;
 import net.minecraft.core.Registry;
@@ -45,14 +46,14 @@ public final class SCItems {
 
             if (player.isShiftKeyDown()) {
                 int cleared = SmartClean.SERVICE.purgeNow();
-                Component message = Component.literal("已清除回收站物品（" + cleared + " 格）");
+                Component message = BusinessNotice.mark(Component.literal("已清除回收站物品（" + cleared + " 格）"));
                 var server = player.getServer();
                 if (server != null) {
                     server.getPlayerList().getPlayers().forEach(p -> p.displayClientMessage(message, SCConfig.USE_ACTION_BAR));
                 }
             } else {
                 int moved = SmartClean.SERVICE.collectNow();
-                player.displayClientMessage(Component.literal("已回收掉落物（" + moved + " 个实体）"), SCConfig.USE_ACTION_BAR);
+                player.displayClientMessage(BusinessNotice.mark(Component.literal("已回收掉落物（" + moved + " 个实体）")), SCConfig.USE_ACTION_BAR);
             }
             return InteractionResult.FAIL;
         });

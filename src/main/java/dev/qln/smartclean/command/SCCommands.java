@@ -1,6 +1,7 @@
 package dev.qln.smartclean.command;
 
 import dev.qln.smartclean.SmartClean;
+import dev.qln.smartclean.util.BusinessNotice;
 import dev.qln.smartclean.config.SCConfig;
 import dev.qln.smartclean.menu.TrashMenu;
 import dev.qln.smartclean.net.SCNetwork;
@@ -40,9 +41,9 @@ public final class SCCommands {
     private static int collect(CommandSourceStack src) {
         int moved = SmartClean.SERVICE.collectNow();
         if (moved > 0) {
-            src.sendSuccess(() -> SmartClean.SERVICE.cmdCollectFeedback(moved), true);
+            src.sendSuccess(() -> feedback(src, SmartClean.SERVICE.cmdCollectFeedback(moved)), true);
         } else {
-            src.sendSuccess(() -> SmartClean.SERVICE.cmdCollectNoneFeedback(), true);
+            src.sendSuccess(() -> feedback(src, SmartClean.SERVICE.cmdCollectNoneFeedback()), true);
         }
         return 1;
     }
@@ -65,7 +66,7 @@ public final class SCCommands {
 
     private static int purge(CommandSourceStack src) {
         int cleared = SmartClean.SERVICE.purgeNow();
-        src.sendSuccess(() -> SmartClean.SERVICE.cmdPurgeFeedback(cleared), true);
+        src.sendSuccess(() -> feedback(src, SmartClean.SERVICE.cmdPurgeFeedback(cleared)), true);
         return 1;
     }
 
@@ -77,8 +78,14 @@ public final class SCCommands {
     private static int reload(CommandSourceStack src) {
         SCConfig.load();
         SmartClean.SERVICE.applyConfig();
-        src.sendSuccess(() -> Component.literal("已从配置文件应用参数。"), true);
+        src.sendSuccess(() -> feedback(src, Component.literal("已从配置文件应用参数。")), true);
         return 1;
+    }
+
+    private static Component feedback(CommandSourceStack source, Component message) {
+        // Keep console output and command-block feedback native; sendSuccess still owns
+        // feedback gamerules and the original administrative broadcast.
+        return source.getEntity() instanceof ServerPlayer ? BusinessNotice.mark(message) : message;
     }
 
     private SCCommands() {}
