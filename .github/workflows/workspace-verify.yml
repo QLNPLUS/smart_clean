@@ -47,6 +47,13 @@ jobs:
         with:
           distribution: temurin
           java-version: '25'
+      - name: Acquire exact official inputs for the native Forge node
+        if: matrix.family == 'forge-1.0.13'
+        env:
+          NODE: ${{ matrix.node }}
+        run: |
+          gradle_home="${GRADLE_USER_HOME:-$HOME/.gradle}"
+          python3 .github/scripts/forge-ci-prefetch.py --node "$NODE" --repo "$RUNNER_TEMP/smartclean-exact-forge/$NODE" --init "$gradle_home/init.d/smartclean-$NODE.gradle" --wrapper-home "$gradle_home"
       - name: Build actual native node and local release dry-run
         env:
           JAVA17_HOME: ${{ steps.jdk17.outputs.path }}

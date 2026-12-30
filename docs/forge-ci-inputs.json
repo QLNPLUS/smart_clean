@@ -1,0 +1,1251 @@
+{
+  "schema": 1,
+  "scope": "Actual SmartClean native Forge compile/classpath dependency graph from the independently built 1.0.13 nodes; exact official Maven bytes from verified Gradle content-addressed inputs and official dynamic metadata. CI-only dependency acquisition aid, not a dependency change.",
+  "nodes": {
+    "1.19.2-forge": {
+      "actualNativeGradle": "7.6",
+      "loaderVersion": "43.4.0",
+      "dynamicModules": [
+        "cpw.mods:modlauncher",
+        "net.jodah:typetools",
+        "net.minecraftforge:forgespi"
+      ],
+      "artifacts": [
+        {
+          "path": "cpw/mods/bootstraplauncher/1.1.2/bootstraplauncher-1.1.2.jar",
+          "size": 8284,
+          "sha256": "853b61fd165caf4103b5b969afbc5b2b037abc310ed644518cd967b50d5189a4",
+          "sha1": "0c546e00443d8432cda6baa1c860346980742628",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/bootstraplauncher/1.1.2/bootstraplauncher-1.1.2.module",
+          "size": 2906,
+          "sha256": "89319d6e220c51217433318b2c28422abbc7a5c6611fef47d24da412fd034882",
+          "sha1": "23069247732caf935d46687f24d9f4bdc579e10d",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/bootstraplauncher/1.1.2/bootstraplauncher-1.1.2.pom",
+          "size": 1688,
+          "sha256": "c7a95b1ab37553c8fc522f251f62d11834f5acf1fca2b77e0b0f83d0afb91c0e",
+          "sha1": "30b5a3152a00443106f0ad9438b93cabae7191fe",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/10.0.8/modlauncher-10.0.8.jar",
+          "size": 130263,
+          "sha256": "a8529d8ef3c754dffe8873eca20778c8814b04ab6b9ab1a892d840bf7a9832a1",
+          "sha1": "658c4ddb704aeeaa94ff3e668785a5eebddd0cb5",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/10.0.8/modlauncher-10.0.8.module",
+          "size": 4321,
+          "sha256": "04eabcb1fdca79887b4bad416e5afc3fca59d8eadea5f4d7c607fbdbf0e87e98",
+          "sha1": "0492868c355d2ae4b1de749d65b41bb84ad1d08b",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/10.0.9/modlauncher-10.0.9.jar",
+          "size": 130343,
+          "sha256": "a9b3dcde1434d02702a251ef1d0671dbc90250b349778e1c27151d86c2a4aa81",
+          "sha1": "06d9443f56f50bb85cea383686ff9c867391458b",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/10.0.9/modlauncher-10.0.9.module",
+          "size": 4321,
+          "sha256": "2591e5ceef7cbb597c2c56ab8c2b7f764646b60234ceb1148762fb110e79fbc6",
+          "sha1": "c867f1b6ca5818de72e86d41662dcd3f57606365",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/10.0.9/modlauncher-10.0.9.pom",
+          "size": 2675,
+          "sha256": "ca0f8ee132aa7c5740bc809b4bb4b6f79513f60534177041e3051f2a31d59079",
+          "sha1": "0ff9939e7cc94bdbf3f1f5984d80a5dc1bed4562",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/9.0.24/modlauncher-9.0.24.module",
+          "size": 3528,
+          "sha256": "618224989ef9583bc3a9a561398caa07c1704ed7037335f2897f97f4a7afde16",
+          "sha1": "f1582b07064dec0161194ce434f432265b0fad3b",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/9.0.24/modlauncher-9.0.24.pom",
+          "size": 2675,
+          "sha256": "814466347974cb81579c6fbc8f724a65dbb0f1f5384a007c35b5e4eda53f78fc",
+          "sha1": "b3bb443774a897edf21c4b2ac806713b2abca8c4",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/maven-metadata.xml",
+          "size": 2565,
+          "sha256": "1e382b4d75560c2cf61a39cb04e836e2a77316dff0a57197e53579773383033a",
+          "sha1": "9e46b1cc4444a02e0a6d629d40196848ef695c9c",
+          "source": "forge",
+          "kind": "metadata"
+        },
+        {
+          "path": "cpw/mods/securejarhandler/2.1.4/securejarhandler-2.1.4.jar",
+          "size": 87315,
+          "sha256": "5b5a039857e4868bf1ee725a2d0cfc3cd4a83fb0d01c573a2fde089bc74c9fee",
+          "sha1": "f47e3b9dd860a7b82154b8f90a650ffd0aaa5582",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/securejarhandler/2.1.4/securejarhandler-2.1.4.module",
+          "size": 2886,
+          "sha256": "de43f35cc94603bf874d1790c0a6dd6c42e53d9987817d2f129ea3eeb4a7223e",
+          "sha1": "363f919eaf98c2cc2df41617ff78af7b3ed49e9b",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/jodah/typetools/0.8.3/typetools-0.8.3.jar",
+          "size": 15425,
+          "sha256": "f853e21f7de6bd192f0ce09e64a6c8b0e154c9cf9f34e62f08d5e26f73ce3b19",
+          "sha1": "98f84f353457629e81cc6827224871b1a8faa7af",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/jodah/typetools/0.8.3/typetools-0.8.3.module",
+          "size": 2708,
+          "sha256": "4f82b442e0b16503c2a1121e8b365a6876733979164d4604e748ae8f74cd85de",
+          "sha1": "f0fa6822077e58ab4835813aa7b5265b9524bc7f",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/jodah/typetools/maven-metadata.xml",
+          "size": 677,
+          "sha256": "88b4edb8f6f30d68a65a02d255208329031f2af8c30d9f1cc4ee40997a502de3",
+          "sha1": "fe20d35bfff5616dab21f8ae45e43846b06f54cd",
+          "source": "forge",
+          "kind": "metadata"
+        },
+        {
+          "path": "net/minecraftforge/DiffPatch/2.0.12/DiffPatch-2.0.12-all.jar",
+          "size": 1362400,
+          "sha256": "3749059d529d69534b068679d9c1bd4b40ef4f974a189ff1bb8931215d7ce10a",
+          "sha1": "7182b5f298c31f28aa50e97016f154b0ad746ad6",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/DiffPatch/2.0.12/DiffPatch-2.0.12.module",
+          "size": 5123,
+          "sha256": "40cd7ee76ca7f0d1bf2fe67c850a36357956e92faba977d2ba87430ea509a19c",
+          "sha1": "779f440defa86eff58eb9d50620028fe4cf067ad",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/DiffPatch/2.0.12/DiffPatch-2.0.12.pom",
+          "size": 2512,
+          "sha256": "09f52438826910bcffd1e4a793087268bff445f62f6f98833f8bd9da03c976c3",
+          "sha1": "19fb0609898d57c0aa8e3edce2a676bda2b89296",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarFileSystems/0.3.16/JarJarFileSystems-0.3.16.jar",
+          "size": 32052,
+          "sha256": "860f49cb58a0c41ab4d0b14118b0b5910007a6b0266e7e6c5b48253461910b22",
+          "sha1": "e52afbb2599dc7c6f779efea0496d32fc01152e3",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarFileSystems/0.3.16/JarJarFileSystems-0.3.16.module",
+          "size": 2735,
+          "sha256": "613255b5b9988292120b3d017d16a0f8b02819602c08825c48666576258926a9",
+          "sha1": "8bce54d2c8914068d5357a3fbc7d31f78ea9476f",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarMetadata/0.3.16/JarJarMetadata-0.3.16.jar",
+          "size": 15242,
+          "sha256": "2ac8c77549948ee43f4322eee9608db8159bd26e64f255229d35361e07eacb4e",
+          "sha1": "f62c8c898dffc8666f5097a8587ed72095e8e83a",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarMetadata/0.3.16/JarJarMetadata-0.3.16.module",
+          "size": 4556,
+          "sha256": "cebb89f55b5373281f32ebbb3b851e0fedccbb019566e461dd27e8d905428623",
+          "sha1": "c7be4fa4f659c9081940b6341ccfc611e771b7fb",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarMetadata/0.3.17/JarJarMetadata-0.3.17.jar",
+          "size": 15894,
+          "sha256": "62cf7a5fe9a6c141ef5dba667dc6102384d1e6b75a54ed5f4dc7b99c610985c5",
+          "sha1": "113ea2c7abdd63c0c0ab72d3cd3e5eed1e5371a4",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarMetadata/0.3.17/JarJarMetadata-0.3.17.module",
+          "size": 4556,
+          "sha256": "b95ca1b89ddf109f60a2f2c4f33aa426c8c165ec99ff19796da07bed88341f74",
+          "sha1": "756617e9b0deba78c299132c32c6fbf7be99433d",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/JarJarMetadata/0.3.17/JarJarMetadata-0.3.17.pom",
+          "size": 2656,
+          "sha256": "b314ce5161e90e4f2e83987b0400883638ca18562c9061a3ce4a1ead34750966",
+          "sha1": "e741666bbe69c589b40ecbf9edb790872aae0e14",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/JarJarSelector/0.3.16/JarJarSelector-0.3.16.jar",
+          "size": 17374,
+          "sha256": "631bb520dbbfa63975c9b2297f9a354065ea20bfa44a622e390e6436053eceb2",
+          "sha1": "2a31421fb5e267249da103a644f23afb43d158af",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarSelector/0.3.16/JarJarSelector-0.3.16.module",
+          "size": 4892,
+          "sha256": "1018da426a42a796bc5faa1881d61b52b0966880181e3e238ed96f88093cd7ba",
+          "sha1": "bdba681d75c44ebfd3601b45b397fea54c1cede0",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarSelector/0.3.17/JarJarSelector-0.3.17.jar",
+          "size": 17374,
+          "sha256": "bc26087e1cf09c5b18d1cfc337b9af502eb7465c1847c03f74492e97ea0b70b3",
+          "sha1": "65385d801a2c64aced6adfab049c79d00e460e60",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarSelector/0.3.17/JarJarSelector-0.3.17.module",
+          "size": 4892,
+          "sha256": "93ebdd94db96346fc90b3e7aff0926612d9445a2501065cdb3755d56f042e484",
+          "sha1": "43f2a11130367aca4613bf98d392b0f015826d83",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/JarJarSelector/0.3.17/JarJarSelector-0.3.17.pom",
+          "size": 2842,
+          "sha256": "242cf00c7aaa12370590f0d192f0c168477126861fb537f356d73b82d85906cb",
+          "sha1": "c5020467c39fd4243a387c5465f8aab209fc1d5a",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/accesstransformers/8.0.4/accesstransformers-8.0.4.jar",
+          "size": 77756,
+          "sha256": "3225e2a513f658df686fe8b2ae5b4808525851a2c238ce65e38847cc4ffc6441",
+          "sha1": "272d240aa73f42195b2a68e2ebd8b701ecf41f63",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/accesstransformers/8.0.4/accesstransformers-8.0.4.module",
+          "size": 4372,
+          "sha256": "9dbf95f559de40cccd00ffef9e0119394e092a8bccb2c6c39ae4844bd9643f17",
+          "sha1": "1d1827458cc957f3acabdf0edcba533a4aa00d0d",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/accesstransformers/8.0.4/accesstransformers-8.0.4.pom",
+          "size": 3325,
+          "sha256": "d29cc89bafe21c719788d6b3602e4e23b94e76d63260db1cb911899a089d063b",
+          "sha1": "47173052f793a9ef877b0c534219be2cd8e7f106",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/artifactural/3.0.14/artifactural-3.0.14.jar",
+          "size": 62018,
+          "sha256": "bb1f99267f3d9815397fcb6115084f0f649bb9305fd495f1d8c038af32cdc8e8",
+          "sha1": "4d8feeac542f8ef0e1d6e9e0969195a8760e8d5a",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/artifactural/3.0.14/artifactural-3.0.14.pom",
+          "size": 1161,
+          "sha256": "48ef43c10baf44182f6b06b078198b5f35a2aa883b22e49960892a66c69ed768",
+          "sha1": "8461497faf82105ad090104ee75839d2832a0276",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/coremods/5.0.1/coremods-5.0.1.jar",
+          "size": 24199,
+          "sha256": "a0678f4d444c9d9ac816f91638308604576aa1297168e33a154538d1acc0c1ac",
+          "sha1": "386b00279628b105b2d507539c46e134e96f6237",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/coremods/5.0.1/coremods-5.0.1.module",
+          "size": 3173,
+          "sha256": "3a75079d9662b4cafcfe3589e3b7fbd35f4fd7a6573399867cefe80454a5ed49",
+          "sha1": "c6ff4071da5dbebd10656d8a6415a19510e12571",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/coremods/5.0.1/coremods-5.0.1.pom",
+          "size": 2996,
+          "sha256": "ee10a1d85aaf69e27afdb329d73f9831d682c88d22815d92401cfbd01cf82c97",
+          "sha1": "ac982253d9be2008c0e1079378e20316403d2c6b",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/eventbus/6.0.3/eventbus-6.0.3.jar",
+          "size": 52624,
+          "sha256": "4bc0d5eaa086a4aecc613771fd02ad04373a06e83359185ee87f5caae4f29897",
+          "sha1": "42fe522ace1bbcbcbba9c880c42411857baf36a9",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/eventbus/6.0.3/eventbus-6.0.3.module",
+          "size": 3979,
+          "sha256": "d0e3077a38cad4b2702d476efaedc72a1bf600bf16bb995084dd6dbc1f8780f4",
+          "sha1": "14643e8f65efc3ff34f4febe87b721bd8c5592ec",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/fmlcore/1.19.2-43.4.0/fmlcore-1.19.2-43.4.0.jar",
+          "size": 113639,
+          "sha256": "7759350688f802c2e7ed21b31ea21f7c45cfb960d1f495036872bee3a842d702",
+          "sha1": "6ed7b29f63c0a041a2e47ad6ca1ec9cb89ddeaf9",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/fmlcore/1.19.2-43.4.0/fmlcore-1.19.2-43.4.0.module",
+          "size": 2631,
+          "sha256": "306a52b87fc9aac290f25957da2a9351bfed7d6ab97405920fe1f6eb0c8dfb7a",
+          "sha1": "879ff4969137c719a4704f830e90660e4722507c",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/fmlloader/1.19.2-43.4.0/fmlloader-1.19.2-43.4.0.jar",
+          "size": 261210,
+          "sha256": "da52ae0ceaabb6cd025c7c3a48ff87b115931e483d725d2100d49c70938a9481",
+          "sha1": "be821c9460b13723d9ad0739858be7a5d4e01a85",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/fmlloader/1.19.2-43.4.0/fmlloader-1.19.2-43.4.0.module",
+          "size": 8298,
+          "sha256": "30ce2324710a6f31900abcaa30ca4ef4d9d3be4449faae15eb16134edec6c822",
+          "sha1": "c209a43eb8f5f4965ab50d3051180656286404bb",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/forgespi/4.0.15-4.x/forgespi-4.0.15-4.x.module",
+          "size": 3041,
+          "sha256": "e9336e4d8f6e573e7c75c261fd22b559967be1bc48c9706e4e85c4ede36b2c87",
+          "sha1": "148c93b2fd1fa2ae7d35dfffe71b49d633cd8453",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/forgespi/4.0.15-4.x/forgespi-4.0.15-4.x.pom",
+          "size": 2896,
+          "sha256": "21f919998cf7318cf0e5f67ff8680a9789d65c7436dc61203eee6536a55c25b5",
+          "sha1": "63de36d4414d8974aa3586a143201192048458f3",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/forgespi/6.0.0/forgespi-6.0.0.jar",
+          "size": 32714,
+          "sha256": "f7bbe556d381b9c138aae2a348ddf42ecb72de4f1f181c11df0ccc5234e494f0",
+          "sha1": "4a2004591666531f8b30d3402317b1ff6411bd3e",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/forgespi/6.0.0/forgespi-6.0.0.module",
+          "size": 3016,
+          "sha256": "f3e3d941302503b854de7e22f7ed7c4d1e0571e6409fc448f160223997659c44",
+          "sha1": "43a6bd8e93e199d48e2d7c9a434e6fc0bf12a99e",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/forgespi/maven-metadata.xml",
+          "size": 2209,
+          "sha256": "421a41e504319d559dfaab47ab2fc8f6180b51cd8870d392058835e60c88cce4",
+          "sha1": "501daaf5e63ac9664418ee6847d8d564bd6d453a",
+          "source": "forge",
+          "kind": "metadata"
+        },
+        {
+          "path": "net/minecraftforge/gradle/ForgeGradle/5.1.77/ForgeGradle-5.1.77.jar",
+          "size": 467822,
+          "sha256": "b53aef4a7e222f9b283ca40b6e8b69dde20b8a7e569cae4d8e5e9eb8b43395ac",
+          "sha1": "03d65abb01fc361ed4a19d1e41a404edf6a8e4f6",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/gradle/ForgeGradle/5.1.77/ForgeGradle-5.1.77.module",
+          "size": 6466,
+          "sha256": "5e302ada925cda2fc030103ea6d657e50fcd92d18f4b9d8a41bb5715385f761e",
+          "sha1": "ad82734ba2bc064adb69809b9cc420fbef536e28",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/gradle/ForgeGradle/5.1.77/ForgeGradle-5.1.77.pom",
+          "size": 4877,
+          "sha256": "df8d9dd1bd2ed44f8342eb935ea06ad0142727e6f2027a2599690b7451ed1797",
+          "sha1": "826fe97557503ee1918f415aa29d7e564162e62f",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/javafmllanguage/1.19.2-43.4.0/javafmllanguage-1.19.2-43.4.0.jar",
+          "size": 16491,
+          "sha256": "dace027d2ae25dc0a27b84924e561fc0ecb7914d7e9c2699b10f2caea189def5",
+          "sha1": "2a7c572a7e3a470d7e6cc15e3a02eb8c1e9321bc",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/javafmllanguage/1.19.2-43.4.0/javafmllanguage-1.19.2-43.4.0.module",
+          "size": 2327,
+          "sha256": "d4584106e758e92ebb58a03897e402d9057234cbb46f40416b439d5f7038eb34",
+          "sha1": "2a36b1dc2b2565b27d4c4a6939eef72934dd0a5a",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/lowcodelanguage/1.19.2-43.4.0/lowcodelanguage-1.19.2-43.4.0.jar",
+          "size": 7374,
+          "sha256": "5df786ca8f55a48b46c8f4897dd4e0ad8808bcbedc183666d95958908f8f96ff",
+          "sha1": "bc0371d437577093930052ab00a6f0e910933a37",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/lowcodelanguage/1.19.2-43.4.0/lowcodelanguage-1.19.2-43.4.0.module",
+          "size": 3137,
+          "sha256": "8eacb8a1afac8dc69b099ee2ead8942335e868b8b644c522c6577f7d40b4832f",
+          "sha1": "2c1c49bbd0cb8d52d983eff971aa46b87cea02fd",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/mclanguage/1.19.2-43.4.0/mclanguage-1.19.2-43.4.0.jar",
+          "size": 4984,
+          "sha256": "a0a5c3a3efb3d6a1f160c407badbcacf9606a0537e41001b13ca1c85eea6b51d",
+          "sha1": "463ccdc6c519611452d4ea97017881e1dce1af65",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/mclanguage/1.19.2-43.4.0/mclanguage-1.19.2-43.4.0.module",
+          "size": 2300,
+          "sha256": "9e5756b9a622133948a466e39110a2718393ffca3c228484fb0d66be817eefa8",
+          "sha1": "9343cb54d79089af8d9ca40fa514ee47a3464dbd",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/mergetool/1.1.5/mergetool-1.1.5-api.jar",
+          "size": 2572,
+          "sha256": "39d9a3d9277c1402b8e7b97f917ce278241cf1796312aec85b87f19a376dd99a",
+          "sha1": "f3da18e12c696d35a47c82cbb2cc8b5aa15e1154",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/mergetool/1.1.5/mergetool-1.1.5.jar",
+          "size": 28066,
+          "sha256": "5a848b6dbfd4e5f7c217ff121300f36e1149d4e568271aac91f09edf1c54f9ec",
+          "sha1": "e31dad26696043b540681aabc93e2001a1a2cd44",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/mergetool/1.1.5/mergetool-1.1.5.module",
+          "size": 4268,
+          "sha256": "19fb2a76b6ddc0cfd4cbc4ec2b34b56361e5cdbd3b42897611fd145ecadffe40",
+          "sha1": "a181311b6891ec6faa6d6579106b3921cf6c8b85",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/mergetool/1.1.5/mergetool-1.1.5.pom",
+          "size": 2516,
+          "sha256": "7b5bcd09d5d07d8f019909811805cd860cbdc359b5225a7f2929d2f8c45d78f2",
+          "sha1": "c44025cd35f77d030eb21aa4e20dfb1e66bc2422",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/srgutils/0.4.11/srgutils-0.4.11.jar",
+          "size": 69289,
+          "sha256": "800a5463e85692f31dafc86aba9878139e4a68a3b6e79ec85ac3b400c3b0e6ee",
+          "sha1": "fbad1341ffdb47d276bbdc40ecb06da49e053e74",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/srgutils/0.4.11/srgutils-0.4.11.pom",
+          "size": 1239,
+          "sha256": "d66a3038481658a96ab9a264bda12d9dd7e8853a6a6ffe8b3155a822e944267e",
+          "sha1": "efc5b0124ccc511e69d9c624dea4d1c28aa9a793",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/srgutils/0.4.15/srgutils-0.4.15.jar",
+          "size": 69393,
+          "sha256": "f6bdebb7fae108329acddfc812f237c7f6328a98e3f282a105edfc161d0215e3",
+          "sha1": "ca408b131759478f164e010fae0d73997e125fb5",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/srgutils/0.4.15/srgutils-0.4.15.module",
+          "size": 2672,
+          "sha256": "c118768ef5b59d9baea1474019b2e850e4bfb8e9ec0f82bc6076da4ef3eb8155",
+          "sha1": "dfc400eb7c1952a779f16891884128002bc81078",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/srgutils/0.4.15/srgutils-0.4.15.pom",
+          "size": 1596,
+          "sha256": "4dda744ec3824aa5d9259e5373cf0925f9556f2540afbce1c9c4aa64267613ab",
+          "sha1": "ef9c92aef306b4152fdb85315992787e1da9f63c",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/unsafe/0.2.0/unsafe-0.2.0.jar",
+          "size": 2834,
+          "sha256": "946937e182ab3b518b5b88264f367e1f35ac12bc83abed220490c60c717be239",
+          "sha1": "54d7a0a5e8fdb71b973025caa46f341ae5904f39",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/unsafe/0.2.0/unsafe-0.2.0.pom",
+          "size": 1506,
+          "sha256": "c4b8ce2d2649dc0bfe03f581a0611b72db98ee7b62edaa08fd8439e1d22ed065",
+          "sha1": "c272e6eeb8b573b74ea3905b3c12850e657c7c39",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "org/spongepowered/mixin/0.8.5/mixin-0.8.5-processor.jar",
+          "size": 3969240,
+          "sha256": "61fb74fc3f66315fae976d17192a532193ca613a5a04e0dc1b333f0fd4366226",
+          "sha1": "06d1c8bf4c28e697f472a83bd6add76ec4951734",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar",
+          "size": 1089277,
+          "sha256": "ca15a907e4d1f6b38cefed51d7df96a83347dcfb0bc8ced53111519e991d887d",
+          "sha1": "9d1c0c3a304ae6697ecd477218fa61b850bf57fc",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "org/spongepowered/mixin/0.8.5/mixin-0.8.5.pom",
+          "size": 1081,
+          "sha256": "e025d1d85fe18ba8a9bdbf347e2a7cf033d579e2c9046cccab7a8e0deabfb6da",
+          "sha1": "c38e9382ead1ce46bca4bb6b34d9912cbacc4dba",
+          "source": "forge",
+          "kind": "artifact"
+        }
+      ]
+    },
+    "1.20.1-forge": {
+      "actualNativeGradle": "8.8",
+      "loaderVersion": "47.3.0",
+      "dynamicModules": [
+        "cpw.mods:modlauncher",
+        "net.jodah:typetools"
+      ],
+      "artifacts": [
+        {
+          "path": "cpw/mods/bootstraplauncher/1.1.2/bootstraplauncher-1.1.2.jar",
+          "size": 8284,
+          "sha256": "853b61fd165caf4103b5b969afbc5b2b037abc310ed644518cd967b50d5189a4",
+          "sha1": "0c546e00443d8432cda6baa1c860346980742628",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/bootstraplauncher/1.1.2/bootstraplauncher-1.1.2.module",
+          "size": 2906,
+          "sha256": "89319d6e220c51217433318b2c28422abbc7a5c6611fef47d24da412fd034882",
+          "sha1": "23069247732caf935d46687f24d9f4bdc579e10d",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/bootstraplauncher/1.1.2/bootstraplauncher-1.1.2.pom",
+          "size": 1688,
+          "sha256": "c7a95b1ab37553c8fc522f251f62d11834f5acf1fca2b77e0b0f83d0afb91c0e",
+          "sha1": "30b5a3152a00443106f0ad9438b93cabae7191fe",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/10.0.8/modlauncher-10.0.8.jar",
+          "size": 130263,
+          "sha256": "a8529d8ef3c754dffe8873eca20778c8814b04ab6b9ab1a892d840bf7a9832a1",
+          "sha1": "658c4ddb704aeeaa94ff3e668785a5eebddd0cb5",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/10.0.8/modlauncher-10.0.8.module",
+          "size": 4321,
+          "sha256": "04eabcb1fdca79887b4bad416e5afc3fca59d8eadea5f4d7c607fbdbf0e87e98",
+          "sha1": "0492868c355d2ae4b1de749d65b41bb84ad1d08b",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/10.0.9/modlauncher-10.0.9.jar",
+          "size": 130343,
+          "sha256": "a9b3dcde1434d02702a251ef1d0671dbc90250b349778e1c27151d86c2a4aa81",
+          "sha1": "06d9443f56f50bb85cea383686ff9c867391458b",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/10.0.9/modlauncher-10.0.9.module",
+          "size": 4321,
+          "sha256": "2591e5ceef7cbb597c2c56ab8c2b7f764646b60234ceb1148762fb110e79fbc6",
+          "sha1": "c867f1b6ca5818de72e86d41662dcd3f57606365",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/10.0.9/modlauncher-10.0.9.pom",
+          "size": 2675,
+          "sha256": "ca0f8ee132aa7c5740bc809b4bb4b6f79513f60534177041e3051f2a31d59079",
+          "sha1": "0ff9939e7cc94bdbf3f1f5984d80a5dc1bed4562",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/modlauncher/maven-metadata.xml",
+          "size": 2565,
+          "sha256": "1e382b4d75560c2cf61a39cb04e836e2a77316dff0a57197e53579773383033a",
+          "sha1": "9e46b1cc4444a02e0a6d629d40196848ef695c9c",
+          "source": "forge",
+          "kind": "metadata"
+        },
+        {
+          "path": "cpw/mods/securejarhandler/2.1.10/securejarhandler-2.1.10.jar",
+          "size": 88749,
+          "sha256": "7ec9207f47bc8847a16566b9a3b4ced8d073c49592897eb30ce2aaf643fdfcab",
+          "sha1": "51e6a22c6c716beb11e244bf5b8be480f51dd6b5",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/securejarhandler/2.1.10/securejarhandler-2.1.10.module",
+          "size": 2891,
+          "sha256": "d028cce0ac16be587c9154b2c4340ca62774feee220d962872153efb14bf91e9",
+          "sha1": "62e5b434c1b3c59c8014ac9af21d9cc97e936735",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "cpw/mods/securejarhandler/2.1.10/securejarhandler-2.1.10.pom",
+          "size": 2016,
+          "sha256": "735cf636bbd14b24279864aaaeeda8cba8e7daf16e1348f1f00f11eb3ef50085",
+          "sha1": "24afa4188792cb3b57f9ea6927239c878341a487",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/jodah/typetools/0.6.3/typetools-0.6.3.jar",
+          "size": 18281,
+          "sha256": "408300867804be05d1083cc0287dd3a21295a9e76090e288013ba5a4182dc96d",
+          "sha1": "a01aaa6ddaea9ec07ec4f209487b7a46a526283a",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/jodah/typetools/0.6.3/typetools-0.6.3.pom",
+          "size": 6840,
+          "sha256": "b4106bdd827f868a7f1bfc7635eabafa41e476dca120b6f73248d7c899c11f75",
+          "sha1": "4c71f200014bfe04198c107c2c5bbfa369dabbf5",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/jodah/typetools/maven-metadata.xml",
+          "size": 677,
+          "sha256": "88b4edb8f6f30d68a65a02d255208329031f2af8c30d9f1cc4ee40997a502de3",
+          "sha1": "fe20d35bfff5616dab21f8ae45e43846b06f54cd",
+          "source": "forge",
+          "kind": "metadata"
+        },
+        {
+          "path": "net/minecraftforge/DiffPatch/2.0.12/DiffPatch-2.0.12-all.jar",
+          "size": 1362400,
+          "sha256": "3749059d529d69534b068679d9c1bd4b40ef4f974a189ff1bb8931215d7ce10a",
+          "sha1": "7182b5f298c31f28aa50e97016f154b0ad746ad6",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/DiffPatch/2.0.12/DiffPatch-2.0.12.module",
+          "size": 5123,
+          "sha256": "40cd7ee76ca7f0d1bf2fe67c850a36357956e92faba977d2ba87430ea509a19c",
+          "sha1": "779f440defa86eff58eb9d50620028fe4cf067ad",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/DiffPatch/2.0.12/DiffPatch-2.0.12.pom",
+          "size": 2512,
+          "sha256": "09f52438826910bcffd1e4a793087268bff445f62f6f98833f8bd9da03c976c3",
+          "sha1": "19fb0609898d57c0aa8e3edce2a676bda2b89296",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarFileSystems/0.3.19/JarJarFileSystems-0.3.19.jar",
+          "size": 32195,
+          "sha256": "beaa1875dd433f2dd152395c3e3c52ef2bb99f20b74860a07d70f7c4626e56d4",
+          "sha1": "2464eb7d6b9ddb9db36a82cf8a95193e5c6fe020",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarFileSystems/0.3.19/JarJarFileSystems-0.3.19.module",
+          "size": 2735,
+          "sha256": "2859d124a695b9e07c6a958fbaa1782b3c86caa46d32d5ccb943edf2363360c8",
+          "sha1": "21875d1ab693d153513301b61c1b739f1d7567b8",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarFileSystems/0.3.19/JarJarFileSystems-0.3.19.pom",
+          "size": 1554,
+          "sha256": "aa5db05bbe3a8298cfb0d969ab2c6307ca559447695968922836533e80e30aaa",
+          "sha1": "6f28724e4494aacb6949d0b6291bb02666ea2f4f",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarMetadata/0.3.19/JarJarMetadata-0.3.19.jar",
+          "size": 15895,
+          "sha256": "6141c710b5b7b673bd544740a31339f0754d7a794cc46b952b7ef7897b7ce265",
+          "sha1": "0083feaa9b770e6ac0e96ee4fc23fa89325c5fe2",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarMetadata/0.3.19/JarJarMetadata-0.3.19.module",
+          "size": 4556,
+          "sha256": "948d258495b548ea47e80ed6e567c3cb6760590ae269df7260b94c2b548ea748",
+          "sha1": "f32aa04db84861f703636d7544cc4350422fed23",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarMetadata/0.3.19/JarJarMetadata-0.3.19.pom",
+          "size": 2656,
+          "sha256": "fbdad98cbcd35923e67b267d5fa05893baac9fe94d5bd0490d3ebbb7bee0f765",
+          "sha1": "b586850acba803961362b085a005e16695ce2019",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarSelector/0.3.19/JarJarSelector-0.3.19.jar",
+          "size": 17374,
+          "sha256": "f7acfbafc9a715ee7d7ce2d539815b3ebccebc5064e0a7252c4a6a1c71d1e740",
+          "sha1": "376cc9c8ea60720cf027c01fc033de915699801c",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarSelector/0.3.19/JarJarSelector-0.3.19.module",
+          "size": 4892,
+          "sha256": "8ac33510a5521b1a62922f16b7162b0fa4aa9a10a05967efa8eff560ab43a9c1",
+          "sha1": "db682eebe5a18ec41c026c157651c6487942edc6",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/JarJarSelector/0.3.19/JarJarSelector-0.3.19.pom",
+          "size": 2842,
+          "sha256": "77d82f6fe5a7a5245550103bc87b511a490c2a4596eba09002e3783e77a84f3c",
+          "sha1": "1410649f82aefc3a7b14f124829a20ab7de430ec",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/accesstransformers/8.0.4/accesstransformers-8.0.4.jar",
+          "size": 77756,
+          "sha256": "3225e2a513f658df686fe8b2ae5b4808525851a2c238ce65e38847cc4ffc6441",
+          "sha1": "272d240aa73f42195b2a68e2ebd8b701ecf41f63",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/accesstransformers/8.0.4/accesstransformers-8.0.4.module",
+          "size": 4372,
+          "sha256": "9dbf95f559de40cccd00ffef9e0119394e092a8bccb2c6c39ae4844bd9643f17",
+          "sha1": "1d1827458cc957f3acabdf0edcba533a4aa00d0d",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/accesstransformers/8.0.4/accesstransformers-8.0.4.pom",
+          "size": 3325,
+          "sha256": "d29cc89bafe21c719788d6b3602e4e23b94e76d63260db1cb911899a089d063b",
+          "sha1": "47173052f793a9ef877b0c534219be2cd8e7f106",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/artifactural/3.0.21/artifactural-3.0.21.jar",
+          "size": 63223,
+          "sha256": "e0948101562515212e4f7bd0c7d0789f240e6a01372ff432817e38f48cb34a50",
+          "sha1": "399dd7a3aa46a985aedfa6d62b8954c4a57a9bd6",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/artifactural/3.0.21/artifactural-3.0.21.module",
+          "size": 3208,
+          "sha256": "f1e688481910b9f0f2c42d3519b447128df157d0e022075d6752d3ff3a4f62c8",
+          "sha1": "1ce9b1777f20613622620056bdc6e09bd17edf86",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/artifactural/3.0.21/artifactural-3.0.21.pom",
+          "size": 2057,
+          "sha256": "afa2da678864330a0e79f94ad50755797d60e19129c657844661c55c6bf3899e",
+          "sha1": "3b1a7c925c7087d319f2baabfde6475ad1ca4d03",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/coremods/5.1.6/coremods-5.1.6.jar",
+          "size": 24124,
+          "sha256": "c6359febe1146dea046d957c2de1559686a4a110efe115e04593e5d4b9ee70cb",
+          "sha1": "062fab3c3d59d37f8e15af311cb638c6f6123423",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/coremods/5.1.6/coremods-5.1.6.module",
+          "size": 3971,
+          "sha256": "3f341fd73007f69211b226bbbc36d3de3a1ca44795c6c1799ae3c132e5a7a817",
+          "sha1": "2f52a9cb0a98ab8ec56a5bfe72026f542f9ba19c",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/coremods/5.1.6/coremods-5.1.6.pom",
+          "size": 2576,
+          "sha256": "d2b4fcd512f7055dccac553a9d8703b4829b77cac4b725db2fcd020131a36dfc",
+          "sha1": "1625f5de8de40a108e414648eba3cb886b531a3c",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/eventbus/6.0.5/eventbus-6.0.5.jar",
+          "size": 53985,
+          "sha256": "ae8bd4ea6b32509ace6dba904698b52e13d222625488c8291a05ab870e66c1dd",
+          "sha1": "699143dd438431d06b57416944f7cedbe52e1475",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/eventbus/6.0.5/eventbus-6.0.5.module",
+          "size": 3979,
+          "sha256": "214ce9db12a9cd815ec6569b2e6db61deff1b24f2fd98cab331c7e7fbb4df029",
+          "sha1": "d473ee20a616f66a887926f21c634a99cf5430c0",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/eventbus/6.0.5/eventbus-6.0.5.pom",
+          "size": 2894,
+          "sha256": "3491c906993c24288888e33637ea6b49ae7951da94dd3e41e04447159c686956",
+          "sha1": "2cdd4f9634cb0f0cb61aa198f7a8624c83e19b8f",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/fmlcore/1.20.1-47.3.0/fmlcore-1.20.1-47.3.0.jar",
+          "size": 118685,
+          "sha256": "6776a2a606d1d0633f9d14b66b2a9b7b8bb417e3c4d338925d15f997f6dbceb9",
+          "sha1": "3b6be96aba3e323f3c918e8ef6a96312d82d76ad",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/fmlcore/1.20.1-47.3.0/fmlcore-1.20.1-47.3.0.module",
+          "size": 2631,
+          "sha256": "e373825c0069b244d3f39229ba6859cc7bf5f5d42d1f8b4e9edf77d7fddb3c2b",
+          "sha1": "da3bb03dbaf5cb904d96cb81dc780c5a525cf649",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/fmlcore/1.20.1-47.3.0/fmlcore-1.20.1-47.3.0.pom",
+          "size": 2135,
+          "sha256": "bffb9fea112d866da12de8bd8a1a52a775a4a3c686d008c205258aaeaf0242ba",
+          "sha1": "09a5f4c0ecfcca1d41a3205fab83f31ca2adefd3",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/fmlearlydisplay/1.20.1-47.3.0/fmlearlydisplay-1.20.1-47.3.0.jar",
+          "size": 170830,
+          "sha256": "4ab57d59784f64c698bf5ab24f28f8650d97eeb8c5e907a4feed291278dea4d1",
+          "sha1": "91e33682894f35862e9ce29d633e3258120952f0",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/fmlearlydisplay/1.20.1-47.3.0/fmlearlydisplay-1.20.1-47.3.0.module",
+          "size": 4234,
+          "sha256": "e778682b40a72c4f56349e4f0aa3ba00b46b633f3621499b7a94d0a6ae8a751c",
+          "sha1": "8914d95c7f29059f3a6d07d50566d93a390e39d0",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/fmlearlydisplay/1.20.1-47.3.0/fmlearlydisplay-1.20.1-47.3.0.pom",
+          "size": 3201,
+          "sha256": "186ab471d08cde14fe1dd920d57f36fc5085e7c77efd61555124b8e849945f04",
+          "sha1": "3306cbac073f166b4996769c8dc03d9ce4285a8a",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/fmlloader/1.20.1-47.3.0/fmlloader-1.20.1-47.3.0.jar",
+          "size": 264538,
+          "sha256": "573d132b4471529f934024f6c6fbbca6a6869257af3587a205e70d73bd08854a",
+          "sha1": "547850469c8a336b4c60cb8619f6cd421e9e5f55",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/fmlloader/1.20.1-47.3.0/fmlloader-1.20.1-47.3.0.module",
+          "size": 9081,
+          "sha256": "40a5a9a0f8fa15fec69b680a232e23e442c5805814216d3c77d1589225e1a074",
+          "sha1": "0c8e32b5917e141ec06a519e3a654dd8aa25bd68",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/fmlloader/1.20.1-47.3.0/fmlloader-1.20.1-47.3.0.pom",
+          "size": 5777,
+          "sha256": "286560c8fffd28f368a34f38a1976736d9a298d1f255f7b89494871d14ada5bc",
+          "sha1": "159f1bd66d902886462a04cd79619e9c0ddfea90",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/forgespi/7.0.1/forgespi-7.0.1.jar",
+          "size": 29831,
+          "sha256": "2298eaba25d066afd9b329de7f75e7bf78ef47f3045e6ecb0e40428d875e4b84",
+          "sha1": "3b4972a0cdb135853dba219be61a79b22cff1309",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/forgespi/7.0.1/forgespi-7.0.1.module",
+          "size": 4078,
+          "sha256": "15f4998f052da8369df6ccd0b25f3f34b180380d50cdc1b12ec618f31cfeed12",
+          "sha1": "620727565eb972e46d9d2fbee9e9fbd6f2b1e4fa",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/forgespi/7.0.1/forgespi-7.0.1.pom",
+          "size": 3254,
+          "sha256": "cf565f5c21ecb09b8e155007d63825b3a93859733a9c1821c57f17b09171f4d3",
+          "sha1": "7588efe85f7cef0d5e4312a9a6b2497fb6d25f1a",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/gradle/ForgeGradle/6.0.54/ForgeGradle-6.0.54.jar",
+          "size": 508115,
+          "sha256": "1d54a97a225ed5180300e8070a1c818597d98ec45a11fedecb425254b7982da2",
+          "sha1": "abfc5f1f905524349236e01ee686f7359a5dbd4e",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/gradle/ForgeGradle/6.0.54/ForgeGradle-6.0.54.module",
+          "size": 5157,
+          "sha256": "242af69f678fba778bd34d7af577bf6b48dc6cc766d4ad52e9ebcb00c505f999",
+          "sha1": "d5d70fd4124026352a9e2f477524aace22dce21e",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/gradle/ForgeGradle/6.0.54/ForgeGradle-6.0.54.pom",
+          "size": 4104,
+          "sha256": "4bba725a86422bef59342db927cd5ab53baea7ffab9d74d23b6cdd1cb462d4c1",
+          "sha1": "34745dac8dbad10fb88e59472fd1f7709a607e1a",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/gradle/net.minecraftforge.gradle.gradle.plugin/6.0.54/net.minecraftforge.gradle.gradle.plugin-6.0.54.pom",
+          "size": 758,
+          "sha256": "491dfd88dc9d4150775c9eb7f9aa8fb803b86503c3f064e0a0c70685c1af9f19",
+          "sha1": "577d8eb400fa749b4a6d95e1de0e3fd6627b3894",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/javafmllanguage/1.20.1-47.3.0/javafmllanguage-1.20.1-47.3.0.jar",
+          "size": 16516,
+          "sha256": "61d2438d548b17a8049f20f2857032c5fca846f4e96c98b1aafcb2479471f1b4",
+          "sha1": "d7ebc62120f202109e300e084ca1a31a7b946a62",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/javafmllanguage/1.20.1-47.3.0/javafmllanguage-1.20.1-47.3.0.module",
+          "size": 2327,
+          "sha256": "0b950e583f7ba0fc2ec7e7151f582b4cee999636d8dd93b86d64ffccf624c772",
+          "sha1": "2727cfc569833fa2733ec881071e0554ff512653",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/javafmllanguage/1.20.1-47.3.0/javafmllanguage-1.20.1-47.3.0.pom",
+          "size": 1984,
+          "sha256": "0aa01ce3554ec7c91ec3c85237949abac70a4360d914142568d205e7a058cff7",
+          "sha1": "c79eb9c261e4a5b91a4700ca8b99c5c398b73d58",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/lowcodelanguage/1.20.1-47.3.0/lowcodelanguage-1.20.1-47.3.0.jar",
+          "size": 7398,
+          "sha256": "adc594eac8c7b4983f008f39bd5460b51ef96849714db79d09e94d2be24319b9",
+          "sha1": "1bf3e845ea0ce750096da8c71c8364b188ab74d4",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/lowcodelanguage/1.20.1-47.3.0/lowcodelanguage-1.20.1-47.3.0.module",
+          "size": 3137,
+          "sha256": "acd59b96f2c808d2968b2e9d08628eb5ed6d191cade280c1ce9e92fff944bdad",
+          "sha1": "0792a622f86f86201d31e2db3c682efa3b64fb4a",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/lowcodelanguage/1.20.1-47.3.0/lowcodelanguage-1.20.1-47.3.0.pom",
+          "size": 1984,
+          "sha256": "2689b8d7f822c2a638ba06690e81516613fddd0f4b43ab7cbae8d83a572c91ac",
+          "sha1": "565e21b47169697e265828cd26a489e3b3a8949f",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/mclanguage/1.20.1-47.3.0/mclanguage-1.20.1-47.3.0.jar",
+          "size": 4998,
+          "sha256": "630e38190066a7f6b42e94809cb9395ddb807bf222103f8fb6af61f7259afd20",
+          "sha1": "6093682e943ddccbabf70539319d7f2fe64db2e7",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/mclanguage/1.20.1-47.3.0/mclanguage-1.20.1-47.3.0.module",
+          "size": 2300,
+          "sha256": "fba94e4e6bdfb45ac052d2dc44fc9588785948e8f002d39a91ec0fec4c49a52b",
+          "sha1": "97a8679669db3d9c58132885c9fa151912394185",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/mclanguage/1.20.1-47.3.0/mclanguage-1.20.1-47.3.0.pom",
+          "size": 1974,
+          "sha256": "406014406d1d960384746df42f566936f49f5a245d57c35cf3b9dfe0101b81ee",
+          "sha1": "c250e2bc982873d8bdc172694272d7020e2848ae",
+          "kind": "artifact",
+          "source": "forge"
+        },
+        {
+          "path": "net/minecraftforge/mergetool/1.1.7/mergetool-1.1.7-api.jar",
+          "size": 2624,
+          "sha256": "b4b513223d1c3cd2be95f3abe7721c63f7eded5206a134e52845b0868608e358",
+          "sha1": "aa7c6d9d187d585a8a215c288d65b0038be80b2a",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/mergetool/1.1.7/mergetool-1.1.7-fatjar.jar",
+          "size": 467912,
+          "sha256": "2fbb74386cc9f9f4e816d2b5167ed9274c0864eae532d658e34587b2a47857e8",
+          "sha1": "3d41564f78f123d64573cae7948014baf3aaba3f",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/mergetool/1.1.7/mergetool-1.1.7.jar",
+          "size": 28066,
+          "sha256": "d80c6163da3c1b57da5cb6489b5d1b59aa5adac0f23cb6ef72026a6c18493449",
+          "sha1": "fe2225c1a7834ee20d5a1e2630bcca798367d962",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/mergetool/1.1.7/mergetool-1.1.7.module",
+          "size": 4268,
+          "sha256": "3baa6fc1adf9363b9636b34cf5c1df3131309f238022f83ec87d9bab627a0a4f",
+          "sha1": "cc055f3567721ee014bffdc57f5abdd9252716b5",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/mergetool/1.1.7/mergetool-1.1.7.pom",
+          "size": 2516,
+          "sha256": "a92c8ccd56db126c115e1b8485557983504e883b1abb244620c2383ef74f8c47",
+          "sha1": "d92415ae3087d83eb9c1fe190e765d781e76d8da",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/srgutils/0.4.15/srgutils-0.4.15.jar",
+          "size": 69393,
+          "sha256": "f6bdebb7fae108329acddfc812f237c7f6328a98e3f282a105edfc161d0215e3",
+          "sha1": "ca408b131759478f164e010fae0d73997e125fb5",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/srgutils/0.4.15/srgutils-0.4.15.module",
+          "size": 2672,
+          "sha256": "c118768ef5b59d9baea1474019b2e850e4bfb8e9ec0f82bc6076da4ef3eb8155",
+          "sha1": "dfc400eb7c1952a779f16891884128002bc81078",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/srgutils/0.4.15/srgutils-0.4.15.pom",
+          "size": 1596,
+          "sha256": "4dda744ec3824aa5d9259e5373cf0925f9556f2540afbce1c9c4aa64267613ab",
+          "sha1": "ef9c92aef306b4152fdb85315992787e1da9f63c",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/srgutils/0.6.2/srgutils-0.6.2.jar",
+          "size": 74235,
+          "sha256": "f10b366cdc4df20de8a50511f49fded5ea0fe8f7a476ff984a12f65a1602533e",
+          "sha1": "e8e7d58835222461405514ab69fd6b29726e950d",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/srgutils/0.6.2/srgutils-0.6.2.module",
+          "size": 2666,
+          "sha256": "b49160e530e17ec94f7d1fa36a7a4b0a062e20aea97e2426f3a1d7820b740982",
+          "sha1": "ff655f65003d8949297f9c13e8bf3fe81bb8ed10",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/srgutils/0.6.2/srgutils-0.6.2.pom",
+          "size": 1898,
+          "sha256": "555bbf1341a92c1679c3118d7d5be3cbdfdaa4eb590735ccffff7b9e4194e068",
+          "sha1": "ceb529f93ae0cf645bc6df2fe96a4e89558a8fc4",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/unsafe/0.2.0/unsafe-0.2.0.jar",
+          "size": 2834,
+          "sha256": "946937e182ab3b518b5b88264f367e1f35ac12bc83abed220490c60c717be239",
+          "sha1": "54d7a0a5e8fdb71b973025caa46f341ae5904f39",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "net/minecraftforge/unsafe/0.2.0/unsafe-0.2.0.pom",
+          "size": 1506,
+          "sha256": "c4b8ce2d2649dc0bfe03f581a0611b72db98ee7b62edaa08fd8439e1d22ed065",
+          "sha1": "c272e6eeb8b573b74ea3905b3c12850e657c7c39",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "org/spongepowered/mixin/0.8.5/mixin-0.8.5-processor.jar",
+          "size": 3969240,
+          "sha256": "61fb74fc3f66315fae976d17192a532193ca613a5a04e0dc1b333f0fd4366226",
+          "sha1": "06d1c8bf4c28e697f472a83bd6add76ec4951734",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar",
+          "size": 1089277,
+          "sha256": "ca15a907e4d1f6b38cefed51d7df96a83347dcfb0bc8ced53111519e991d887d",
+          "sha1": "9d1c0c3a304ae6697ecd477218fa61b850bf57fc",
+          "source": "forge",
+          "kind": "artifact"
+        },
+        {
+          "path": "org/spongepowered/mixin/0.8.5/mixin-0.8.5.pom",
+          "size": 1081,
+          "sha256": "e025d1d85fe18ba8a9bdbf347e2a7cf033d579e2c9046cccab7a8e0deabfb6da",
+          "sha1": "c38e9382ead1ce46bca4bb6b34d9912cbacc4dba",
+          "source": "forge",
+          "kind": "artifact"
+        }
+      ]
+    }
+  }
+}
