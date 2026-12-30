@@ -3,6 +3,7 @@ package dev.qln.smartclean.service;
 import dev.qln.smartclean.config.SCConfig;
 import dev.qln.smartclean.storage.CompressRule;
 import dev.qln.smartclean.storage.TrashStore;
+import dev.qln.smartclean.util.BusinessNotice;
 import dev.qln.smartclean.util.MessageUtil;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
@@ -435,7 +436,7 @@ public class TrashService {
         if (template == null || template.isBlank()) return;
         Component prefix = MessageUtil.render(prefixRaw);
         Component content = MessageUtil.render(template, ph);
-        Component message = MessageUtil.withPrefix(prefix, content);
+        Component message = BusinessNotice.mark(MessageUtil.withPrefix(prefix, content));
         if (useActionBar) {
             server.getPlayerList().getPlayers().forEach(p -> p.sendSystemMessage(message, true));
         } else {
