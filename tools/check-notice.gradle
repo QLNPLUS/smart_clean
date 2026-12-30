@@ -1,0 +1,19 @@
+// gradlew -I tools/check-notice.gradle noticeContract --offline
+allprojects {
+    plugins.withId('java') {
+        sourceSets {
+            noticeCheck {
+                java.srcDir('tools/notice-src')
+                compileClasspath = files(sourceSets.main.output, sourceSets.main.compileClasspath)
+                runtimeClasspath = files(output, sourceSets.main.runtimeClasspath, sourceSets.main.compileClasspath)
+            }
+        }
+        tasks.register('noticeContract', JavaExec) {
+            group = 'verification'
+            dependsOn tasks.named('noticeCheckClasses')
+            classpath = sourceSets.noticeCheck.runtimeClasspath
+            mainClass = 'dev.qln.smartclean.util.BusinessNoticeContract'
+            javaLauncher = javaToolchains.launcherFor(java.toolchain)
+        }
+    }
+}
