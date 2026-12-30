@@ -59,7 +59,7 @@ export JAVA_HOME="$JAVA25_HOME"
 
 已有缓存时可以使用 `--offline`。产物在 `platforms/<node>/build/libs`。只想打开某个原生开发工程时先运行根工程 `generateNode -Pnode=<node>`，再在相应平台目录使用其原生 wrapper / IDE 运行任务。不要手动改生成的文件。共享代码改动后重新生成并构建受影响的整个 family。
 
-1.0.13 根构建额外执行原有 `noticeContract` 测试。CI 读取同一份 targets.json 组成九目标矩阵，只构建、验证、生成本地 release dry-run 清单与短期 Actions 构建工件；无 CurseForge 上传、无 tag 创建、无 GitHub Release。真正发布仍需独立确认。
+1.0.13 的 Fabric / Forge 根构建额外执行无需服务器夹具的原有 `noticeContract` 测试。NeoForge 的相同契约需要真实隔离服务器及用户已接受的 EULA，因此通过根命令 `verifyNoticeNode -Pnode=<node>` 显式运行，普通构建及 CI 不创建或接受 EULA，也不依赖测试世界。CI 读取同一份 targets.json 组成九目标矩阵，只构建、验证、生成本地 release dry-run 清单与短期 Actions 构建工件；无 CurseForge 上传、无 tag 创建、无 GitHub Release。真正发布仍需独立确认。
 
 ## 历史与验证
 

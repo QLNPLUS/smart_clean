@@ -51,6 +51,7 @@ fun normalizeJava(input: String): String {
 }
 val generateTasks = linkedMapOf<String, TaskProvider<Task>>()
 val nativeTasks = linkedMapOf<String, TaskProvider<Exec>>()
+val noticeTasks = linkedMapOf<String, TaskProvider<Exec>>()
 nodes.forEach { (node, meta) ->
     val family = meta.getValue("family").toString()
     val export = file("families/$family/versions/$node/build/smartclean-export")
@@ -95,7 +96,7 @@ nodes.forEach { (node, meta) ->
             environment("PATH", File(daemon, "bin").path + File.pathSeparator + System.getenv("PATH").orEmpty())
             val installations = listOf(daemon, target).distinct().joinToString(",") { it.path }
             val pre = if (windows) listOf("cmd.exe", "/d", "/c", "gradlew.bat") else listOf("sh", "gradlew")
-            val contract = if (meta.getValue("modVersion") == "1.0.13") listOf("-I", "tools/check-notice.gradle", "noticeContract") else emptyList()
+            val contract = if (meta.getValue("modVersion") == "1.0.13" && meta["loader"] != "neoforge") listOf("-I", "tools/check-notice.gradle", "noticeContract") else emptyList()
             commandLine(pre + listOf("build", "--no-daemon", "--no-build-cache", "--max-workers=2", "--console=plain",
                 "-Porg.gradle.java.installations.paths=$installations") + contract + if (offline) listOf("--offline") else emptyList())
             logger.lifecycle("$node: native Gradle ${meta["gradle"]}, daemon Java ${meta["nativeDaemonJava"]}, toolchain Java ${meta["java"]}")
@@ -107,6 +108,30 @@ nodes.forEach { (node, meta) ->
         }
     }
     nativeTasks[node] = run
+    if (meta.getValue("modVersion") == "1.0.13") {
+        noticeTasks[node] = tasks.register<Exec>("verifyNotice_${key(node)}") {
+            group = "verification"
+            description = "Run $node's original native notice contract; NeoForge requires an explicitly prepared local server fixture"
+            dependsOn(gen)
+            workingDir(nativeDir)
+            doFirst {
+                if (meta["loader"] == "neoforge") {
+                    check(File(nativeDir, "build/notice-server/eula.txt").isFile) {
+                        "Prepare the isolated server with its accepted EULA before requesting the NeoForge runtime contract."
+                    }
+                }
+                val daemon = resolveJdk((meta.getValue("nativeDaemonJava") as Number).toInt())
+                val target = resolveJdk((meta.getValue("java") as Number).toInt())
+                environment("JAVA_HOME", daemon.path)
+                environment("PATH", File(daemon, "bin").path + File.pathSeparator + System.getenv("PATH").orEmpty())
+                val installations = listOf(daemon, target).distinct().joinToString(",") { it.path }
+                val pre = if (windows) listOf("cmd.exe", "/d", "/c", "gradlew.bat") else listOf("sh", "gradlew")
+                commandLine(pre + listOf("-I", "tools/check-notice.gradle", "noticeContract",
+                    "--no-daemon", "--max-workers=2", "--console=plain", "-Porg.gradle.java.installations.paths=$installations") +
+                    if (offline) listOf("--offline") else emptyList())
+            }
+        }
+    }
 }
 fun requireNode() = check(requested in nodes) { "Set -Pnode to one of: ${nodes.keys.joinToString()}" }
 tasks.register("targetMatrix") {
@@ -126,6 +151,11 @@ tasks.register("buildNode") {
     group = "smartclean"
     if (requested in nodes) dependsOn(nativeTasks.getValue(requested!!))
     doLast { requireNode() }
+}
+tasks.register("verifyNoticeNode") {
+    group = "verification"
+    if (requested in noticeTasks) dependsOn(noticeTasks.getValue(requested!!))
+    doLast { check(requested in noticeTasks) { "Select a supported 1.0.13 node" } }
 }
 tasks.register("buildMatrix") {
     group = "smartclean"
