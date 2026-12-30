@@ -28,7 +28,9 @@ public class SmartClean {
         SCMenus.MENUS.register(modBus);
         modBus.addListener(dev.qln.smartclean.item.SCItems::onRegister);
         modBus.addListener(SCNetwork::register);
-        dev.qln.smartclean.client.SCClient.registerScreens(modBus);
+        if (net.neoforged.fml.loading.FMLEnvironment.getDist().isClient()) {
+            dev.qln.smartclean.client.SCClient.registerScreens(modBus);
+        }
 
         NeoForge.EVENT_BUS.register(SCCommands.class);
         NeoForge.EVENT_BUS.addListener(SERVICE::onServerTick);
