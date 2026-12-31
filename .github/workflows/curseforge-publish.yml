@@ -1,0 +1,84 @@
+name: Publish verified CurseForge release
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version in the frozen release manifest (no v prefix)
+        required: true
+        type: string
+      publish:
+        description: Submit the verified release to CurseForge
+        required: true
+        type: boolean
+        default: false
+permissions: {}
+concurrency:
+  group: curseforge-release-1825747
+  cancel-in-progress: false
+env:
+  RELEASE_VERSION: ${{ inputs.version }}
+jobs:
+  check:
+    if: github.repository == 'QLNPLUS/smart_clean' && github.ref == 'refs/heads/main' && github.actor_id == '92414532' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      marker: ${{ steps.preflight.outputs.marker }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - id: preflight
+        env:
+          GH_READ_TOKEN: ${{ github.token }}
+        run: python3 -B .github/scripts/cf_release.py preflight
+  publish:
+    if: inputs.publish && github.repository == 'QLNPLUS/smart_clean' && github.ref == 'refs/heads/main' && github.actor_id == '92414532' && github.run_attempt == 1
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: curseforge-release
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Recheck all frozen bytes, relations, source tag and prior attempts
+        env:
+          GH_READ_TOKEN: ${{ github.token }}
+        run: python3 -B .github/scripts/cf_release.py arm
+      - name: Validate secret and game tags without submitting
+        env:
+          CF_UPLOAD_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+        run: python3 -B .github/scripts/cf_release.py validate-token
+      - name: Prepare an exclusive per-release marker
+        run: printf '%s\n' "$GITHUB_RUN_ID $GITHUB_SHA" > "$RUNNER_TEMP/attempt.txt"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        id: marker
+        with:
+          name: ${{ needs.check.outputs.marker }}
+          path: ${{ runner.temp }}/attempt.txt
+          retention-days: 90
+          if-no-files-found: error
+      - name: Submit once; halt on ambiguous responses
+        env:
+          GH_READ_TOKEN: ${{ github.token }}
+          CF_UPLOAD_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+          ATTEMPT_ID: ${{ steps.marker.outputs.artifact-id }}
+        run: python3 -B .github/scripts/cf_release.py submit
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: cf-receipts-${{ github.run_id }}
+          path: ${{ runner.temp }}/cf-receipts.jsonl
+          retention-days: 90
+          if-no-files-found: ignore

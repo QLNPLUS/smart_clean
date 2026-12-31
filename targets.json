@@ -18,7 +18,8 @@
       "artifact": "smartclean-1.19.2-forge-1.0.13.jar",
       "sourceRef": "1ac28e38a1418ac9698b0dbc5da4f012737014b0",
       "priorProofRef": "d81850166f07981e8843657b87d359a76c54263b",
-      "buildPlugin": "5.1.77"
+      "buildPlugin": "5.1.77",
+      "businessNotices": true
     },
     "1.20.1-fabric": {
       "branch": "mc/1.20.1-fabric",
@@ -34,7 +35,8 @@
       "artifact": "smartclean-1.20.1-fabric-1.0.13.jar",
       "sourceRef": "11cb9a27cce695e9292541c9eb23d38b8f8b4473",
       "priorProofRef": "85e56a05f165ac919e0ce5ef0a67589ac3df0f44",
-      "buildPlugin": "1.7.4"
+      "buildPlugin": "1.7.4",
+      "businessNotices": true
     },
     "1.20.1-forge": {
       "branch": "mc/1.20.1-forge",
@@ -50,7 +52,8 @@
       "artifact": "smartclean-1.20.1-forge-1.0.13.jar",
       "sourceRef": "dc693923507c0f99b2bcb111282b959669309f05",
       "priorProofRef": "d81850166f07981e8843657b87d359a76c54263b",
-      "buildPlugin": "6.0.54"
+      "buildPlugin": "6.0.54",
+      "businessNotices": true
     },
     "1.21.1-fabric": {
       "branch": "mc/1.21.1-fabric",
@@ -66,7 +69,8 @@
       "artifact": "smartclean-1.21.1-fabric-1.0.13.jar",
       "sourceRef": "425532f6d9f254aa315beb36c0d2b06bb99dd3a4",
       "priorProofRef": "85e56a05f165ac919e0ce5ef0a67589ac3df0f44",
-      "buildPlugin": "1.7.4"
+      "buildPlugin": "1.7.4",
+      "businessNotices": true
     },
     "1.21.1-neoforge": {
       "branch": "mc/1.21.1-neoforge",
@@ -82,7 +86,8 @@
       "artifact": "smartclean-1.21.1-neoforge-1.0.13.jar",
       "sourceRef": "4338cf9a0503f3c633a2f6bbbd7c2d43fa4941df",
       "priorProofRef": "a65fc5e43cd2357aca32a3ad33a2d1caa7a91092",
-      "buildPlugin": "2.0.144"
+      "buildPlugin": "2.0.144",
+      "businessNotices": true
     },
     "26.1.2-neoforge": {
       "branch": "mc/26.1.2-neoforge",
@@ -98,7 +103,8 @@
       "artifact": "smartclean-26.1.2-neoforge-1.0.13.jar",
       "sourceRef": "275ec0e27f03277247b0bb20c99e54386a31e2bd",
       "priorProofRef": "a65fc5e43cd2357aca32a3ad33a2d1caa7a91092",
-      "buildPlugin": "2.0.148"
+      "buildPlugin": "2.0.148",
+      "businessNotices": true
     },
     "26.2-neoforge": {
       "branch": "mc/26.2-neoforge",
@@ -114,7 +120,8 @@
       "artifact": "smartclean-26.2-neoforge-1.0.12.jar",
       "sourceRef": "e64f565c81b9090f36288f8342a3023a59411a6c",
       "priorProofRef": "70d6ec65384e4c64b7dbd3fd1ed15399dc664cad",
-      "buildPlugin": "2.0.148"
+      "buildPlugin": "2.0.148",
+      "businessNotices": false
     },
     "26.3-neoforge": {
       "branch": "mc/26.3-neoforge",
@@ -130,24 +137,26 @@
       "artifact": "smartclean-26.3-neoforge-1.0.12.jar",
       "sourceRef": "0b695fc98cadea895f958572df873114ad4ee1fa",
       "priorProofRef": "70d6ec65384e4c64b7dbd3fd1ed15399dc664cad",
-      "buildPlugin": "2.0.148"
+      "buildPlugin": "2.0.148",
+      "businessNotices": false
     },
     "26.4-neoforge": {
       "branch": "mc/26.4-neoforge",
       "commit": "1ff1db4d0f4b5882124a06e68c596bbb89c85d0c",
       "mc": "26.4.1",
       "loader": "neoforge",
-      "modVersion": "1.0.12",
+      "modVersion": "1.0.13",
       "java": 25,
       "gradle": "8.14.2",
       "loaderVersion": "26.4.1.3-beta",
       "family": "neo-1.0.12",
       "nativeDaemonJava": 21,
-      "artifact": "smartclean-26.4.1-neoforge-1.0.12.jar",
+      "artifact": "smartclean-26.4.1-neoforge-1.0.13.jar",
       "sourceRef": "1ff1db4d0f4b5882124a06e68c596bbb89c85d0c",
       "priorProofRef": "70d6ec65384e4c64b7dbd3fd1ed15399dc664cad",
       "buildPlugin": "2.0.148",
-      "dedicatedSideFixRef": "5dc52a8bce47dd7db1556ffd96dd49ccdf7ce99b"
+      "dedicatedSideFixRef": "5dc52a8bce47dd7db1556ffd96dd49ccdf7ce99b",
+      "businessNotices": false
     }
   },
   "families": {

@@ -96,7 +96,7 @@ nodes.forEach { (node, meta) ->
             environment("PATH", File(daemon, "bin").path + File.pathSeparator + System.getenv("PATH").orEmpty())
             val installations = listOf(daemon, target).distinct().joinToString(",") { it.path }
             val pre = if (windows) listOf("cmd.exe", "/d", "/c", "gradlew.bat") else listOf("sh", "gradlew")
-            val contract = if (meta.getValue("modVersion") == "1.0.13" && meta["loader"] != "neoforge") listOf("-I", "tools/check-notice.gradle", "noticeContract") else emptyList()
+            val contract = if (meta.getValue("businessNotices") == true && meta["loader"] != "neoforge") listOf("-I", "tools/check-notice.gradle", "noticeContract") else emptyList()
             commandLine(pre + listOf("build", "--no-daemon", "--no-build-cache", "--max-workers=2", "--console=plain",
                 "-Porg.gradle.java.installations.paths=$installations") + contract + if (offline) listOf("--offline") else emptyList())
             logger.lifecycle("$node: native Gradle ${meta["gradle"]}, daemon Java ${meta["nativeDaemonJava"]}, toolchain Java ${meta["java"]}")
@@ -108,7 +108,7 @@ nodes.forEach { (node, meta) ->
         }
     }
     nativeTasks[node] = run
-    if (meta.getValue("modVersion") == "1.0.13") {
+    if (meta.getValue("businessNotices") == true) {
         noticeTasks[node] = tasks.register<Exec>("verifyNotice_${key(node)}") {
             group = "verification"
             description = "Run $node's original native notice contract; NeoForge requires an explicitly prepared local server fixture"
@@ -155,7 +155,7 @@ tasks.register("buildNode") {
 tasks.register("verifyNoticeNode") {
     group = "verification"
     if (requested in noticeTasks) dependsOn(noticeTasks.getValue(requested!!))
-    doLast { check(requested in noticeTasks) { "Select a supported 1.0.13 node" } }
+    doLast { check(requested in noticeTasks) { "Select a notice-enabled node" } }
 }
 tasks.register("buildMatrix") {
     group = "smartclean"
@@ -200,7 +200,7 @@ tasks.register("releaseDryRun") {
         check(text.contains(meta.getValue("mc").toString())) { "Unexpected Minecraft compatibility metadata" }
         ZipFile(artifact).use { zip ->
             val notice = zip.getEntry("dev/qln/smartclean/util/BusinessNotice.class") != null
-            check(notice == (meta["modVersion"] == "1.0.13")) { "Unexpected business notice version feature" }
+            check(notice == (meta.getValue("businessNotices") == true)) { "Unexpected business notice version feature" }
         }
         val manifest = linkedMapOf(
             "mode" to "local-validation-only",
