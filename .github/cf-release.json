@@ -1,0 +1,315 @@
+{
+  "repo": "QLNPLUS/smart_clean",
+  "slug": "smart-clean",
+  "id": "smartclean",
+  "project": 1825747,
+  "version": "1.0.13",
+  "source": "8d4980046eed680c9eb9703d49ac306a68b5a24a",
+  "assets": [
+    {
+      "name": "smartclean-1.19.2-forge-1.0.13.jar",
+      "loader": "forge",
+      "mc": "1.19.2",
+      "java": 17,
+      "bytes": 70243,
+      "sha256": "52b0a83d8088c2d21e12cdbfacf5883c5d62087f2c6a94dd09150cd8ac612cbe",
+      "relations": [
+        {
+          "slug": "bubble-anyway",
+          "projectID": 1687035,
+          "type": "optionalDependency"
+        }
+      ],
+      "tags": [
+        {
+          "id": 9366,
+          "name": "1.19.2",
+          "typeId": 73407
+        },
+        {
+          "id": 7498,
+          "name": "Forge",
+          "typeId": 68441
+        },
+        {
+          "id": 8326,
+          "name": "Java 17",
+          "typeId": 2
+        },
+        {
+          "id": 9638,
+          "name": "Client",
+          "typeId": 75208
+        },
+        {
+          "id": 9639,
+          "name": "Server",
+          "typeId": 75208
+        }
+      ],
+      "changelog": "Smart Clean 1.0.13 - Short collection, purge and reload notices can use Bubble Anyway when available. Native messages remain available without it; help, status and detailed administrative output are unchanged."
+    },
+    {
+      "name": "smartclean-1.20.1-fabric-1.0.13.jar",
+      "loader": "fabric",
+      "mc": "1.20.1",
+      "java": 17,
+      "bytes": 62906,
+      "sha256": "f179efd99994760dc80d90d4ab7ec09ca21ebfa4fc2d4d62930a5ef194ed91de",
+      "relations": [
+        {
+          "slug": "fabric-api",
+          "projectID": 306612,
+          "type": "requiredDependency"
+        },
+        {
+          "slug": "bubble-anyway",
+          "projectID": 1687035,
+          "type": "optionalDependency"
+        }
+      ],
+      "tags": [
+        {
+          "id": 9990,
+          "name": "1.20.1",
+          "typeId": 75125
+        },
+        {
+          "id": 7499,
+          "name": "Fabric",
+          "typeId": 68441
+        },
+        {
+          "id": 8326,
+          "name": "Java 17",
+          "typeId": 2
+        },
+        {
+          "id": 9638,
+          "name": "Client",
+          "typeId": 75208
+        },
+        {
+          "id": 9639,
+          "name": "Server",
+          "typeId": 75208
+        }
+      ],
+      "changelog": "Smart Clean 1.0.13 - Short collection, purge and reload notices can use Bubble Anyway when available. Native messages remain available without it; help, status and detailed administrative output are unchanged."
+    },
+    {
+      "name": "smartclean-1.20.1-forge-1.0.13.jar",
+      "loader": "forge",
+      "mc": "1.20.1",
+      "java": 17,
+      "bytes": 70603,
+      "sha256": "de932fa0ba9b20a3ab30bb4907b05d6d31622edf88c2a732df40eabd73e7323d",
+      "relations": [
+        {
+          "slug": "bubble-anyway",
+          "projectID": 1687035,
+          "type": "optionalDependency"
+        }
+      ],
+      "tags": [
+        {
+          "id": 9990,
+          "name": "1.20.1",
+          "typeId": 75125
+        },
+        {
+          "id": 7498,
+          "name": "Forge",
+          "typeId": 68441
+        },
+        {
+          "id": 8326,
+          "name": "Java 17",
+          "typeId": 2
+        },
+        {
+          "id": 9638,
+          "name": "Client",
+          "typeId": 75208
+        },
+        {
+          "id": 9639,
+          "name": "Server",
+          "typeId": 75208
+        }
+      ],
+      "changelog": "Smart Clean 1.0.13 - Short collection, purge and reload notices can use Bubble Anyway when available. Native messages remain available without it; help, status and detailed administrative output are unchanged."
+    },
+    {
+      "name": "smartclean-1.21.1-fabric-1.0.13.jar",
+      "loader": "fabric",
+      "mc": "1.21.1",
+      "java": 21,
+      "bytes": 66272,
+      "sha256": "20713bf8d2baf0852da98aab5c14743249e46162d7c277055743cbed3c44aefd",
+      "relations": [
+        {
+          "slug": "fabric-api",
+          "projectID": 306612,
+          "type": "requiredDependency"
+        },
+        {
+          "slug": "bubble-anyway",
+          "projectID": 1687035,
+          "type": "optionalDependency"
+        }
+      ],
+      "tags": [
+        {
+          "id": 11779,
+          "name": "1.21.1",
+          "typeId": 77784
+        },
+        {
+          "id": 7499,
+          "name": "Fabric",
+          "typeId": 68441
+        },
+        {
+          "id": 11135,
+          "name": "Java 21",
+          "typeId": 2
+        },
+        {
+          "id": 9638,
+          "name": "Client",
+          "typeId": 75208
+        },
+        {
+          "id": 9639,
+          "name": "Server",
+          "typeId": 75208
+        }
+      ],
+      "changelog": "Smart Clean 1.0.13 - Short collection, purge and reload notices can use Bubble Anyway when available. Native messages remain available without it; help, status and detailed administrative output are unchanged."
+    },
+    {
+      "name": "smartclean-1.21.1-neoforge-1.0.13.jar",
+      "loader": "neoforge",
+      "mc": "1.21.1",
+      "java": 21,
+      "bytes": 68666,
+      "sha256": "b5264377410d14d632f79bd4486849a2e485bb93bdd5604879e658bb81650128",
+      "relations": [
+        {
+          "slug": "bubble-anyway",
+          "projectID": 1687035,
+          "type": "optionalDependency"
+        }
+      ],
+      "tags": [
+        {
+          "id": 11779,
+          "name": "1.21.1",
+          "typeId": 77784
+        },
+        {
+          "id": 10150,
+          "name": "NeoForge",
+          "typeId": 68441
+        },
+        {
+          "id": 11135,
+          "name": "Java 21",
+          "typeId": 2
+        },
+        {
+          "id": 9638,
+          "name": "Client",
+          "typeId": 75208
+        },
+        {
+          "id": 9639,
+          "name": "Server",
+          "typeId": 75208
+        }
+      ],
+      "changelog": "Smart Clean 1.0.13 - Short collection, purge and reload notices can use Bubble Anyway when available. Native messages remain available without it; help, status and detailed administrative output are unchanged."
+    },
+    {
+      "name": "smartclean-26.1.2-neoforge-1.0.13.jar",
+      "loader": "neoforge",
+      "mc": "26.1.2",
+      "java": 25,
+      "bytes": 68677,
+      "sha256": "7951178ba1d883d9abdf89948fea93093d161d7f45b1445dfee5c6cfe26f7583",
+      "relations": [
+        {
+          "slug": "bubble-anyway",
+          "projectID": 1687035,
+          "type": "optionalDependency"
+        }
+      ],
+      "tags": [
+        {
+          "id": 16082,
+          "name": "26.1.2",
+          "typeId": 83806
+        },
+        {
+          "id": 10150,
+          "name": "NeoForge",
+          "typeId": 68441
+        },
+        {
+          "id": 14454,
+          "name": "Java 25",
+          "typeId": 2
+        },
+        {
+          "id": 9638,
+          "name": "Client",
+          "typeId": 75208
+        },
+        {
+          "id": 9639,
+          "name": "Server",
+          "typeId": 75208
+        }
+      ],
+      "changelog": "Smart Clean 1.0.13 - Short collection, purge and reload notices can use Bubble Anyway when available. Native messages remain available without it; help, status and detailed administrative output are unchanged."
+    },
+    {
+      "name": "smartclean-26.4.1-neoforge-1.0.13.jar",
+      "loader": "neoforge",
+      "mc": "26.4.1",
+      "java": 25,
+      "bytes": 67526,
+      "sha256": "c0a03cb4bb4721e006dfc0c32121c7f16482ee611d2901e70eed6858792a7515",
+      "relations": [],
+      "tags": [
+        {
+          "id": 17636,
+          "name": "26.4.1",
+          "typeId": 90730
+        },
+        {
+          "id": 10150,
+          "name": "NeoForge",
+          "typeId": 68441
+        },
+        {
+          "id": 14454,
+          "name": "Java 25",
+          "typeId": 2
+        },
+        {
+          "id": 9638,
+          "name": "Client",
+          "typeId": 75208
+        },
+        {
+          "id": 9639,
+          "name": "Server",
+          "typeId": 75208
+        }
+      ],
+      "changelog": "Smart Clean 1.0.13 - Fixed dedicated-server startup on NeoForge 26.4.1 by separating client-only setup. This target keeps native notifications."
+    }
+  ]
+}
